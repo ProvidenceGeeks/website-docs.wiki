@@ -26,11 +26,31 @@ Continuous Integration (CI) is the practice of continually building a project on
 CircleCI is a managed CI service that aims to make setting up CI easy.  It allows projects to use YAML file to version control the build configuration including the build environment (Operating System, build runtime, installing dependencies) and the build steps to execute (linting, packaging, unit testing, etc).
 
 ### Production Environment
+TODO document architecture
 
 ## Frontend Webapp
+The frontend webapp will be a simple static site intended to interact with backend APIs to get data to populate components with data for things like events and blog posts.  For more information of the actual features of the frontend webapp, please see the [Application Design](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design)
+
+* Library / Framework: [React](https://facebook.github.io/react/)
+* Build Tool: [webpack](webpack.js.org)
 
 ## Backend API(s)
+The backend API(s) will be responsible for managing access to data needed for client browsers and devices, using a RESTful URL design.  The intent is for clients to interact with these APIs only, instead of having to access external APIs directly, which can be practical from a data aggregation concern, as the backend can manage pulling in data from multiple Meetup groups and return a single, normalized response for clients to consumer.  For more information on the APIs available, please see the [API Specification](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification) docs.
+
+* Library / Framework: TBD
+* Build Tool: TBD
 
 ### External Services
-Meetup.com
-Wordpress
+External services will be responsible for being the primary data sources for the backend APIs.  The intent is to try and support the goal of curating multiple users or groups from an external service, and return an aggregated source of truth already processed and made for consumption from client browsers and devices.
+
+#### Meetup.com
+[Meetup.com](https://www.meetup.com/) is a site that allows users to create meetup groups and share information about events that group will host, that other users can then travel to and participate in.  Providence Geeks will be focusing on [STEM / STEAM](http://stemtosteam.org/) based meetup groups.
+
+Current Affiliations
+- [Kenzan Hack Night](https://www.meetup.com/Kenzan-Providence-Hack-Nights/)
+- [ProvJS](https://www.meetup.com/Prov-JS/)
+
+#### Wordpress (Headless CMS)
+[Wordpress](https://wordpress.com/) is a popular website building site that is great for blogging and personal sites of all kinds.  In particular, Wordpress supports a [REST API](https://developer.wordpress.org/rest-api/) that allows developers to consume content managed by a Wordpress site directly, all while still providing the ability to use the UI to input that data.  
+
+For the case of Providence Geeks, the intent will be to allow the owners of Providence Geeks to use Wordpress to publish blog posts, and for the backend to interface with that API to provide data back to clients to display as needed for their particular needs.
