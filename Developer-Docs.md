@@ -1,0 +1,1 @@
+How to setup the projects, links, definition of terms, contributing practices
