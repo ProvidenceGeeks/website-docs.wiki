@@ -1,0 +1,1 @@
+Overview of the website's technical architecture (like FE / BE stacks, hosting, motivations, third party APIs, etc)
