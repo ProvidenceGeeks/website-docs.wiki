@@ -12,7 +12,7 @@ The Providence Geeks website will be hosted by [Amazon Web Services](https://aws
 * [Elastic Cloud Compute (EC2)](https://aws.amazon.com/ec2/) - Virtualized servers in the cloud that can scale as needed
 
 ### Network Diagram
-![Network Diagram](https://i.imgur.com/4FXnjPi.png)
+![Network Diagram](https://i.imgur.com/WNYxrEF.png)
 
 ### Development Environment
 The development environment will comprise of two principal services, [GitHub](https://github.com/) and [CircleCI](https://circleci.com/)
