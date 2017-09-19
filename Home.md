@@ -11,7 +11,7 @@ This project is being designed, documented, and developed in the open for the co
 Remember, there are other ways to contribute than just code, so don't hesitate to ask!
 
 ## Table of Contents
-* [Onboarding-Guide](https://github.com/ProvidenceGeeks/website-docs/wiki/Onboarding-Guide)
+* [Onboarding Guide](https://github.com/ProvidenceGeeks/website-docs/wiki/Onboarding-Guide)
 * [Application Design](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design)
 * [Technical Architecture](https://github.com/ProvidenceGeeks/website-docs/wiki/Technical-Architecture)
 * [API Specification](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification)
