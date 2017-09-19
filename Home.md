@@ -4,7 +4,7 @@ Welcome to the Providence Geeks website documentation wiki!  This space is desig
 Thanks for checking us out and hope to catch you at one of our meetups!
 
 ## Project Overview
-At a high level, the Providence Geeks [website](https://providencegeeks.com) is aimed at bringing a curated and aggregated experience for those local to the Rhode Island tech community and who are interested in learning how to contribute through participation, attendance, or both!  The aim of the project is to present content to users like an events calendar, blog, videos, and more that can better showcase the great talent and meetup communities in the RI and ultimately foster collaboration across groups and events.
+At a high level, the Providence Geeks [website](https://providencegeeks.com) is aimed at bringing a curated and aggregated experience for those local to the Rhode Island tech community and who are interested in learning how to contribute through participation, attendance, or both!  The aim of the project is to present content to users like an events calendar, blog, videos, and more that can better showcase the great talent and meetup communities in the RI area and ultimately foster collaboration across groups and events.
 
 This project is being designed, documented, and developed in the open for the community, and by the community, with a little help from [Kenzan](http://kenzan.com).  We encourage anyone looking to participate to reach out via GitHub, Slack, Twitter, Meetup, whatever to find out how you can help.  Ultimately, we want this project, after its initial release, to be maintainable by the community so as to best grow and adapt to meet the needs of the community.
 
