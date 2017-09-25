@@ -4,8 +4,9 @@ The goal of Providence Geeks website is ultimately to help bring the Rhode Islan
 **Note:** As this space is intended more to document the actual capabilities and features of the website for users, information specific to the technologies of this project can be found in the [Technical Architecture] wiki.
 
 ## Features and Capabilities
-Continuing in the spirit laid out above, the current development plan for the MVP is to support some basic features for users
+Continuing in the spirit laid out above, the current development plan for the MVP is to support some basic features for users:
 1. Provide contact information about Providence Geeks (e.g. an about / contact section)
+1. Communicate branding and marketing efforts
 1. Provide [blog posts]() from the founders to discuss events, plans, etc
 1. Provide an [events calendar](), sourced from a curated list of Meetup.com groups
 
