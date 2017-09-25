@@ -59,7 +59,15 @@ Important tasks and efforts will be captured and tracked using GitHub's [Project
 As a good overview of all the technology used in the project is captured in the [Technical Architecture](https://github.com/ProvidenceGeeks/website-docs/wiki/Onboarding-Guide) wiki page, this section will focus just on how to setup a local development environment for developing either on the frontend or backend.
 
 ### Frontend
-TODO
+For frontend projects, the common setup will be based around [NodeJS](https://nodejs.org/) and leveraging it exclusively as the runtime environment for local development.  Although this should be covered in the project's README, general setup steps will include
+1.  Install NodeJS / npm
+1.  Install yarn `npm install -g yarn@^1.0.0`
+1.  Install project dependencies with `yarn install`
+
+Frontend projects will leverage:
+* [webpack](https://webpack.js.org/) for module bundling
+* [webpack-dev-server](https://webpack.js.org/configuration/dev-server/) for local development with file watching / live reload
+* [babel](https://babeljs.io/) to write ES2015+ JavaScript, and transpile down to supported ES5 JavaScript
 
 ### Backend
 TODO
