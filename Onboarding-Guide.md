@@ -1,19 +1,19 @@
 # Welcome
-The goal of the project is to be inclusive, respectful, helpful, and of course have fun!  To that end, it is important to provide a solid understanding of the some of the fundamental tools, concepts, and workflows used throughout this project, so here is that place!
+The goal of the Providence Geeks website project is not only to help foster and build a website for the local tech community, but to be inclusive, respectful, helpful, and of course have fun!  To that end, it is important to provide a solid understanding of the some of the fundamental tools, concepts, and workflows used throughout this project, so here is that place!
 
-And just a reminder, this information should be helpful to anyone, no matter what capacity they can contribute in!
+And just a reminder, this information should be helpful to anyone, no matter what capacity you can contribute in, be it code, documentation, or new ideas for the website!
 
 ## The Team
-The Providence Geeks website and supporting projects contained within this organization are being designed, documented, and developed in the open through a collaboration between Providence Geeks and [Kenzan](http://kenzan.com/), a software consulting services company headquartered in Pawtucket, RI.  The hope is to build up a great community and to encourage the long-term continued development of the project to _come_ from the community.  Below are some points of contact if you need some help directing any questions you have, or finding your way around the project.
+The Providence Geeks website and supporting projects contained within this organization are being designed, documented, and developed in the open through a collaboration between Providence Geeks and [Kenzan](http://kenzan.com/), a software consulting services company headquartered in Pawtucket, RI.  The hope is to build up a great community and to encourage the long-term continued development of the project to _come from_ the community.  Below are some points of contact if you need some help directing any questions you have, or finding your way around the project.
 
 ### Providence Geeks
-* Brian Jepson: Co-Founder (*@bjepson*)
+* Brian Jepson (**@bjepson**): Co-Founder
 * Joel Evans: Co-Founder
 
 ### Kenzan
-* Jon Stockdill: CTO (*@jon077*)
-* Owen Buckley: Director of Engineering (*@thescientist13*)
-* Kate Pisano: Training and Development Manager (*@kpisano*)
+* Jon Stockdill (**@jon077**): CTO
+* Owen Buckley (**@thescientist13**): Director of Engineering
+* Kate Pisano (**@kpisano**): Training and Development Manager
 
 ## Contributing Guidelines
 As best as possible, all projects will follow a similar structure for contributions and workflows, in particular adopting a single CoC (Code of Conduct).  All this information will be documented and maintained here and then each project will be required to include a [Contributing Guidelines](https://github.com/blog/1184-contributing-guidelines) document (CONTRIBUTING.md) that will link to this section of documentation, and then can additionally opt to provide any project specific guidelines, if they are warranted.
@@ -27,10 +27,10 @@ For now, the project will adopt the [Contributor Covenant](https://www.contribut
 There will be two general classifications of teams in this organization, with the only primary distinction being an ability to merge into a repository's `master` branch.
 
 #### Contributors
-By default, anyone invited into the organization will be put on the [*Contributors*](https://github.com/orgs/ProvidenceGeeks/teams/contributors) team.  This allows all invited participants to freely clone repositories, create branches, share branches, push their changes back, etc.  The only restriction here is that pushing directly to `master` or any other identified protected branch in a repo will be blocked, and require a maintainer's approval in the form of PR, in order to be merged.
+By default, anyone invited into the organization will be put on the [**Contributors**](https://github.com/orgs/ProvidenceGeeks/teams/contributors) team.  This allows all invited participants to freely clone repositories, create and share, push their changes up, etc.  The only restriction here is that pushing directly to `master` or any other identified protected branch in a repo will be blocked, and require a maintainer's approval in the form of PR, in order to be merged.
 
 #### Maintainers
-There are currently two *Maintainer* teams, one for [frontend](https://github.com/orgs/ProvidenceGeeks/teams/frontend-maintainers) and one for [backend](https://github.com/orgs/ProvidenceGeeks/teams/backend-maintainers).  These maintainer teams will be primarily responsible for ensuring contributor practices are followed for reviewing, approving, merging PRs, release management tasks, and in general helping the overall development and inflow of contributions into the project.
+There are currently two **Maintainer** teams, one for [frontend](https://github.com/orgs/ProvidenceGeeks/teams/frontend-maintainers) and one for [backend](https://github.com/orgs/ProvidenceGeeks/teams/backend-maintainers).  These maintainer teams will be primarily responsible for ensuring contributor practices are followed for reviewing, approving, merging PRs, release management tasks, and in general helping the overall development and inflow of contributions into the project.
 
 ### GitHub Workflows
 Given the above team permissions, all contributors will be able to push branches to a repo, and so will be expected to follow the feature branch workflow as detailed [here](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow).
@@ -44,14 +44,14 @@ Please consider these steps when opening a PR
 1. The entire body of work from the issue has been completed.
 1. If applicable, make sure the project's README or other relevant documentation is kept up-to date.
 1. All repositories will make use of GitHub's [issue and pull request templates](https://github.com/blog/2111-issue-and-pull-request-templates) feature.  Please follow and answer all these prompts to the best of your ability when opening a PR.
-1. After opening a PR, please be mindful of feedback and questions from reviewers.  Maintainers will assign a PR back to the author in the event further action items are needed from the PR author.
-1. As a general rule of 👍  for commit messages:
+1. After opening a PR, please be mindful of feedback and questions from reviewers.  Maintainers will assign a PR back to the author in the event further action items are needed
+1. As a general rule of 👍 for commit messages:
     * Use the present tense ("Add feature" not "Added feature")
     * And the imperative mood ("Move cursor to..." not "Moves cursor to...")
     * Also, limit the first line to 72 characters or less.  
 
 #### Project Management
-Important tasks and efforts will be captured and tracked using GitHub's [Project](https://help.github.com/articles/about-project-boards/) and [Milestone](https://help.github.com/articles/about-milestones/) features.  In the context of an agile like approach, the following interpretations will be applied
+Important tasks and efforts will be captured and tracked using GitHub's [Project](https://help.github.com/articles/about-project-boards/) and [Milestone](https://help.github.com/articles/about-milestones/) features.  In the context of an agile like approach, the following interpretations will be applied:
 * Project - Equivalent to a Sprint in agile, and should be used to track specific, timeboxed units of work, that result in the completion of a greater Milestone.  These can also be made at the organizational level, to capture work spanning multiple projects (like an Epic).
 * Milestone - Akin to a "fix version", or the sum of the work of a few sprints, like an MVP release, 2.x release, refactor, etc.  Milestones can span multiple sprints.
 
