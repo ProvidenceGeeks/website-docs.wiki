@@ -1,9 +1,71 @@
-How to setup the projects, links, definition of terms, contributing practices
+# Welcome
+The goal of the project is to be inclusive, respectful, helpful, and of course have fun!  To that end, it is important to provide a solid understanding of the some of the fundamental tools, concepts, and workflows used throughout this project, so here is that place!
 
-Topics (TODO)
-* Links / References / Contact Info
-* GitHub Workflows (feature branches, issues, PRs)
-* Teams, branch permissions
-* Contributing Guidelines (reference a CONTRIBUTING.md)
-* Technology
-* Development Environment(s)
+And just a reminder, this information should be helpful to anyone, no matter what capacity they can contribute in!
+
+## The Team
+The Providence Geeks website and supporting projects contained within this organization are being designed, documented, and developed in the open through a collaboration between Providence Geeks and [Kenzan](http://kenzan.com/), a software consulting services company headquartered in Pawtucket, RI.  The hope is to build up a great community and to encourage the long-term continued development of the project to _come_ from the community.  Below are some points of contact if you need some help directing any questions you have, or finding your way around the project.
+
+### Providence Geeks
+* Brian Jepson: Co-Founder (*@bjepson*)
+* Joel Evans: Co-Founder
+
+### Kenzan
+* Jon Stockdill: CTO (*@jon077*)
+* Owen Buckley: Director of Engineering (*@thescientist13*)
+* Kate Pisano: Training and Development Manager (*@kpisano*)
+
+## Contributing Guidelines
+As best as possible, all projects will follow a similar structure for contributions and workflows, in particular adopting a single CoC (Code of Conduct).  All this information will be documented and maintained here and then each project will be required to include a [Contributing Guidelines](https://github.com/blog/1184-contributing-guidelines) document (CONTRIBUTING.md) that will link to this section of documentation, and then can additionally opt to provide any project specific guidelines, if they are warranted.
+
+In general, the maintainers of this project will do their best to apprise all contributors (via Slack) of any meaningful changes to the Contributing Guidelines.
+
+### Code of Conduct
+For now, the project will adopt the [Contributor Covenant](https://www.contributor-covenant.org/version/1/4/code-of-conduct.html) as its default CoC.
+
+### Teams / Permissions
+There will be two general classifications of teams in this organization, with the only primary distinction being an ability to merge into a repository's `master` branch.
+
+#### Contributors
+By default, anyone invited into the organization will be put on the [*Contributors*](https://github.com/orgs/ProvidenceGeeks/teams/contributors) team.  This allows all invited participants to freely clone repositories, create branches, share branches, push their changes back, etc.  The only restriction here is that pushing directly to `master` or any other identified protected branch in a repo will be blocked, and require a maintainer's approval in the form of PR, in order to be merged.
+
+#### Maintainers
+There are currently two *Maintainer* teams, one for [frontend](https://github.com/orgs/ProvidenceGeeks/teams/frontend-maintainers) and one for [backend](https://github.com/orgs/ProvidenceGeeks/teams/backend-maintainers).  These maintainer teams will be primarily responsible for ensuring contributor practices are followed for reviewing, approving, merging PRs, release management tasks, and in general helping the overall development and inflow of contributions into the project.
+
+### GitHub Workflows
+Given the above team permissions, all contributors will be able to push branches to a repo, and so will be expected to follow the feature branch workflow as detailed [here](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow).
+
+#### Pull Requests
+Please consider these steps when opening a PR
+1. Your PR has an issue created for it (please make one if it doesn't exist 🙏 )
+1. Your branch name follows the expected naming convention `{issueType}/issue-{issueNumber}-description`, e.g. _bug/issue-111-fix-button-style_.  Issue type will be determined by the label added to the issue in GitHub by a maintainer.
+1. Unit tests have been added for code changes.
+1. There are no merge conflicts after having rebased against `master`.
+1. The entire body of work from the issue has been completed.
+1. If applicable, make sure the project's README or other relevant documentation is kept up-to date.
+1. All repositories will make use of GitHub's [issue and pull request templates](https://github.com/blog/2111-issue-and-pull-request-templates) feature.  Please follow and answer all these prompts to the best of your ability when opening a PR.
+1. After opening a PR, please be mindful of feedback and questions from reviewers.  Maintainers will assign a PR back to the author in the event further action items are needed from the PR author.
+1. As a general rule of 👍  for commit messages:
+    * Use the present tense ("Add feature" not "Added feature")
+    * And the imperative mood ("Move cursor to..." not "Moves cursor to...")
+    * Also, limit the first line to 72 characters or less.  
+
+#### Project Management
+Important tasks and efforts will be captured and tracked using GitHub's [Project](https://help.github.com/articles/about-project-boards/) and [Milestone](https://help.github.com/articles/about-milestones/) features.  In the context of an agile like approach, the following interpretations will be applied
+* Project - Equivalent to a Sprint in agile, and should be used to track specific, timeboxed units of work, that result in the completion of a greater Milestone.  These can also be made at the organizational level, to capture work spanning multiple projects (like an Epic).
+* Milestone - Akin to a "fix version", or the sum of the work of a few sprints, like an MVP release, 2.x release, refactor, etc.  Milestones can span multiple sprints.
+
+## Local Development
+As a good overview of all the technology used in the project is captured in the [Technical Architecture](https://github.com/ProvidenceGeeks/website-docs/wiki/Onboarding-Guide) wiki page, this section will focus just on how to setup a local development environment for developing either on the frontend or backend.
+
+### Frontend
+TODO
+
+### Backend
+TODO
+
+## Links / References
+* Slack: providencegeeks.slack.com
+* [Generating an SSH Key](https://help.github.com/articles/connecting-to-github-with-ssh/)
+* [Comparing Git Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
+* Best Practices for Managing an OSS Project in GitHub [blog post](http://techblog.kenzan.com/managing-open-source-project-github/) | [slides](https://docs.google.com/presentation/d/1DLP9PdopMO1Atg_IamTLCpucIMDdvVaR-SlsuC76zmI/)
