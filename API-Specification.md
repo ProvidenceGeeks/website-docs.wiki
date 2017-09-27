@@ -1,4 +1,94 @@
-How the backend API should work and what it should do.  TBD after the Application Design and Technical Architecture are completed
+## Overview
+This will detail the public APIs for the Providence Geeks website and how client can consume them and what to expect from the responses.  
 
-Notes:
-* Meetup.com affiliations - https://github.com/ProvidenceGeeks/website-docs/issues
+## API Design
+Following a micro-service, RESTful API approach and per the [Technical Architecture](https://github.com/ProvidenceGeeks/website-docs/wiki/Technical-Architecture), each resource will have the following in common:
+1. Sit behind API Gateway
+1. Run on its own dedicated EC2 instance
+1. Own all requests to a given endpoint
+1. Have a `.json` file for a data source, hosted in S3, backed by scheduled updates from an external service
+1. Be written in Java, based on [Spring Boot](https://projects.spring.io/spring-boot/)
+
+## Resources
+### Blog
+#### Overview
+The Blog API manages data around the WordPress external service.  WordPress will be used as a GUI by Providence Geeks admins, and that data will be exposed
+
+#### External Service Integration: WordPress
+**TODO: Notes About Integration, massaging data, normalizing data, API keys?**
+
+#### GET
+- Endpoint: `/api/blog`
+- Authentication: None
+- Request
+```
+curl http://<domain>/api/blog
+```
+- Response: An array of "blog" objects
+```javascript
+[{
+  "id": 1,
+  "title": "First blog post!"
+  "body": "This is where all the content goes!"
+  "image": "http://www.path.com/to/an/image"
+  "posted": 1506526717
+} , {
+  "id": 2,
+  "title": "Second blog post!"
+  "body": "This is where all the content goes!"
+  "image": "http://www.path.com/to/an/image"
+  "posted": 1603527717
+}, {
+  //...
+}]
+```
+### Events
+#### Overview
+The Events API manages data around event related data from external services.  Meetup.com will be used initially as a source of truth, with that data getting pulled in and saved in S3 by a Lambda function and made available to the Events API.  The groups to be queried from Meetup.com and saved will be maintained in a static properties file within the project.
+
+#### External Service Integration: Meetup.com
+The current group
+**TODO: Notes About Integration, massaging data, normalizing data, API keys?**
+
+Meetup.com Group Affiliations
+- [ProvJS](https://www.meetup.com/Prov-JS/)
+- [Kenzan Providence Hack Night](https://www.meetup.com/Kenzan-Providence-Hack-Nights/events/243300904/)
+- [Girl Develop It Providence](https://www.meetup.com/Girl-Develop-It-Providence/)
+- [Tech Collective Meetups](https://www.meetup.com/Tech-Collective-Meetups/)
+- [MojoTech Meetups](https://www.meetup.com/MojoTech-Meetups/)
+- [Rhode Island Makers, MicroControllers, and Robotics](https://www.meetup.com/Rhode-Island-Makers-Microcontrollers-Robotics-Meetup/)
+- [Providence UX Meetup](https://www.meetup.com/ux-meetup/)
+- [Intracity Geeks](https://www.meetup.com/IntraCityGeeks/)
+- [The Wordpress RI Meetup Group](https://www.meetup.com/WordPressRI/)
+
+#### GET
+- Endpoint: `/api/events`
+- Authentication: None
+- Request:
+```
+curl http://<domain>/api/events
+```
+- Response: An array of "event" objects
+```javascript
+[{
+  "id": 1,
+  "name": "A cool meetup event"
+  "description": "This is where the description goes!"
+  "group": "Prov.JS",
+  "startTime": 1506526717,
+  "endTime": 1506526717,
+  "link": "https://www.meetup.com/Prov-JS/events/242770905/"
+  "type": "meetup"
+} , {
+  "id": 2,
+  "name": "Our cool tech event"
+  "description": "This is where the description goes!"
+  "group": "Kenzan Hack Night",
+  "startTime": 1606526717,
+  "endTime": 1606526717,
+  "link": "https://www.meetup.com/Kenzan-Providence-Hack-Nights/events/243300904/"
+  "type": "meetup"
+}, {
+  //...
+}]
+```
