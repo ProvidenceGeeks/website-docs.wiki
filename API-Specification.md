@@ -12,10 +12,9 @@ Following a micro-service, RESTful API approach and per the [Technical Architect
 ## Resources
 ### Blog
 #### Overview
-The Blog API manages data around the WordPress external service.  WordPress will be used as a GUI by Providence Geeks admins, and that data will be exposed
+The Blog API manages data around the WordPress external service.  WordPress will be used as a GUI by Providence Geeks admins, and that data will be exposed through this API.  
 
-#### External Service Integration: WordPress
-**TODO: Notes About Integration, massaging data, normalizing data, API keys?**
+For more information on integration with Meetup.com please [this doc](https://github.com/ProvidenceGeeks/website-docs/wiki/External-Service:-Meetup.com).
 
 #### GET
 - Endpoint: `/api/blog`
@@ -46,9 +45,7 @@ curl http://<domain>/api/blog
 #### Overview
 The Events API manages data around event related data from external services.  Meetup.com will be used initially as a source of truth, with that data getting pulled in and saved in S3 by a Lambda function and made available to the Events API.  The groups to be queried from Meetup.com and saved will be maintained in a static properties file within the project.
 
-#### External Service Integration: Meetup.com
-The current group
-**TODO: Notes About Integration, massaging data, normalizing data, API keys?**
+For more information on integration with Meetup.com please [this doc](https://github.com/ProvidenceGeeks/website-docs/wiki/External-Service:-WordPress).
 
 Meetup.com Group Affiliations
 - [ProvJS](https://www.meetup.com/Prov-JS/)
