@@ -17,51 +17,71 @@ TODO / TBD
 As of now, a single page, "Home", will be available to present the above features and capabilities outlined above
 
 ### Home Page
-* Description: The home page will present the user with a series of latest blog posts as well as the events calendar
+* Description: The home page will present the user with a series of latest blog posts as well as the events calendar.
 * Backend Service Dependencies: None
 * Capabilities
-    * Show a [Header](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#header)
-    * Show a [Footer](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#footer)
+    * Show the [Header](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#header)
+    * Show the [Footer](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#footer)
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
-    * Show an [Events Calendar](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-calendar)
+    * Show the [Events Calendar](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-calendar)
+
+**TODO**
+1. **Image**
 
 ## Components
-The various component level, feature specific "building blocks" used throughout the application
+These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
 
 ### Blog Posts
-* Description: The blog will contain any prominent logo and branding, as well as any site navigation
+* Description: The blog posts component will show the latest posts returned from the backend Blog API.
 * Backend Service Dependencies: [Blog](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog)
 * Capabilities:
-    * xyz
-    * abc 
+    1. Should show the last two blog posts w/title, image, description, post excerpt, and a "show more" link
+    1. Show more link should expand to reveal the rest of the blog post's content
+    1. A link should sit below the bottom most post to reveal more posts (by 3 count) and continue to appear and reveal until all posts are visible
+
+**TODO**
+1. **Image**
 
 ### Events Calendar
-* Description: The events calendar will contain any prominent logo and branding, as well as any site navigation
+* Description: The events calendar will show the current month and any events occurring on those days.  It should allow the user to navigate forwards and backwards one month at a time.
 * Backend Service Dependencies: [Events](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events)
 * Capabilities:
-    * xyz
-    * abc 
+    1. Display the current month days x weeks
+    1. Have left / right arrow navigation to load previous and next month, respectively
+    1. If there is an event, a badge counter should show on that particular day's tile
+    1. Hovering over the counter should reveal a list to the right with the events available on that day
+    1. Hovering over the list of events should reveal a balloon with basic metadata about the event like title, group, start time, and link to the page on the external site (e.g. Meetup.com)
+
+**TODO**
+1. **Image**
 
 ### Footer
-* Description: The footer will contain copyright and contact information\
+* Description: The footer will contain copyright and contact information
 * Backend Service Dependencies: None
 * Capabilities:
-    * xyz
-    * abc
+    * Show a copyright `copyright Providence Geeks 2017`
+    * Show contact info
+
+**TODO**
+1. **Image**
+2. **Contact Info**
 
 ### Header
 * Description: The header will contain any prominent logo and branding, as well as any needed site navigation
 * Backend Service Dependencies: None
 * Capabilities:
-    * xyz
-    * abc 
+    1. ???
+    1. ??? 
+
+**TODO**
+1. **Image**
 
 ## Services
 Backend services will be available to the application to consume from and to display data on the page.  Technical implementation details can be found [here](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification).
 
 ### Blog
-At present, will return blog posts made for the website at the endpoint _/api/blog/_.
+At present, will return blog posts made for the website at the endpoint` GET _/api/blog/_` .
 
 ### Events
-At present, will return a curated list of Meetup.com events at the endpoint _/api/events/_
+At present, will return a curated list of Meetup.com events at the endpoint `GET _/api/events/_`.
 
