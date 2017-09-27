@@ -10,4 +10,4 @@
 // basic example of how to use / consume the API
 
 ### Integration with PVD Geeks
-Specifics to the Geeks website, like affiliations, special query, etc
+// Specifics to the Geeks website like affiliations, special querys, etc
