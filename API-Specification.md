@@ -10,7 +10,7 @@ Following a micro-service, RESTful API approach and per the [Technical Architect
 1. Be written in Java, based on [Spring Boot](https://projects.spring.io/spring-boot/)
 
 ## Resources
-### Blog
+### Posts
 #### Overview
 The Blog API manages data around the WordPress external service.  WordPress will be used as a GUI by Providence Geeks admins, and that data will be exposed through this API.  
 
