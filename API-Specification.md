@@ -12,18 +12,18 @@ Following a micro-service, RESTful API approach and per the [Technical Architect
 ## Resources
 ### Posts
 #### Overview
-The Blog API manages data around the WordPress external service.  WordPress will be used as a GUI by Providence Geeks admins, and that data will be exposed through this API.  
+The Posts API manages data around the WordPress external service.  WordPress will be used as a GUI by Providence Geeks admins, and that data will be exposed through this API.  
 
 For more information on integration with Meetup.com please [this doc](https://github.com/ProvidenceGeeks/website-docs/wiki/External-Service:-Meetup.com).
 
 #### GET
-- Endpoint: `/api/blog`
+- Endpoint: `/api/posts`
 - Authentication: None
 - Request
 ```
-curl http://<domain>/api/blog
+curl http://<domain>/api/posts
 ```
-- Response: An array of "blog" objects
+- Response: An array of "blog post" objects
 ```javascript
 [{
   "id": 1,
