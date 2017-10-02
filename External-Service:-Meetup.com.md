@@ -36,7 +36,9 @@ Example:
 
 Getting a list of meetups for Kenzan's Providence Hack Night.
 
-~ send search data with GET request
-curl --request GET 'http://www.meetup.com/results?search_query=my_keyword'
+Below is the cURL request:
+$ curl -X GET \https://api.meetup.com/Kenzan-Providence-Hack-Nights/events
 
--> Where my_keyword in our case would be Kenzan’s Providence Hack night
+Below is the response:
+
+[{"created":1505223691000,"id":"243301110","name":"Getting Started With Serverless Architecture (FaaS)","status":"upcoming","time":1509055200000,"updated":1505223691000,"utc_offset":-14400000,"waitlist_count":0,"yes_rsvp_count":13,"venue":{"id":24107943,"name":"Kenzan -  Hope Artiste Village, #701","lat":41.863304138183594,"lon":-71.3995590209961,"repinned":false,"address_1":"999 Main St.","city":"Pawtucket","country":"us","localized_country_name":"USA","zip":"","state":"RI"},"group":{"created":1419357775000,"name":"Kenzan Providence Hack Nights","id":18270544,"join_mode":"open","lat":41.869998931884766,"lon":-71.38999938964844,"urlname":"Kenzan-Providence-Hack-Nights","who":"Hackers","localized_location":"Pawtucket, RI","region":"en_US"},"link":"https://www.meetup.com/Kenzan-Providence-Hack-Nights/events/243301110/","description":"<p>In this meetup we'll learn about what a serverless architecture is and why they are growing in popularity. </p> <p>We will discuss the key players in a serverless API build on the AWS platform, then build our own API from scratch using AWS API Gateway and Lambda functions.</p> <p>//  \u2014\u2014\u2014\u2014 Schedule \u2014\u2014\u2014\u2014 </p> <p>6:00pm - Doors open for everyone; snacks and beverages available.</p> <p>6:30pm - Presentation by Marie Schmidt</p> <p>7:00pm - Networking Break</p> <p>7:15 pm - AWS API Gateway demo/lab</p> <p>// \u2014\u2014\u2014\u2014                 \u2014\u2014\u2014\u2014\u2014</p> ","visibility":"public"}]Kenzan’s-MacBook-Pro:~
