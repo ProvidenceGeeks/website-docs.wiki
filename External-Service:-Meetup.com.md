@@ -36,7 +36,7 @@ Example:
 
 Getting a list of meetups for Kenzan's Providence Hack Night.
 
-# send search data with GET request
+~ send search data with GET request
 curl --request GET 'http://www.meetup.com/results?search_query=my_keyword'
 
-~ Where my_keyword in our case would be Kenzan’s Providence Hack night
+-> Where my_keyword in our case would be Kenzan’s Providence Hack night
