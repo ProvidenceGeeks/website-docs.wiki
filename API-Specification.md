@@ -6,7 +6,7 @@ Following a micro-service, RESTful API approach and per the [Technical Architect
 1. Sit behind API Gateway
 1. Run on its own dedicated EC2 instance
 1. Own all requests to a given endpoint
-1. Have a `.json` file for a data source, hosted in S3, backed by scheduled updates from an external service
+1. Gets data from a `.json` file, hosted in S3, which is written to by a Lambda service.  This Lambda service would be fetching data from an external service (like Meetup.com)
 1. Be written in Java, based on [Spring Boot](https://projects.spring.io/spring-boot/)
 
 ## Resources
