@@ -25,7 +25,7 @@ Explanation:
 1. `args` -- _zip_, _radius_, & _category_ limit the results by geography and area of interest
 1. `order` -- how to order the results, in this case by # of members. To reverse the sorting order, you include the parameter `desc=desc` or `desc=true`.
 
-#### Authentication:
+### Authentication:
 Most Meetup API endpoints require member authentication for context. There are different authentication methods suggested for different kinds of applications.
 For detail information about authentication, visit https://www.meetup.com/meetup_api/auth/
 
