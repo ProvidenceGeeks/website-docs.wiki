@@ -15,7 +15,7 @@ Meetup API uses a set of core methods and a common request format. These are com
 
 The Meetup API supports the Cross-Origin Resource Sharing (CORS) specification which allows browser clients hosted on a domain other than api.meetup.com to communicate directly with the API.
 		
-### Example below shows an API call that lists Meetup groups near a specified location.
+#### Example below shows an API call that lists Meetup groups near a specified location.
 
 URL: https://api.meetup.com1/find/groups2?zip=11211&radius=1&category=253&order=members4
 
