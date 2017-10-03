@@ -35,5 +35,8 @@ The above endpoint will return a collection of all the post entities.
 `POST http://<your-wordpress-domain>/wp/v2/posts`
 `PUT http://<your-wordpress-domain>/wp/v2/posts/100`
 
+### Authentication
+TODO
+
 ### Integration with PVD Geeks
 For integration with Providence Geeks, and WordPress site will be built and expose endpoints for consuming Providence Geeks posts.  The details of this will came in Sprint 2 of the project.
