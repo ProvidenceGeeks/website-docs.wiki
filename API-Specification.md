@@ -9,6 +9,18 @@ Following a micro-service, RESTful API approach and per the [Technical Architect
 1. Gets data from a `.json` file, hosted in S3, which is written to by a Lambda service.  This Lambda service would be fetching data from an external service (like Meetup.com)
 1. Be written in Java, based on [Spring Boot](https://projects.spring.io/spring-boot/)
 
+## Starting a new API repo
+Backend API projects will use Spring Boot.  To spin up a new API project, please follow these steps
+1. In order to create a new project, go to [Spring Initializer](http://start.spring.io).  
+2. Select a Maven project and enter the group (*com.providencegeeks*) and artifact (*website-api-xxx*). 
+3. Add dependencies
+    * Rest Repositories
+    * Web
+4. A zip file of the project would be downloaded
+5. Open it in the root of the repository
+6. Make sure to .gitignore IDE and Maven generated files (_.classpath_, _.settings/_, _target/_, etc)
+7. Commit the changes
+
 ## Resources
 ### Posts
 #### Overview

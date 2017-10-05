@@ -77,8 +77,21 @@ Frontend projects will leverage:
 * [webpack-dev-server](https://webpack.js.org/configuration/dev-server/) for local development with file watching / live reload
 * [babel](https://babeljs.io/) to write ES2015+ JavaScript, and transpile down to supported ES5 JavaScript
 
-### Backend
-TODO
+### Backend (API)
+To develop any of the backend APIs, you will need a couple of things to get started, including installing Java, Maven, and picking an IDE for your development.
+
+#### 1) How to install Java
+How to install Java???
+
+#### 2) How to install Maven
+[Maven](https://maven.apache.org/) is a build tool for Java projects and is usually executed through the binary command `mvn`.  For this website project through, all API repositories will come with two files at the root of the project, _mvncw_ and _mvnw.cmd_.  These files are wrappers for the Maven binary and allow you to run the Maven project without having Maven installed and present on the path. It downloads the correct Maven version if it's not found.
+
+#### 3) IDE
+Java development on any platform often benefits from the use of an Integrated Development Environment (IDE), which provides a more fluid workflow between writing, compiling, running, debugging, and packaging Java code than a simple text editor and the command line. Different IDEs offer unique features and are often suited for different kinds of Java development. These IDEs are industry leaders and offer substantial support for OS X:
+- [Eclipse IDE](http://www.eclipse.org) for Java Developers is a free download.
+- [Netbeans IDE](http://www.netbeans.org) is a free download.  
+- [Jetbrains IntelliJ IDEA](http://www.jetbrains.com/idea/) requires a license for continued use after a trial period.  
+- [Xcode](http://developer.apple.com/tools/xcode/) is a free download with a free account from the Apple Developer Connection.
 
 ## Links / References
 * Slack: providencegeeks.slack.com
