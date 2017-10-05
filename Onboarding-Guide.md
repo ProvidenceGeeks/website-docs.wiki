@@ -55,7 +55,7 @@ To ensure an effective task tracking, please use below as a guide on how to move
     * TODO: development has not started.
     * IN PROGRESS: development work is initiated and in progress.
     * IN REVIEW: development work is completed and PR is submitted.
-    * TEST: PR is merged and ready for Quality Assurance Testing. (This step may not be applicable for certain tasks, such as platform setups and discovery work, etc.)
+    * TEST: PR is merged by the maintainers and ready for Quality Assurance Testing. (This step may not be applicable for certain tasks, such as platform setups and discovery work, etc.)
     * DONE: Test passed in both Development and Production environments.
 
 #### Project Management
