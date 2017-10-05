@@ -76,16 +76,7 @@ To develop any of the backend APIs, you will need a couple of things to get star
 JRE (Java Runtime Environment) is needed for running Java programs. JDK (Java Development Kit), which includes JRE plus the development tools (such as compiler and debugger), is needed for writing as well as running Java programs. Hence, it is recommended to [install](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html) the JDK, which includes JRE.
 
 #### 2) How to install Maven
-[Maven](https://maven.apache.org/) is a build tool for Java projects and is usually executed through the binary command `mvn`.  For this website project through, all API repositories will come with two files at the root of the project, _mvncw_ and _mvnw.cmd_.  These files are wrappers for the Maven binary and allow you to run the Maven project without having Maven installed and present on the path. It downloads the correct Maven version if it's not found.
-
-To install the latest version of Maven:
-
-`brew update`   
-`brew install maven`
-
-Copy the version number (3.3.9) to your Clipboard.  
-Verify install: `mvn -version`     
-Confirm the path: `which mvn`    
+[Maven](https://maven.apache.org/) is a build tool for Java projects and is usually executed through the binary command `mvn`.  For this website project through, all API repositories will come with two files at the root of the project, _mvncw_ and _mvnw.cmd_.  These files are wrappers for the Maven binary and allow you to run the Maven project without having Maven installed and present on the path. It downloads the correct Maven version if it's not found.   
 
 Basic Operations with Maven:
 
