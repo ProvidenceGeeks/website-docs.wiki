@@ -72,10 +72,10 @@ Frontend projects will leverage:
 ### Backend (API)
 To develop any of the backend APIs, you will need a couple of things to get started, including installing Java, Maven, and picking an IDE for your development.
 
-#### How to install Java 8
+#### 1) How to install Java 8
 JRE (Java Runtime Environment) is needed for running Java programs. JDK (Java Development Kit), which includes JRE plus the development tools (such as compiler and debugger), is needed for writing as well as running Java programs. Hence, it is recommended to [install](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html) the JDK, which includes JRE.
 
-#### How to install Maven
+#### 2) How to install Maven
 [Maven](https://maven.apache.org/) is a build tool for Java projects and is usually executed through the binary command `mvn`.  For this website project through, all API repositories will come with two files at the root of the project, _mvncw_ and _mvnw.cmd_.  These files are wrappers for the Maven binary and allow you to run the Maven project without having Maven installed and present on the path. It downloads the correct Maven version if it's not found.
 
 To install the latest version of Maven:
