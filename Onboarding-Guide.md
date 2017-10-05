@@ -68,7 +68,7 @@ As a good overview of all the technology used in the project is captured in the 
 
 ### Frontend
 For frontend projects, the common setup will be based around [NodeJS](https://nodejs.org/) and leveraging it exclusively as the runtime environment for local development.  Although this should be covered in the project's README, general setup steps will include
-1.  Install NodeJS / npm
+1.  [Install](https://nodejs.org/en/download/) NodeJS / npm
 1.  Install yarn `npm install -g yarn@^1.0.0`  // might require `sudo`
 1.  Install project dependencies with `yarn install`
 
@@ -80,11 +80,24 @@ Frontend projects will leverage:
 ### Backend (API)
 To develop any of the backend APIs, you will need a couple of things to get started, including installing Java, Maven, and picking an IDE for your development.
 
-#### 1) How to install Java
-How to install Java???
+#### 1) How to install Java 8
+JRE (Java Runtime Environment) is needed for running Java programs. JDK (Java Development Kit), which includes JRE plus the development tools (such as compiler and debugger), is needed for writing as well as running Java programs. Hence, it is recommended to [install](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html) the JDK, which includes JRE.
 
 #### 2) How to install Maven
-[Maven](https://maven.apache.org/) is a build tool for Java projects and is usually executed through the binary command `mvn`.  For this website project through, all API repositories will come with two files at the root of the project, _mvncw_ and _mvnw.cmd_.  These files are wrappers for the Maven binary and allow you to run the Maven project without having Maven installed and present on the path. It downloads the correct Maven version if it's not found.
+[Maven](https://maven.apache.org/) is a build tool for Java projects and is usually executed through the binary command `mvn`.  For this website project through, all API repositories will come with two files at the root of the project, _mvncw_ and _mvnw.cmd_.  These files are wrappers for the Maven binary and allow you to run the Maven project without having Maven installed and present on the path. It downloads the correct Maven version if it's not found.   
+
+Basic Operations with Maven:
+
+- create java project: `mvn archetype:create -DgroupId=org.yourcompany.project -DartifactId=application   `   
+- create web project:  `mvn archetype:create -DgroupId=org.yourcompany.project -DartifactId=application -DarchetypeArtifactId=maven-archetype-webapp`     
+- clean project:    `mvn clean`     
+- validate project: `mvn validate `    
+- compile project:  `mvn compile `   
+- test project:     `mvn test`   
+- package project:  `mvn package`     
+- verify project:   `mvn verify`   
+- install project:  `mvn install`   
+- deploy project:   `mvn deploy`   
 
 #### 3) IDE
 Java development on any platform often benefits from the use of an Integrated Development Environment (IDE), which provides a more fluid workflow between writing, compiling, running, debugging, and packaging Java code than a simple text editor and the command line. Different IDEs offer unique features and are often suited for different kinds of Java development. These IDEs are industry leaders and offer substantial support for OS X:
