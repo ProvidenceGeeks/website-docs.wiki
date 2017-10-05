@@ -73,37 +73,7 @@ Frontend projects will leverage:
 To develop any of the backend APIs, you will need a couple of things to get started, including installing Java, Maven, and picking an IDE for your development.
 
 #### How to install Java 8
-JRE (Java Runtime Environment) is needed for running Java programs. JDK (Java Development Kit), which includes JRE plus the development tools (such as compiler and debugger), is needed for writing as well as running Java programs. Hence, it is recommended to install the JDK, which includes JRE.
-
-
-##### Step 1. Check if JDK has been Pre-Installed    
-Open a "Terminal" (Search "Terminal"; or Finder ⇒ Go ⇒ Utilities ⇒ Terminal) and issue this command:
-
-`javac -version`
-
-- If a JDK version number is returned (e.g., JDK 1.x.x), then JDK has already been installed. If the JDK version is prior to 1.7, proceed to Step 2 to install the latest JDK.
-- If message "command not found" appears, JDK is NOT installed. Proceed to the "Step 3: Install JDK".
-- If message "To open javac, you need a Java runtime" appears, select "Install" and follow the instructions to install JDK. 
-
-##### Step 2. Download JDK
-1. Goto Java SE download site [http://www.oracle.com/technetwork/java/javase/downloads/index.html](http://www.oracle.com/technetwork/java/javase/downloads/index.html). 
-1. Under "Java Platform, Standard Edition" ⇒ "Java SE 8u{xx}" ⇒ Click the "JDK Download" button
-1. Check "Accept License Agreement" 
-1. Choose your operating platform, e.g., "Mac OS X" (jdk-8u{xx}-macosx-x64.dmg). Download the installer.
-
-##### Step 3. Install JDK/JRE
-1. Double-click the downloaded Disk Image (DMG) file. Follow the screen instructions to install JDK/JRE.  
-1. Eject the DMG file.  
-1. To verify your installation, open a "Terminal" and issue these commands.     
-```
-$ javac -version
-javac 1.8.0_25
-
-$ java -version
-java version "1.8.0_25"
-Java(TM) SE Runtime Environment (build 1.8.0_25-b17)
-Java HotSpot(TM) 64-Bit Server VM (build 25.25-b02, mixed mode)
-```
+JRE (Java Runtime Environment) is needed for running Java programs. JDK (Java Development Kit), which includes JRE plus the development tools (such as compiler and debugger), is needed for writing as well as running Java programs. Hence, it is recommended to [install](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html) the JDK, which includes JRE.
 
 #### How to install Maven
 [Maven](https://maven.apache.org/) is a build tool for Java projects and is usually executed through the binary command `mvn`.  For this website project through, all API repositories will come with two files at the root of the project, _mvncw_ and _mvnw.cmd_.  These files are wrappers for the Maven binary and allow you to run the Maven project without having Maven installed and present on the path. It downloads the correct Maven version if it's not found.
