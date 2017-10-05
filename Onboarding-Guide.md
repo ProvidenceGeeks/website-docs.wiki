@@ -119,18 +119,16 @@ Confirm the path: `which mvn`
 
 Basic Operations with Maven:
 
-create java project: `mvn archetype:create -DgroupId=org.yourcompany.project -DartifactId=application   `   
-create web project:  
-`mvn archetype:create -DgroupId=org.yourcompany.project -DartifactId=application`
-`-DarchetypeArtifactId=maven-archetype-webapp`     
-clean project:    `mvn clean`     
-validate project: `mvn validate `    
-compile project:  `mvn compile `   
-test project:     `mvn test`   
-package project:  `mvn package`     
-verify project:   `mvn verify`   
-install project:  `mvn install`   
-deploy project:   `mvn deploy`   
+- create java project: `mvn archetype:create -DgroupId=org.yourcompany.project -DartifactId=application   `   
+- create web project:  `mvn archetype:create -DgroupId=org.yourcompany.project -DartifactId=application -DarchetypeArtifactId=maven-archetype-webapp`     
+- clean project:    `mvn clean`     
+- validate project: `mvn validate `    
+- compile project:  `mvn compile `   
+- test project:     `mvn test`   
+- package project:  `mvn package`     
+- verify project:   `mvn verify`   
+- install project:  `mvn install`   
+- deploy project:   `mvn deploy`   
 
 #### 3) IDE
 Java development on any platform often benefits from the use of an Integrated Development Environment (IDE), which provides a more fluid workflow between writing, compiling, running, debugging, and packaging Java code than a simple text editor and the command line. Different IDEs offer unique features and are often suited for different kinds of Java development. These IDEs are industry leaders and offer substantial support for OS X:
