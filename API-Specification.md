@@ -14,9 +14,9 @@ Backend API projects will use Spring Boot.  To spin up a new API project, please
 1. In order to create a new project, go to [Spring Initializer](http://start.spring.io).  
 2. Select a Maven project and enter the group (*com.providencegeeks*) and artifact (*website-api-xxx*). 
 3. Add dependencies
-  * Rest Repositories
-  * Web. 
-4. A zip file of the project would be downloaded. 
+    * Rest Repositories
+    * Web
+4. A zip file of the project would be downloaded
 5. Open it in the root of the repository
 6. Make sure to .gitignore IDE and Maven generated files (_.classpath_, _.settings/_, _target/_, etc)
 7. Commit the changes
