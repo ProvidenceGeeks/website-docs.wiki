@@ -98,6 +98,12 @@ Java development on any platform often benefits from the use of an Integrated De
 - [Jetbrains IntelliJ IDEA](http://www.jetbrains.com/idea/) requires a license for continued use after a trial period.  
 - [Xcode](http://developer.apple.com/tools/xcode/) is a free download with a free account from the Apple Developer Connection.
 
+### Lambda
+Lambda projects will be written in JavaScript, targetting NodeJS v6.10 natively.  To setup for local Lambda development, follow these steps (currently same as the frontend)
+1.  [Install](https://nodejs.org/en/download/) NodeJS / npm
+1.  Install yarn `npm install -g yarn@^1.0.0`  // might require `sudo`
+1.  Install project dependencies with `yarn install`
+
 ## Links / References
 * Slack: providencegeeks.slack.com
 * [Generating an SSH Key](https://help.github.com/articles/connecting-to-github-with-ssh/)
