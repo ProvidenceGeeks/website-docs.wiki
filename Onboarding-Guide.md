@@ -50,6 +50,14 @@ Please consider these steps when opening a PR
     * And the imperative mood ("Move cursor to..." not "Moves cursor to...")
     * Also, limit the first line to 72 characters or less.  
 
+#### Issue Status Transition
+To ensure an effective task tracking, please use below as a guide on how to move issues via swim-lane in a project board:
+* TODO: development has not started.
+* IN PROGRESS: development work is initiated and in progress.
+* IN REVIEW: development work is completed and PR is submitted.
+* TEST: PR is merged by the maintainers and ready for Quality Assurance Testing. (This step may not be applicable for certain tasks, such as platform setups and discovery work, etc.)
+* DONE: Test passed in both Development and Production environments.
+
 #### Project Management
 Important tasks and efforts will be captured and tracked using GitHub's [Project](https://help.github.com/articles/about-project-boards/) and [Milestone](https://help.github.com/articles/about-milestones/) features.  In the context of an agile like approach, the following interpretations will be applied:
 * Project - Equivalent to a Sprint in agile, and should be used to track specific, timeboxed units of work, that result in the completion of a greater Milestone.  These can also be made at the organizational level, to capture work spanning multiple projects (like an Epic).
