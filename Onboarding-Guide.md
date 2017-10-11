@@ -56,7 +56,7 @@ Important tasks and efforts will be captured and tracked using GitHub's [Project
 * Milestone - Akin to a "fix version", or the sum of the work of a few sprints, like an MVP release, 2.x release, refactor, etc.  Milestones can span multiple sprints.
 
 #### Issue Transition flow:
-Below Issue transition will be followed in a project board (swimlane):
+Below Issue transition flow will be followed in a project board:
 
 | State             | Who Transitions               | Assignee    | Status   |
 | --------------- | ------------------------------- | ----------- | --------- |
