@@ -55,6 +55,20 @@ Important tasks and efforts will be captured and tracked using GitHub's [Project
 * Project - Equivalent to a Sprint in agile, and should be used to track specific, timeboxed units of work, that result in the completion of a greater Milestone.  These can also be made at the organizational level, to capture work spanning multiple projects (like an Epic).
 * Milestone - Akin to a "fix version", or the sum of the work of a few sprints, like an MVP release, 2.x release, refactor, etc.  Milestones can span multiple sprints.
 
+#### Issue Transition flow:
+Below Issue transition will be followed in a project board (swimlane):
+
+| State             | Who Transitions               | Assignee    | Status   |
+| --------------- | ------------------------------- | ----------- | --------- |
+| TODO             | N/A                            | Contributor |Task within the sprint; development did not start|
+| IN PROGRESS  | Contributor                        | Contributor |dev work is initiated and in progress|
+| IN REVIEW      | Contributor                      | Team Lead   |dev work is completed and PR is submitted|
+| TEST           | Team Lead | Tester/Product Owner |PR is merged by the maintainer and ready for Testing|
+| DONE| Tester/Product Owner | Tester/Product Owner|Test passed in both Development and Production environments.| 
+
+* Note 1. "TEST" step may not be applicable for certain tasks, such as platform setups and discovery work, etc.
+* Note 2. "TEST" at this state refers to Integration/E2E testing while unit test should be done prior to this.
+
 ## Local Development
 As a good overview of all the technology used in the project is captured in the [Technical Architecture](https://github.com/ProvidenceGeeks/website-docs/wiki/Onboarding-Guide) wiki page, this section will focus just on how to setup a local development environment for developing either on the frontend or backend.
 
