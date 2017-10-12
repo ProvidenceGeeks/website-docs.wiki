@@ -60,8 +60,10 @@ These are the various component level, feature specific "building blocks" used t
 * Backend Service Dependencies: None
 * Capabilities:
     * Show a copyright `copyright Providence Geeks 2017`
-    * Show Facebook logo with link to Facebook page
-    * Show Twitter logo with link to Twitter profile
+    * Show three Social Networking Services' icons on the top right of the header component:
+          * Show Facebook logo icon with link to Facebook page
+          * Show Twitter logo icon with link to Twitter profile 
+          * Show Slack log icon with link to .... //TODO
 
 **TODO**
 1. **Image**
