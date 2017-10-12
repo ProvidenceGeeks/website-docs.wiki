@@ -59,8 +59,8 @@ These are the various component level, feature specific "building blocks" used t
 * Description: The footer will contain copyright and contact information
 * Backend Service Dependencies: None
 * Capabilities:
-    * Show a copyright `copyright Providence Geeks 2017`
-    * Show three Social Networking Services' icons in the footer component:
+    1. Show a copyright `copyright Providence Geeks 2017`
+    2. Show three Social Networking Services' icons in the footer component:
           * Show Facebook logo icon with link to Facebook page
           * Show Twitter logo icon with link to Twitter profile 
           * Show Slack log icon with link to .... //TODO
