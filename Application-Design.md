@@ -60,7 +60,7 @@ These are the various component level, feature specific "building blocks" used t
 * Backend Service Dependencies: None
 * Capabilities:
     * Show a copyright `copyright Providence Geeks 2017`
-    * Show three Social Networking Services' icons on the top right of the header component:
+    * Show three Social Networking Services' icons in the footer component:
           * Show Facebook logo icon with link to Facebook page
           * Show Twitter logo icon with link to Twitter profile 
           * Show Slack log icon with link to .... //TODO
@@ -73,8 +73,11 @@ These are the various component level, feature specific "building blocks" used t
 * Description: The header will contain any prominent logo and branding, as well as any needed site navigation
 * Backend Service Dependencies: None
 * Capabilities:
-    1. ???
-    1. ??? 
+    1. Show three Social Networking Services' icons on the top right of the header component:
+          * Show Facebook logo icon with link to Facebook page
+          * Show Twitter logo icon with link to Twitter profile 
+          * Show Slack log icon with link to .... //TODO
+    2. ??? 
 
 **TODO**
 1. **Image**
