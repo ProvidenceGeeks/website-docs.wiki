@@ -60,10 +60,14 @@ These are the various component level, feature specific "building blocks" used t
 * Backend Service Dependencies: None
 * Capabilities:
     1. Show a copyright `copyright Providence Geeks 2017`
-    2. Show three Social Networking Services' icons in the footer component:
+    2. Providence Geeks Logo is placed at the left-hand side of the footer
+    3. Show three Social Networking Services' icons in the footer component:
           * Show Facebook logo icon with link to Facebook page
           * Show Twitter logo icon with link to Twitter profile 
-          * Show Slack log icon with link to .... //TODO
+          * Show Slack log icon with links to ProvidenceGeeks/slack sign-in page // Clarify and discuss 10/13
+    4. Orientation of the SNS logos/texts:
+          * Facebook logo/texts on the left, Twitter in the middle, and Slack placed on the right
+ 
 
 **TODO**
 1. **Image**
@@ -76,8 +80,11 @@ These are the various component level, feature specific "building blocks" used t
     1. Show three Social Networking Services' icons on the top right of the header component:
           * Show Facebook logo icon with link to Facebook page
           * Show Twitter logo icon with link to Twitter profile 
-          * Show Slack log icon with link to .... //TODO
-    2. ??? 
+          * Show Slack log icon with link to ProvidenceGeeks/slack sign-in page // Clarify and discuss 10/13
+    2. Hover over each SNS icons displays a pop-up:
+          * "Like Us" for Facebook icon
+          * "follow Us" for twitter icon
+          * "Join Us" for Slack
 
 **TODO**
 1. **Image**
