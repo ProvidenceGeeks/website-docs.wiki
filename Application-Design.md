@@ -86,8 +86,7 @@ These are the various component level, feature specific "building blocks" used t
           * "follow Us" for twitter icon
           * "Join Us" for Slack
 
-**TODO**
-1. **Image**
+
 
 ## Services
 Backend services will be available to the application to consume from and to display data on the page.  Technical implementation details can be found [here](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification).
