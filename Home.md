@@ -15,3 +15,7 @@ Remember, there are other ways to contribute than just code, so don't hesitate t
 * [Application Design](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design)
 * [Technical Architecture](https://github.com/ProvidenceGeeks/website-docs/wiki/Technical-Architecture)
 * [API Specification](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification)
+* [Release Management](https://github.com/ProvidenceGeeks/website-docs/wiki/Release-Management)
+* [Testing Guide](https://github.com/ProvidenceGeeks/website-docs/wiki/Testing-Guide)
+* [External Service: Meetup.com](https://github.com/ProvidenceGeeks/website-docs/wiki/External-Service:-Meetup.com)
+* [External Service: WordPress](https://github.com/ProvidenceGeeks/website-docs/wiki/External-Service:-WordPress)
