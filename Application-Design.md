@@ -23,12 +23,18 @@ As of now, a single page, "Home", will be available to present the above feature
     * Show the [Header](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#header)
     * Show the [Footer](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#footer)
     * Show [Hero Banner](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#hero-banner)
-    * Show [Navigation(https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#navigation)
+    * Show [Navigation](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#navigation)
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
     * Show the [Events Calendar](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-calendar)
-
-**TODO**
-1. **Image**
+* *Image* //TODO
+#### Navigation
+* Description: Navigation bar currently shows the page navigation between Events and Blog posts. 
+* Backend Service Dependencies: None
+* Acceptance Criteria: 
+   1. TBA
+   1. TBA
+   1. TBA
+* *Image* //TODO
 
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
@@ -58,53 +64,64 @@ These are the various component level, feature specific "building blocks" used t
 1. **Image**
 
 ### Footer
-* Description: The footer will contain copyright and contact information
+* Description: The footer will contain the Providence Geeks logo/branding, copyright, and contact information
 * Backend Service Dependencies: None
 * Capabilities:
-    1. Show a copyright `copyright Providence Geeks 2017`
-    2. Providence Geeks Logo is placed at the left-hand side of the footer
-    3. Show three Social Networking Services' icons in the footer component:
-          * Show Facebook logo icon with link to Facebook page
-          * Show Twitter logo icon with link to Twitter profile 
-          * Show Slack log icon with links to ProvidenceGeeks/slack sign-in page // Clarify and discuss 10/13
-    4. Orientation of the SNS logos/texts:
-          * Facebook logo/texts on the left, Twitter in the middle, and Slack placed on the right
- 
+1. Show a copyright:
+   1. `copyright 2017 Providence Geeks`
+   1. Placed at the bottom of the footer, left-aligned.
+1. Providence Geeks Logo is placed at the left side of the footer.
+1. Show three Social Networking Services' icons in the footer component:
+   1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
+   1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
+   1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
+1. Contact Info:
+   1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
+   1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
+   1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
+1. SNS logos/text orientation:
+   1. From left to right, Facebook, Twitter, and Slack.
+   1. Collectively center-aligned
+1. Under the SNS logos, there are brief text descriptions:
+   1. "Like Us" under Facebook icon
+   1. "Follow Us" under twitter icon
+   1. "Join Us" under Slack
+   1. These text are not clickable for CTA
+1. For the footer, hover-over message is inactive and will not be applied.
+1. There will be no visual changes to the SNS logos when each asset is hovered over.
+1. The footer design comply with the Styleguide (url) standards.
+* *Image* //TODO
 
-**TODO**
-1. **Image**
-2. **Contact Info**
 
 ### Header
-* Description: The header will contain any prominent logo and branding, as well as any needed site navigation
+* Description: The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
 * Backend Service Dependencies: None
-* Capabilities:
-    1. Providence Geeks Logo is placed at the left side of the header.
-    2. Navigation: Show three Social Networking Services' icons on the top right of the header component:
-          a. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
-          b. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
-          c. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
-    2. Hover over each SNS icons displays a pop-up:
-          * "Like Us" for Facebook icon
-          * "follow Us" for twitter icon
-          * "Join Us" for Slack
-
-
-
-
-Hover over each SNS icons displays a pop-up dialogue:
-"Like Us" on Facebook icon
-"Follow Us" on twitter icon
-"Join Us" on Slack
-There will be no visual changes to the SNS logos when each asset is hovered over.
-The header design comply with the Styleguide (url) standards.
-Orientation of the SNS logos:
-From left to right, Facebook, Twitter, and Slack.
-Collectively right-aligned
-Margins: //TODO: Need clarification
+* Capabilities/Acceptance Criteria:
+1. Providence Geeks Logo is placed at the left side of the header.
+1. Navigation: Show three Social Networking Services' icons on the top right of the header component:
+    1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
+    1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
+    1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
+1. Hover over each SNS icons displays a pop-up dialogue:
+    1. "Like Us" for Facebook icon
+    1. "follow Us" for twitter icon
+    1. "Join Us" for Slack
+    1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
+1. There will be no visual changes to the SNS logos when each asset is hovered over.
+1. The header design comply with the Styleguide (url) standards.
+1. Orientation of the SNS logos:
+    1. From left to right, Facebook, Twitter, and Slack.
+    1. Collectively right-aligned
+* *Image* //TODO
 
 ### Hero Banner
 * Description: The hero banner will contain the homepage title, sub-title //TODO
+* Backend Service Dependencies: None
+* Capabilities, Acceptance Criteria:
+1. //TODO
+1. //TODO
+1. //TODO
+* *Image* //TODO
 
 ## Services
 Backend services will be available to the application to consume from and to display data on the page.  Technical implementation details can be found [here](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification).
