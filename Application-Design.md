@@ -22,6 +22,8 @@ As of now, a single page, "Home", will be available to present the above feature
 * Capabilities
     * Show the [Header](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#header)
     * Show the [Footer](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#footer)
+    * Show [Hero Banner](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#hero-banner)
+    * Show [Navigation(https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#navigation)
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
     * Show the [Events Calendar](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-calendar)
 
@@ -86,7 +88,8 @@ These are the various component level, feature specific "building blocks" used t
           * "follow Us" for twitter icon
           * "Join Us" for Slack
 
-
+### Hero Banner
+* Description: The hero banner will contain the homepage title, sub-title //TODO
 
 ## Services
 Backend services will be available to the application to consume from and to display data on the page.  Technical implementation details can be found [here](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification).
