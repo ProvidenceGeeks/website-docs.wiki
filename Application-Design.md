@@ -79,14 +79,29 @@ These are the various component level, feature specific "building blocks" used t
 * Description: The header will contain any prominent logo and branding, as well as any needed site navigation
 * Backend Service Dependencies: None
 * Capabilities:
-    1. Show three Social Networking Services' icons on the top right of the header component:
-          * Show Facebook logo icon with link to Facebook page
-          * Show Twitter logo icon with link to Twitter profile 
-          * Show Slack log icon with link to ProvidenceGeeks/slack sign-in page // Clarify and discuss 10/13
+    1. Providence Geeks Logo is placed at the left side of the header.
+    2. Navigation: Show three Social Networking Services' icons on the top right of the header component:
+          a. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
+          b. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
+          c. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
     2. Hover over each SNS icons displays a pop-up:
           * "Like Us" for Facebook icon
           * "follow Us" for twitter icon
           * "Join Us" for Slack
+
+
+
+
+Hover over each SNS icons displays a pop-up dialogue:
+"Like Us" on Facebook icon
+"Follow Us" on twitter icon
+"Join Us" on Slack
+There will be no visual changes to the SNS logos when each asset is hovered over.
+The header design comply with the Styleguide (url) standards.
+Orientation of the SNS logos:
+From left to right, Facebook, Twitter, and Slack.
+Collectively right-aligned
+Margins: //TODO: Need clarification
 
 ### Hero Banner
 * Description: The hero banner will contain the homepage title, sub-title //TODO
