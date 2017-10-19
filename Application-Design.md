@@ -82,12 +82,11 @@ These are the various component level, feature specific "building blocks" used t
 1. SNS logos/text orientation:
    1. From left to right, Facebook, Twitter, and Slack.
    1. Collectively center-aligned
-1. Under the SNS logos, there are brief text descriptions:
-   1. "Like Us" under Facebook icon
-   1. "Follow Us" under twitter icon
-   1. "Join Us" under Slack
-   1. These text are not clickable for CTA
-1. For the footer, hover-over message is inactive and will not be applied.
+1. Hover over each SNS icons displays a pop-up dialogue:
+    1. "Like Us" for Facebook icon
+    1. "follow Us" for twitter icon
+    1. "Join Us" for Slack
+    1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
 1. There will be no visual changes to the SNS logos when each asset is hovered over.
 1. The footer design comply with the Styleguide (url) standards.
 * *Image* //TODO
