@@ -84,7 +84,7 @@ These are the various component level, feature specific "building blocks" used t
    1. Collectively center-aligned
 1. Hover over each SNS icons displays a pop-up dialogue:
     1. "Like Us" for Facebook icon
-    1. "follow Us" for twitter icon
+    1. "Follow Us" for twitter icon
     1. "Join Us" for Slack
     1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
 1. There will be no visual changes to the SNS logos when each asset is hovered over.
@@ -103,7 +103,7 @@ These are the various component level, feature specific "building blocks" used t
     1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
 1. Hover over each SNS icons displays a pop-up dialogue:
     1. "Like Us" for Facebook icon
-    1. "follow Us" for twitter icon
+    1. "Follow Us" for twitter icon
     1. "Join Us" for Slack
     1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
 1. There will be no visual changes to the SNS logos when each asset is hovered over.
