@@ -28,13 +28,21 @@ As of now, a single page, "Home", will be available to present the above feature
     * Show the [Events Calendar](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-calendar)
 * *Image* //TODO
 #### Navigation
-* Description: Navigation bar currently shows the page navigation between Events and Blog posts. 
+* Description: Navigation bar will contain events and blog assets which the users can toggle between.
 * Backend Service Dependencies: None
-* Acceptance Criteria: 
-   1. TBA
-   1. TBA
-   1. TBA
-* *Image* //TODO
+* Capabilities:
+1. Navigation bar is featured directly under the Hero Banner component.
+1. The component is responsive to the browser window and there will be no whitespace when user resize the browser window.
+1. Navigation assets:
+    1. Assets are collectively left-aligned.
+    1. Events: navigates to selected event’s external page on click.
+    1. Blog: navigates to blog details page for the selected blog details page on click.
+    1. Selected asset will be:
+        1. In Bold Texts
+        1. Underlined with a bar
+        1. Hover over behavior is not active on Navigation Bar assets. 
+1. The Navigation bar design complies with the Styleguide (url) standards.
+
 
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
@@ -117,13 +125,30 @@ These are the various component level, feature specific "building blocks" used t
 * *Image* //TODO
 
 ### Hero Banner
-* Description: The hero banner will contain the homepage title, sub-title //TODO
+* Description: The Hero banner includes gallery image, logo type, logo element, and description 
 * Backend Service Dependencies: None
-* Capabilities, Acceptance Criteria:
-1. //TODO
-1. //TODO
-1. //TODO
-* *Image* //TODO
+* Capabilities:
+1. Banner contains Logo type: “Providence Geeks - Connecting Digital Innovators -”
+    1 .Logo element (the anchor) is placed below the logo type
+    1. Brief description follows the logo element 
+    1. For now, the description will be the “Mission” content from facebook.com/providencegeeks/
+
+`“The goal of Providence Geeks is to help Rhode Island’s digital innovators connect, collaborate, and ultimately make the City-State and its geeks info-technology leaders.”`
+
+1. All assets are horizontally and vertically aligned within the component. 
+1. Static inner-banner element has 68% opacity 
+1. The background image is implemented as a gallery where image changes (rotates) when:
+    1. User navigate to another page and return to original page
+    1. User closes the tab/window of the browser and revisit the page 
+    1. User refreshes the browser page
+    1. User navigates from the main page to blog details page, then goes back to the original page via:
+         1. deeplinked url
+         1. browser’s back button 
+1. Toggle between navigation assets (Events and Blog) doesn’t trigger the background image to rotate.
+1. The banner design complies with the Styleguide (url) standards.
+1. The image should be responsive to the height/width of the browser window.
+1. There will be no white space in the component when browser window is resized.
+
 
 ## Services
 Backend services will be available to the application to consume from and to display data on the page.  Technical implementation details can be found [here](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification).
