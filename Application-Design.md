@@ -75,30 +75,30 @@ These are the various component level, feature specific "building blocks" used t
 * Description: The footer will contain the Providence Geeks logo/branding, copyright, and contact information
 * Backend Service Dependencies: None
 * Capabilities:
-1. Show a copyright:
-   1. `copyright 2017 Providence Geeks`
-   1. Placed at the bottom of the footer, left-aligned.
-1. Providence Geeks Logo is placed at the left side of the footer.
-1. Show three Social Networking Services' icons in the footer component:
-   1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
-   1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
-   1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
-   1. Link will open in a new tab
-1. Contact Info:
-   1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
-   1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
-   1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
-   1. Link will open in a new tab
-1. SNS logos/text orientation:
-   1. From left to right, Facebook, Twitter, and Slack.
-   1. Collectively center-aligned
-1. Hover over each SNS icons displays a pop-up dialogue:
-    1. "Like Us" for Facebook icon
-    1. "Follow Us" for twitter icon
-    1. "Join Us" for Slack
-    1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
-1. There will be no visual changes to the SNS logos when each asset is hovered over.
-1. The footer design comply with the Styleguide (url) standards.
+  1. Show a copyright:
+     1. `copyright 2017 Providence Geeks`
+     1. Placed at the bottom of the footer, left-aligned.
+  1. Providence Geeks Logo is placed at the left side of the footer.
+  1. Show three Social Networking Services' icons in the footer component:
+     1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
+     1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
+     1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
+     1. Link will open in a new tab
+  1. Contact Info:
+     1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
+     1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
+     1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
+     1. Link will open in a new tab
+  1. SNS logos/text orientation:
+     1. From left to right, Facebook, Twitter, and Slack.
+     1. Collectively center-aligned
+  1. Hover over each SNS icons displays a pop-up dialogue:
+      1. "Like Us" for Facebook icon
+      1. "Follow Us" for twitter icon
+      1. "Join Us" for Slack
+      1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
+  1. There will be no visual changes to the SNS logos when each asset is hovered over.
+  1. The footer design comply with the Styleguide (url) standards.
 * *Image* //TODO
 
 
