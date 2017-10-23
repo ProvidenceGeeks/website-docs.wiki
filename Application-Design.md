@@ -93,9 +93,9 @@ These are the various component level, feature specific "building blocks" used t
     1. Clicking on either icons will open a new pop up window.
     1. Navigates to a user’s Facebook or Twitter accounts; or
     1. Login page if not logged in.
-1. Blog excerpt/summary is located below each blog image.
+1. Blog summary is located below each blog image.
     1. word limit //TODO
-    1. Blog excerpts/summaries are fed via Posts API
+    1. Blog summaries are fed via Posts API
 1. “Read More” and an arrow:
      1. Located at the left-bottom of each blog field.
      1. Clicking on either assets will take to the blog details page. 
