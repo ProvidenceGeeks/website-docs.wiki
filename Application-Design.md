@@ -43,6 +43,7 @@ As of now, a single page, "Home", will be available to present the above feature
         1. Underlined with a bar
         1. Hover over behavior is not active on Navigation Bar assets. 
 1. The Navigation bar design complies with the Styleguide (url) standards.
+* *Image* //TODO
 
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
@@ -52,30 +53,30 @@ These are the various component level, feature specific "building blocks" used t
 * Backend Service Dependencies: Posts API
 * Capabilities:
 1. Hero banner: featured image on the Blog Posts becomes the hero banner image.
-    1. Image sizing //TODO
+    1. Image sizing *TODO*
     1. Includes Blog title, author, and date.
 1. Blog contents are featured below the banner.
-    1. Image - location could be determined by Content Manager //TODO	
+    1. Image - fed via Posts API; location is determined by Content Manager.
     1. Caption fed via Posts API. 
     1. Sub-Headline is fed via Posts API.
 1. Share/Social Icons: 
     1. Icons are located at the left-top by the blog content, vertically oriented. 
-    1. Facebook and Twitter icons
-        1. User clicks on the Facebook or Twitter icons in order to share the blog link.  
+    1. Facebook, Twitter, and LinkedIn icons
+        1. User clicks on the Facebook, Twitter, and LinkedIn icon in order to share the blog link.  
         1. Clicking on either icons will open a new window.
         1. Navigates to a user’s Facebook or Twitter accounts; or
         1. Login page if not logged in.
     1. Clicking on the mail icon will open a new window to open user’s email. 
     1. Clicking on Print will open the Printing console to print the blog in PDF format.
     1. Icon sizes are responsive to the length  of the content.
-1. Leave a comment //TODO
-    1. Sign in needed via Social Network; or
+1. Leave a comment 
     1. Leave comment directly on the details page:
     1. Leave comment form is located under the Blog, followed by “Post” button.
+        1. "Post" button is center-aligned within the component.
     1. comments will be displayed under the Blog contents. 
 1. There will be no hover-over function on the blog details page.
 1. Blog details page design complies with the Styleguide (url) standards.
-1. Image //TODO
+* *Image* //TODO
 
 ### Blog Posts
 * Description: Blog list will be displayed when user select the “Blog” on the Navigation Bar. It is located under the Navigation bar and above Footer.
@@ -112,7 +113,7 @@ These are the various component level, feature specific "building blocks" used t
     1 . The most recent post at the top, oldest at the bottom.
 1. Tagging and labeling //TODO
 1. Blog page design complies with the Styleguide (url) standards.
-1. Image //TODO
+* *Image* //TODO
 
 ### Events Calendar
 * Description: The events calendar will show the current month and any events occurring on those days.  It should allow the user to navigate forwards and backwards one month at a time.
@@ -123,9 +124,7 @@ These are the various component level, feature specific "building blocks" used t
     1. If there is an event, a badge counter should show on that particular day's tile
     1. Hovering over the counter should reveal a list to the right with the events available on that day
     1. Hovering over the list of events should reveal a balloon with basic metadata about the event like title, group, start time, and link to the page on the external site (e.g. Meetup.com)
-
-**TODO**
-1. **Image**
+* *Image* //TODO
 
 ### Events List
 * Description: Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
@@ -165,7 +164,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. Events are ordered chronologically (determined by Date/Time). 
 1. Upcoming events with closer dates will be on the top. //TODO
 1. Events page design complies with the Styleguide (url) standards.
-1. Image //TODO
+* *Image* //TODO
 
 ### Footer
 * Description: The footer will contain the Providence Geeks logo/branding, copyright, and contact information
@@ -243,6 +242,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. The banner design complies with the Styleguide (url) standards.
 1. The image should be responsive to the height/width of the browser window.
 1. There will be no white space in the component when browser window is resized.
+* *Image* //TODO
 
 ## Mobile Design //TODO
 
