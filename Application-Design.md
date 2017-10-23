@@ -27,6 +27,7 @@ As of now, a single page, "Home", will be available to present the above feature
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
     * Show the [Events Calendar](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-calendar)
 * *Image* //TODO
+
 #### Navigation
 * Description: Navigation bar will contain events and blog assets which the users can toggle between.
 * Backend Service Dependencies: None
@@ -196,7 +197,6 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
   1. The footer design comply with the Styleguide (url) standards.
 * *Image* //TODO
 
-
 ### Header
 * Description: The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
 * Backend Service Dependencies: None
@@ -244,6 +244,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. The image should be responsive to the height/width of the browser window.
 1. There will be no white space in the component when browser window is resized.
 
+## Mobile Design //TODO
 
 ## Services
 Backend services will be available to the application to consume from and to display data on the page.  Technical implementation details can be found [here](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification).
