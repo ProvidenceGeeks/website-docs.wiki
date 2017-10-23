@@ -43,20 +43,75 @@ As of now, a single page, "Home", will be available to present the above feature
         1. Hover over behavior is not active on Navigation Bar assets. 
 1. The Navigation bar design complies with the Styleguide (url) standards.
 
-
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
 
-### Blog Posts
-* Description: The blog posts component will show the latest posts returned from the backend Blog API.
-* Backend Service Dependencies: [Blog](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog)
+### Blog Details
+* Description: Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods. 
+* Backend Service Dependencies: Posts API
 * Capabilities:
-    1. Should show the last two blog posts w/title, image, description, post excerpt, and a "show more" link
-    1. Show more link should expand to reveal the rest of the blog post's content
-    1. A link should sit below the bottom most post to reveal more posts (by 3 count) and continue to appear and reveal until all posts are visible
+1. Hero banner: featured image on the Blog Posts becomes the hero banner image.
+    1. Image sizing //TODO
+    1. Includes Blog title, author, and date.
+1. Blog contents are featured below the banner.
+    1. Image - location could be determined by Content Manager //TODO	
+    1. Caption fed via Posts API. 
+    1. Sub-Headline is fed via Posts API.
+1. Share/Social Icons: 
+    1. Icons are located at the left-top by the blog content, vertically oriented. 
+    1. Facebook and Twitter icons
+        1. User clicks on the Facebook or Twitter icons in order to share the blog link.  
+        1. Clicking on either icons will open a new window.
+        1. Navigates to a user’s Facebook or Twitter accounts; or
+        1. Login page if not logged in.
+    1. Clicking on the mail icon will open a new window to open user’s email. 
+    1. Clicking on Print will open the Printing console to print the blog in PDF format.
+    1. Icon sizes are responsive to the length  of the content.
+1. Leave a comment //TODO
+    1. Sign in needed via Social Network; or
+    1. Leave comment directly on the details page:
+    1. Leave comment form is located under the Blog, followed by “Post” button.
+    1. comments will be displayed under the Blog contents. 
+1. There will be no hover-over function on the blog details page.
+1. Blog details page design complies with the Styleguide (url) standards.
+1. Image //TODO
 
-**TODO**
-1. **Image**
+### Blog Posts
+* Description: Blog list will be displayed when user select the “Blog” on the Navigation Bar. It is located under the Navigation bar and above Footer.
+* Backend Service Dependencies: Posts API 
+* Capabilities:
+1. There is no header for Blog Posts component.
+1. Two rows and three columns of events until reaching “Load More” button. 
+    1. Column will remain three rows. 
+1. Blog images are static, fed via Posts API. 
+1. Each blog field contains an image, title, author, and date.
+1. Blog title is featured directly on the image, horizontally-bottom and vertically center-aligned. 
+1. Social icons (Facebook/Twitter) displayed on the top-right of each blog image.
+    1. User clicks on the Facebook or Twitter icons in order to share blog link.  
+    1. Clicking on either icons will open a new pop up window.
+    1. Navigates to a user’s Facebook or Twitter accounts; or
+    1. Login page if not logged in.
+1. Blog excerpt/summary is located below each blog image.
+    1. word limit //TODO
+    1. Blog excerpts/summaries are fed via Posts API
+1. “Read More” and an arrow:
+     1. Located at the left-bottom of each blog field.
+     1. Clicking on either assets will take to the blog details page. 
+     1. It will navigate on the same window/tab. //TODO
+1. Images are center aligned within each blog field.
+1. Description texts are left-aligned within each blog field. 
+1. Two rows and three columns of events until reaching “Load More” button. 
+    1. Column will remain three rows. 
+1. Load More button
+    1. Is center-aligned within the component. 
+    1. On click, two more rows of blogs will load. 
+    1. If there are three or less blogs left to load, only one more row will be loaded. 
+1. Hover-over function is not active on any of the assets on the blog page.
+1. Blogs are listed and ordered chronologically
+    1 . The most recent post at the top, oldest at the bottom.
+1. Tagging and labeling //TODO
+1. Blog page design complies with the Styleguide (url) standards.
+1. Image //TODO
 
 ### Events Calendar
 * Description: The events calendar will show the current month and any events occurring on those days.  It should allow the user to navigate forwards and backwards one month at a time.
@@ -70,6 +125,46 @@ These are the various component level, feature specific "building blocks" used t
 
 **TODO**
 1. **Image**
+
+### Events List
+* Description: Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
+Navigation bar and above Footer.
+* Backend Service Dependencies: Events API
+* Capabilities:
+1. Header: 
+    1. Is named “Upcoming Events”
+    1. Is left-aligned 
+1. Two rows and three columns of events until reaching “Load More” button. 
+    1. Column will remain three rows. 
+1. Event images are static fed via Meetup API. //TODO
+1. Event name is featured directly on the image, horizontally-bottom and vertically center-aligned. 
+Clicking on Event Name navigates user to the Event website (Meetup.com).
+1. Event Description 
+    1. Featured below the Event image 
+    1. Word Limit //TODO
+    1. Aligned to the image width
+    1. The contents are fed through Meetup.com
+1. Date/Time is also fed via Events API
+    1. Featured at the bottom-left of each event. 
+1. Share Call-to-Action Arrow
+    1. Featured at the bottom-right of each event.
+    1. On hover over, dialog opens to suggest sharing the event link via Facebook or Twitter.  
+    1. User clicks on the Facebook or Twitter icons in order to share.  
+    1. Clicking on either icons will open a new pop up window.
+    1. Navigates to a user’s Facebook or Twitter accounts; or
+    1. Login page if not logged in.
+1. Images are center-aligned within each event field.
+1. Description texts are left-aligned within each event field. 
+    1. Initially, only two rows of events per page should be displayed until user clicks on “Load More” button. 
+1. Load More button
+    1. Is center-aligned within the component. 
+    1. On click, two more rows of events will load. 
+    1. If there are Three or less events left to load, only one more row will be loaded. 
+    1. Hover over function is not active on the button.
+1. Events are ordered chronologically (determined by Date/Time). 
+1. Upcoming events with closer dates will be on the top. //TODO
+1. Events page design complies with the Styleguide (url) standards.
+1. Image //TODO
 
 ### Footer
 * Description: The footer will contain the Providence Geeks logo/branding, copyright, and contact information
