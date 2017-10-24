@@ -43,7 +43,7 @@ As of now, a single page, "Home", will be available to present the above feature
         1. Underlined with a bar
         1. Hover over behavior is not active on Navigation Bar assets. 
 1. The Navigation bar design complies with the Styleguide (url) standards.
-* *Image* //TODO
+* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.png
 
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
@@ -76,7 +76,7 @@ These are the various component level, feature specific "building blocks" used t
     1. comments will be displayed under the Blog contents. 
 1. There will be no hover-over function on the blog details page.
 1. Blog details page design complies with the Styleguide (url) standards.
-* *Image* //TODO
+* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.png
 
 ### Blog Posts
 * Description: Blog list will be displayed when user select the “Blog” on the Navigation Bar. It is located under the Navigation bar and above Footer.
@@ -113,18 +113,7 @@ These are the various component level, feature specific "building blocks" used t
     1 . The most recent post at the top, oldest at the bottom.
 1. Tagging and labeling //TODO
 1. Blog page design complies with the Styleguide (url) standards.
-* *Image* //TODO
-
-### Events Calendar
-* Description: The events calendar will show the current month and any events occurring on those days.  It should allow the user to navigate forwards and backwards one month at a time.
-* Backend Service Dependencies: [Events](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events)
-* Capabilities:
-    1. Display the current month days x weeks
-    1. Have left / right arrow navigation to load previous and next month, respectively
-    1. If there is an event, a badge counter should show on that particular day's tile
-    1. Hovering over the counter should reveal a list to the right with the events available on that day
-    1. Hovering over the list of events should reveal a balloon with basic metadata about the event like title, group, start time, and link to the page on the external site (e.g. Meetup.com)
-* *Image* //TODO
+* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-posts.png
 
 ### Events List
 * Description: Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
@@ -164,7 +153,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. Events are ordered chronologically (determined by Date/Time). 
 1. Upcoming events with closer dates will be on the top. //TODO
 1. Events page design complies with the Styleguide (url) standards.
-* *Image* //TODO
+* Image: *https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/events-list.png
 
 ### Footer
 * Description: The footer will contain the Providence Geeks logo/branding, copyright, and contact information
@@ -176,25 +165,25 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
   1. Providence Geeks Logo is placed at the left side of the footer.
   1. Show three Social Networking Services' icons in the footer component:
      1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
-     1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
      1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
-     1. Link will open in a new tab
+     1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
+     1. Link will open in a new browser tab
   1. Contact Info:
      1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
-     1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
      1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
+     1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
      1. Link will open in a new browser tab
   1. SNS logos/text orientation:
-     1. From left to right, Facebook, Twitter, and Slack.
+     1. From left to right, Facebook, Slack, and Twitter.
      1. Collectively center-aligned
   1. Hover over each SNS icons displays a pop-up dialogue:
       1. "Like Us" for Facebook icon
-      1. "Follow Us" for twitter icon
       1. "Join Us" for Slack
+      1. "Follow Us" for twitter icon
       1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
   1. There will be no visual changes to the SNS logos when each asset is hovered over.
   1. The footer design comply with the Styleguide (url) standards.
-* *Image* //TODO
+* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/footer.png
 
 ### Header
 * Description: The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
@@ -203,20 +192,21 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. Providence Geeks Logo is placed at the left side of the header.
 1. Navigation: Show three Social Networking Services' icons on the top right of the header component:
     1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
-    1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
     1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
+    1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
     1. Link will open in a new browser tab
 1. Hover over each SNS icons displays a pop-up dialogue:
     1. "Like Us" for Facebook icon
-    1. "Follow Us" for twitter icon
     1. "Join Us" for Slack
+    1. "Follow Us" for twitter icon
     1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
 1. There will be no visual changes to the SNS logos when each asset is hovered over.
 1. The header design comply with the Styleguide (url) standards.
 1. Orientation of the SNS logos:
-    1. From left to right, Facebook, Twitter, and Slack.
+    1. From left to right, Facebook, Slack, and Twitter.
     1. Collectively right-aligned
-* *Image* //TODO
+* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.png
+
 
 ### Hero Banner
 * Description: The Hero banner includes gallery image, logo type, logo element, and description 
@@ -242,7 +232,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. The banner design complies with the Styleguide (url) standards.
 1. The image should be responsive to the height/width of the browser window.
 1. There will be no white space in the component when browser window is resized.
-* *Image* //TODO
+* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/hero-banner.jpg
 
 ## Mobile Design //TODO
 
