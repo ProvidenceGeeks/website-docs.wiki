@@ -9,8 +9,6 @@ Continuing in the spirit laid out above, the current development plan for the MV
 1. Communicate branding and marketing efforts
 1. Provide [blog posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts) from the founders to discuss events, plans, etc
 1. Provide an [events list](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list), sourced from a curated list of Meetup.com groups
-1. Provide a [blog details page](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-details)
-1. Provide a [mobile design](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#mobile-design)
 
 ## Styleguide
 TODO / TBD
@@ -79,6 +77,7 @@ As of now, a single page, "Home", will be available to present the above feature
 
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
+* Mobile designs are accessible [here]() //TODO
 
 ### Blog Posts
 * **Description:** Blog list will be displayed when user select the “Blog” on the Navigation Bar. It is located under the Navigation bar and above Footer.
