@@ -183,7 +183,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
      1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
      1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
      1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
-     1. Link will open in a new tab
+     1. Link will open in a new browser tab
   1. SNS logos/text orientation:
      1. From left to right, Facebook, Twitter, and Slack.
      1. Collectively center-aligned
@@ -205,7 +205,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
     1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
     1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
     1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
-    1. Link will open in a new tab
+    1. Link will open in a new browser tab
 1. Hover over each SNS icons displays a pop-up dialogue:
     1. "Like Us" for Facebook icon
     1. "Follow Us" for twitter icon
