@@ -7,8 +7,10 @@ The goal of Providence Geeks website is ultimately to help bring the Rhode Islan
 Continuing in the spirit laid out above, the current development plan for the MVP is to support some basic features for users:
 1. Provide contact information about Providence Geeks (e.g. an about / contact section)
 1. Communicate branding and marketing efforts
-1. Provide [blog posts]() from the founders to discuss events, plans, etc
-1. Provide an [events calendar](), sourced from a curated list of Meetup.com groups
+1. Provide [blog posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts) from the founders to discuss events, plans, etc
+1. Provide an [events list](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list), sourced from a curated list of Meetup.com groups
+1. Provide a [blog details page](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-details)
+1. Provide a [mobile design](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#mobile-design)
 
 ## Styleguide
 TODO / TBD
@@ -17,21 +19,21 @@ TODO / TBD
 As of now, a single page, "Home", will be available to present the above features and capabilities outlined above
 
 ### Home Page
-* Description: The home page will present the user with a series of latest blog posts as well as the events calendar.
-* Backend Service Dependencies: None
-* Capabilities
+* **Description:** The home page will present the user with a series of latest blog posts as well as the events calendar.
+* **Backend Service Dependencies:** None
+* **Capabilities:**
     * Show the [Header](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#header)
     * Show the [Footer](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#footer)
     * Show [Hero Banner](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#hero-banner)
     * Show [Navigation](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#navigation)
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
-    * Show the [Events Calendar](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-calendar)
-* *Image* //TODO
+    * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list)
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/homepage.jpg
 
 #### Navigation
-* Description: Navigation bar will contain events and blog assets which the users can toggle between.
-* Backend Service Dependencies: None
-* Capabilities:
+* **Description:** Navigation bar will contain events and blog assets which the users can toggle between.
+* **Backend Service Dependencies:** None
+* **Capabilities:**
 1. Navigation bar is featured directly under the Hero Banner component.
 1. The component is responsive to the browser window and there will be no whitespace when user resize the browser window.
 1. Navigation assets:
@@ -43,15 +45,15 @@ As of now, a single page, "Home", will be available to present the above feature
         1. Underlined with a bar
         1. Hover over behavior is not active on Navigation Bar assets. 
 1. The Navigation bar design complies with the Styleguide (url) standards.
-* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.png
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.png
 
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
 
 ### Blog Details
-* Description: Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods. 
-* Backend Service Dependencies: Posts API
-* Capabilities:
+* **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods. 
+* **Backend Service Dependencies:** Posts API
+* **Capabilities:**
 1. Hero banner: featured image on the Blog Posts becomes the hero banner image.
     1. Image sizing *TODO*
     1. Includes Blog title, author, and date.
@@ -76,12 +78,12 @@ These are the various component level, feature specific "building blocks" used t
     1. comments will be displayed under the Blog contents. 
 1. There will be no hover-over function on the blog details page.
 1. Blog details page design complies with the Styleguide (url) standards.
-* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.png
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.png
 
 ### Blog Posts
-* Description: Blog list will be displayed when user select the “Blog” on the Navigation Bar. It is located under the Navigation bar and above Footer.
-* Backend Service Dependencies: Posts API 
-* Capabilities:
+* **Description:** Blog list will be displayed when user select the “Blog” on the Navigation Bar. It is located under the Navigation bar and above Footer.
+* **Backend Service Dependencies:** Posts API 
+* **Capabilities:**
 1. There is no header for Blog Posts component.
 1. Two rows and three columns of events until reaching “Load More” button. 
     1. Column will remain three rows. 
@@ -113,13 +115,13 @@ These are the various component level, feature specific "building blocks" used t
     1 . The most recent post at the top, oldest at the bottom.
 1. Tagging and labeling //TODO
 1. Blog page design complies with the Styleguide (url) standards.
-* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-posts.png
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-posts.png
 
 ### Events List
-* Description: Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
+* **Description:** Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
 Navigation bar and above Footer.
-* Backend Service Dependencies: Events API
-* Capabilities:
+* **Backend Service Dependencies:** Events API
+* **Capabilities:**
 1. Header: 
     1. Is named “Upcoming Events”
     1. Is left-aligned 
@@ -153,12 +155,12 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. Events are ordered chronologically (determined by Date/Time). 
 1. Upcoming events with closer dates will be on the top. //TODO
 1. Events page design complies with the Styleguide (url) standards.
-* Image: *https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/events-list.png
+* **Image:** *https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/events-list.png
 
 ### Footer
-* Description: The footer will contain the Providence Geeks logo/branding, copyright, and contact information
-* Backend Service Dependencies: None
-* Capabilities:
+* **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
+* **Backend Service Dependencies:** None
+* **Capabilities:**
   1. Show a copyright:
      1. `copyright 2017 Providence Geeks`
      1. Placed at the bottom of the footer, left-aligned.
@@ -183,12 +185,12 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
       1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
   1. There will be no visual changes to the SNS logos when each asset is hovered over.
   1. The footer design comply with the Styleguide (url) standards.
-* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/footer.png
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/footer.png
 
 ### Header
-* Description: The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
-* Backend Service Dependencies: None
-* Capabilities/Acceptance Criteria:
+* **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
+* **Backend Service Dependencies:** None
+* **Capabilities:**
 1. Providence Geeks Logo is placed at the left side of the header.
 1. Navigation: Show three Social Networking Services' icons on the top right of the header component:
     1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
@@ -205,13 +207,13 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. Orientation of the SNS logos:
     1. From left to right, Facebook, Slack, and Twitter.
     1. Collectively right-aligned
-* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.png
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.png
 
 
 ### Hero Banner
-* Description: The Hero banner includes gallery image, logo type, logo element, and description 
-* Backend Service Dependencies: None
-* Capabilities:
+* **Description:** The Hero banner includes gallery image, logo type, logo element, and description 
+* **Backend Service Dependencies:** None
+* **Capabilities:**
 1. Banner contains Logo type: “Providence Geeks - Connecting Digital Innovators -”
     1 .Logo element (the anchor) is placed below the logo type
     1. Brief description follows the logo element 
@@ -232,7 +234,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. The banner design complies with the Styleguide (url) standards.
 1. The image should be responsive to the height/width of the browser window.
 1. There will be no white space in the component when browser window is resized.
-* Image: https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/hero-banner.jpg
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/hero-banner.jpg
 
 ## Mobile Design //TODO
 
