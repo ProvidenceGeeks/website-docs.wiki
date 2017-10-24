@@ -38,19 +38,16 @@ As of now, a single page, "Home", will be available to present the above feature
 1. The component is responsive to the browser window and there will be no whitespace when user resize the browser window.
 1. Navigation assets:
     1. Assets are collectively left-aligned.
-    1. Events: navigates to selected event’s external page on click.
-    1. Blog: navigates to blog details page for the selected blog details page on click.
+    1. Events: main component will display list of upcoming events via Events API.
+    1. Blog: main component will display list of blog posts via Posts API. 
     1. Selected asset will be:
-        1. In Bold Texts
-        1. Underlined with a bar
+        1. In Bold Texts.
+        1. Underlined with a bar.
         1. Hover over behavior is not active on Navigation Bar assets. 
 1. The Navigation bar design complies with the Styleguide (url) standards.
 * **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.png
 
-## Components
-These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
-
-### Blog Details
+### Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods. 
 * **Backend Service Dependencies:** Posts API
 * **Capabilities:**
@@ -79,6 +76,9 @@ These are the various component level, feature specific "building blocks" used t
 1. There will be no hover-over function on the blog details page.
 1. Blog details page design complies with the Styleguide (url) standards.
 * **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.png
+
+## Components
+These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
 
 ### Blog Posts
 * **Description:** Blog list will be displayed when user select the “Blog” on the Navigation Bar. It is located under the Navigation bar and above Footer.
