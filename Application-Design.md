@@ -73,7 +73,7 @@ As of now, a single page, "Home", will be available to present the above feature
     1. comments will be displayed under the Blog contents. 
 1. There will be no hover-over function on the blog details page.
 1. Blog details page design complies with the Styleguide (url) standards.
-* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.jpg
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.png
 
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
@@ -114,7 +114,7 @@ These are the various component level, feature specific "building blocks" used t
     1 . The most recent post at the top, oldest at the bottom.
 1. Tagging and labeling //TODO
 1. Blog page design complies with the Styleguide (url) standards.
-* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-posts.jpg
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-posts.png
 
 ### Events List
 * **Description:** Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
@@ -154,7 +154,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. Events are ordered chronologically (determined by Date/Time). 
 1. Upcoming events with closer dates will be on the top. //TODO
 1. Events page design complies with the Styleguide (url) standards.
-* **Image:** *https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/events-list.jpg
+* **Image:** *https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/events-list.png
 
 ### Footer
 * **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
