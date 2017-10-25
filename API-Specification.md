@@ -25,7 +25,7 @@ Backend API projects will use Spring Boot.  To spin up a new API project, please
 #### Overview
 The Posts API manages data around the WordPress external service.  WordPress will be used as a GUI by Providence Geeks admins, and that data will be exposed through this API.  
 
-For more information on integration with Meetup.com please [this doc](https://github.com/ProvidenceGeeks/website-docs/wiki/External-Service:-Meetup.com).
+For more information on integration with WordPress please [this doc](https://github.com/ProvidenceGeeks/website-docs/wiki/External-Service:-WordPress).
 
 #### GET
 - Endpoint: `/api/posts`
@@ -34,7 +34,7 @@ For more information on integration with Meetup.com please [this doc](https://gi
 ```
 curl http://<domain>/api/posts
 ```
-- Response: An array of "blog post" objects
+- Response: An array of "blog post" objects, ordered by the latest first, and oldest last
 ```javascript
 [{
   "id": 1,
@@ -56,7 +56,7 @@ curl http://<domain>/api/posts
 #### Overview
 The Events API manages data around event related data from external services.  Meetup.com will be used initially as a source of truth, with that data getting pulled in and saved in S3 by a Lambda function and made available to the Events API.  The groups to be queried from Meetup.com and saved will be maintained in a static properties file within the project.
 
-For more information on integration with Meetup.com please [this doc](https://github.com/ProvidenceGeeks/website-docs/wiki/External-Service:-WordPress).
+For more information on integration with Meetup.com please [this doc](https://github.com/ProvidenceGeeks/website-docs/wiki/External-Service:-Meetup.com).
 
 Meetup.com Group Affiliations
 - [ProvJS](https://www.meetup.com/Prov-JS/)
@@ -76,7 +76,7 @@ Meetup.com Group Affiliations
 ```
 curl http://<domain>/api/events
 ```
-- Response: An array of "event" objects
+- Response: An array of "event" objects, ordered in chronological order based on event date / time
 ```javascript
 [{
   "id": 1,
