@@ -43,7 +43,7 @@ As of now, a single page, "Home", will be available to present the above feature
         1. Underlined with a bar.
         1. Hover over behavior is not active on Navigation Bar assets. 
 1. The Navigation bar design complies with the Styleguide (url) standards.
-* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.png
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg
 
 ### Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods. 
@@ -184,7 +184,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
       1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
   1. There will be no visual changes to the SNS logos when each asset is hovered over.
   1. The footer design comply with the Styleguide (url) standards.
-* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/footer.png
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/footer.jpg
 
 ### Header
 * **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
@@ -206,7 +206,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. Orientation of the SNS logos:
     1. From left to right, Facebook, Slack, and Twitter.
     1. Collectively right-aligned
-* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.png
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.jpg
 
 
 ### Hero Banner
