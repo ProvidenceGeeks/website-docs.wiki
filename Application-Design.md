@@ -27,6 +27,7 @@ As of now, a single page, "Home", will be available to present the above feature
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
     * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list)
 * **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/homepage.jpg
+![homepage.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/homepage.jpg)
 
 #### Navigation
 * **Description:** Navigation bar will contain events and blog assets which the users can toggle between.
@@ -43,7 +44,8 @@ As of now, a single page, "Home", will be available to present the above feature
         1. Underlined with a bar.
         1. Hover over behavior is not active on Navigation Bar assets. 
 1. The Navigation bar design complies with the Styleguide (url) standards.
-* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg 
+![navigation-bar.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg )
 
 ### Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods. 
@@ -185,6 +187,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
   1. There will be no visual changes to the SNS logos when each asset is hovered over.
   1. The footer design comply with the Styleguide (url) standards.
 * **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/footer.jpg
+![footer.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/footer.jpg)
 
 ### Header
 * **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
@@ -207,6 +210,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
     1. From left to right, Facebook, Slack, and Twitter.
     1. Collectively right-aligned
 * **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.jpg
+![header.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.jpg)
 
 
 ### Hero Banner
@@ -234,6 +238,7 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 1. The image should be responsive to the height/width of the browser window.
 1. There will be no white space in the component when browser window is resized.
 * **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/hero-banner.jpg
+![hero-banner.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/hero-banner.jpg)
 
 ## Mobile Design //TODO
 
