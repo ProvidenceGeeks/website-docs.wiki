@@ -16,6 +16,18 @@ TODO / TBD
 ## Pages
 As of now, a single page, "Home", will be available to present the above features and capabilities outlined above
 
+### Common Features
+* **Description:** Currently, common feature includes Favicon throughout the Providence Geeks website. 
+* **Backend Service Dependencies:** None
+* **Capabilities:**
+  **Favicon**
+    1.  Shows the Providence Geeks logo in the browser's tab.
+    1.  Shows the Providence Geeks logo in the when the site is bookmarked.
+    1.  //TODO
+    1. **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/  
+![Favicon.png](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/)
+
+
 ### Home Page
 * **Description:** The home page will present the user with a series of latest blog posts as well as the events calendar.
 * **Backend Service Dependencies:** None
@@ -75,7 +87,7 @@ As of now, a single page, "Home", will be available to present the above feature
     1. comments will be displayed under the Blog contents. 
 1. There will be no hover-over function on the blog details page.
 1. Blog details page design complies with the Styleguide (url) standards.
-* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.png
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.jpg
 
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
@@ -241,6 +253,39 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 ![hero-banner.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/hero-banner.jpg)
 
 ## Mobile Design //TODO
+###Header
+* **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
+* **Backend Service Dependencies:** None
+* **Capabilities:**
+1. Follows the same requirements as Desktop design [here](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#header) except:
+Logo - center-aligned
+Social icons are center-aligned 
+Open in native app or in mobile => less friction for mobile app (better UX)
+
+Footer
+Same as Desktop ver. Except:
+Logo left, social icons are vertically oriented 
+
+Hero Banner 
+Same as Desktop ver. Except:
+
+Navigation Bar
+Same as Desktop ver. Except:
+
+Events List
+Same as Desktop ver. Except:
+Two columns, three rows
+Loads three rows
+subquestion => better UX if scrolling automatically loads more
+Arrows => to be click-on icons (FB, Twitter)
+
+
+Blog Posts
+Same as Desktop ver. Except:
+One column, three rows
+Summary content is completely center aligned; text left-aligned. 
+Load More: subquestion => better UX if scrolling automatically loads more
+
 
 ## Services
 Backend services will be available to the application to consume from and to display data on the page.  Technical implementation details can be found [here](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification).
