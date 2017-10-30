@@ -27,7 +27,6 @@ As of now, a single page, "Home", will be available to present the above feature
     1. **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/  
 ![Favicon.png](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/)
 
-
 ### Home Page
 * **Description:** The home page will present the user with a series of latest blog posts as well as the events calendar.
 * **Backend Service Dependencies:** None
@@ -40,24 +39,6 @@ As of now, a single page, "Home", will be available to present the above feature
     * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list)
 * **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/homepage.jpg
 ![homepage.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/homepage.jpg)
-
-#### Navigation
-* **Description:** Navigation bar will contain events and blog assets which the users can toggle between.
-* **Backend Service Dependencies:** None
-* **Capabilities:**
-1. Navigation bar is featured directly under the Hero Banner component.
-1. The component is responsive to the browser window and there will be no whitespace when user resize the browser window.
-1. Navigation assets:
-    1. Assets are collectively left-aligned.
-    1. Events: main component will display list of upcoming events via Events API.
-    1. Blog: main component will display list of blog posts via Posts API. 
-    1. Selected asset will be:
-        1. In Bold Texts.
-        1. Underlined with a bar.
-        1. Hover over behavior is not active on Navigation Bar assets. 
-1. The Navigation bar design complies with the Styleguide (url) standards.
-* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg 
-![navigation-bar.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg )
 
 ### Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods. 
@@ -224,7 +205,6 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 * **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.jpg
 ![header.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.jpg)
 
-
 ### Hero Banner
 * **Description:** The Hero banner includes gallery image, logo type, logo element, and description 
 * **Backend Service Dependencies:** None
@@ -252,40 +232,43 @@ Clicking on Event Name navigates user to the Event website (Meetup.com).
 * **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/hero-banner.jpg
 ![hero-banner.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/hero-banner.jpg)
 
+### Navigation
+* **Description:** Navigation bar will contain events and blog assets which the users can toggle between.
+* **Backend Service Dependencies:** None
+* **Capabilities:**
+1. Navigation bar is featured directly under the Hero Banner component.
+1. The component is responsive to the browser window and there will be no whitespace when user resize the browser window.
+1. Navigation assets:
+    1. Assets are collectively left-aligned.
+    1. Events: main component will display list of upcoming events via Events API.
+    1. Blog: main component will display list of blog posts via Posts API. 
+    1. Selected asset will be:
+        1. In Bold Texts.
+        1. Underlined with a bar.
+        1. Hover over behavior is not active on Navigation Bar assets. 
+1. The Navigation bar design complies with the Styleguide (url) standards.
+* **Image:** https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg 
+![navigation-bar.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg )
+
 ## Mobile Design //TODO
-###Header
+### Header
 * **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
 * **Backend Service Dependencies:** None
 * **Capabilities:**
-1. Follows the same requirements as Desktop design [here](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#header) except:
-Logo - center-aligned
-Social icons are center-aligned 
-Open in native app or in mobile => less friction for mobile app (better UX)
+1. Follows the same requirements as the Desktop design requirements [here](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#header) except:
+  1. Logo - center-aligned
+  1. Social icons are center-aligned 
+     1. Clicking the social icons will open native app or in mobile //TODO
 
-Footer
-Same as Desktop ver. Except:
-Logo left, social icons are vertically oriented 
+### Footer//TODO
 
-Hero Banner 
-Same as Desktop ver. Except:
+### Hero Banner//TODO
 
-Navigation Bar
-Same as Desktop ver. Except:
+### Navigation Bar//TODO
 
-Events List
-Same as Desktop ver. Except:
-Two columns, three rows
-Loads three rows
-subquestion => better UX if scrolling automatically loads more
-Arrows => to be click-on icons (FB, Twitter)
+### Events List//TODO
 
-
-Blog Posts
-Same as Desktop ver. Except:
-One column, three rows
-Summary content is completely center aligned; text left-aligned. 
-Load More: subquestion => better UX if scrolling automatically loads more
-
+### Blog Posts//TODO
 
 ## Services
 Backend services will be available to the application to consume from and to display data on the page.  Technical implementation details can be found [here](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification).
