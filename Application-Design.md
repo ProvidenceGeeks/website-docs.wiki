@@ -17,14 +17,14 @@ TODO / TBD
 As of now, a single page, "Home", will be available to present the above features and capabilities outlined above
 
 ### Common Features
-* **Description:** Currently, common feature includes Favicon throughout the Providence Geeks website. 
-* **Backend Service Dependencies:** None
+Currently, Favicon is the only common feature to be listed. 
 #### Favicon
 * **Description:** Favicon will be displayed throughout the Providence Geeks website. 
 * **Backend Service Dependencies:** None
 * **Capabilities:**
-    1.  Shows the Providence Geeks logo in the browser's tab.
+    1.  Shows the Providence Geeks logo in the browser's tab in both pinned and unpinned modes.
     1.  Shows the Providence Geeks logo in the when the site is bookmarked.
+    1.  Providence Geeks logo with Denim theme is used for the favicon
     1.  Image //TODO
 
 ### Home Page
