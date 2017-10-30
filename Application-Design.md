@@ -19,10 +19,13 @@ As of now, a single page, "Home", will be available to present the above feature
 ### Common Features
 * **Description:** Currently, common feature includes Favicon throughout the Providence Geeks website. 
 * **Backend Service Dependencies:** None
+#### Favicon
+* **Description:** Favicon will be displayed throughout the Providence Geeks website. 
+* **Backend Service Dependencies:** None
 * **Capabilities:**
-  **Favicon**
     1.  Shows the Providence Geeks logo in the browser's tab.
     1.  Shows the Providence Geeks logo in the when the site is bookmarked.
+    1.  Image //TODO
 
 ### Home Page
 * **Description:** The home page will present the user with a series of latest blog posts as well as the events calendar.
@@ -107,7 +110,7 @@ These are the various component level, feature specific "building blocks" used t
         1 . The most recent post at the top, oldest at the bottom.
     1. Tagging and labeling //TODO
     1. Blog page design complies with the Styleguide (url) standards.
-* **Image:**
+* **Image:** 
 <img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-posts.png" width="25%" height="25%">
 
 
@@ -149,7 +152,7 @@ Navigation bar and above Footer.
     1. Events are ordered chronologically (determined by Date/Time).
     1. Upcoming events with closer dates will be on the top. //TODO
     1. Events page design complies with the Styleguide (url) standards.
-* **Image:**
+* **Image:** 
 <img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/events-list.png" width="25%" height="25%">
 
 ### Footer
