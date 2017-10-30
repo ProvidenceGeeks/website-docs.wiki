@@ -34,7 +34,8 @@ As of now, a single page, "Home", will be available to present the above feature
     * Show [Navigation](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#navigation)
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
     * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list)
-![homepage.jpg]<img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/homepage.jpg" width="25%" height="25%">
+* **Image:**
+<img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/homepage.jpg" width="25%" height="25%">
 
 ### Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods. 
@@ -64,7 +65,8 @@ As of now, a single page, "Home", will be available to present the above feature
         1. comments will be displayed under the Blog contents.
     1. There will be no hover-over function on the blog details page.
     1. Blog details page design complies with the Styleguide (url) standards.
-![blog-details.png](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.png)
+* **Image:**
+<img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.png" width="25%" height="25%">
 
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
@@ -105,7 +107,8 @@ These are the various component level, feature specific "building blocks" used t
         1 . The most recent post at the top, oldest at the bottom.
     1. Tagging and labeling //TODO
     1. Blog page design complies with the Styleguide (url) standards.
-![blog-posts.png](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-posts.png)
+* **Image:**
+<img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-posts.png" width="25%" height="25%">
 
 
 ### Events List
@@ -146,7 +149,8 @@ Navigation bar and above Footer.
     1. Events are ordered chronologically (determined by Date/Time).
     1. Upcoming events with closer dates will be on the top. //TODO
     1. Events page design complies with the Styleguide (url) standards.
-![events-list.png](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/events-list.png)
+* **Image:**
+<img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/events-list.png" width="25%" height="25%">
 
 ### Footer
 * **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
@@ -176,7 +180,8 @@ Navigation bar and above Footer.
         1.  pop-up dialogue complies with standard tooltip, using `alt` attribute
     1. There will be no visual changes to the SNS logos when each asset is hovered over.
     1. The footer design comply with the Styleguide (url) standards.
-![footer.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/footer.jpg)
+* **Image:**
+<img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/footer.jpg" width="50%" height="50%">
 
 ### Header
 * **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
@@ -198,7 +203,8 @@ Navigation bar and above Footer.
     1. Orientation of the SNS logos:
         1. From left to right, Facebook, Slack, and Twitter.
         1. Collectively right-aligned
-![header.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.jpg)
+* **Image:**
+<img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.jpg" width="50%" height="50%">
 
 ### Hero Banner
 * **Description:** The Hero banner includes gallery image, logo type, logo element, and description 
@@ -222,7 +228,8 @@ Navigation bar and above Footer.
     1. The banner design complies with the Styleguide (url) standards.
     1. The image should be responsive to the height/width of the browser window.
     1. There will be no white space in the component when browser window is resized.
-![hero-banner.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/hero-banner.jpg)
+* **Image:**
+<img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/hero-banner.jpg" width="50%" height="50%">
 
 #### Navigation
 * **Description:** Navigation bar will contain events and blog assets which the users can toggle between.
@@ -239,7 +246,8 @@ Navigation bar and above Footer.
             1. Underlined with a bar.
             1. Hover over behavior is not active on Navigation Bar assets.
     1. The Navigation bar design complies with the Styleguide (url) standards.
-![navigation-bar.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg )
+* **Image:**
+<img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg" width="50%" height="50%">
 
 ## Mobile Design //TODO
 ### Header
