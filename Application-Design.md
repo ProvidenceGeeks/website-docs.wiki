@@ -16,6 +16,14 @@ TODO / TBD
 ## Pages
 As of now, a single page, "Home", will be available to present the above features and capabilities outlined above
 
+### Common Features
+* **Description:** Currently, common feature includes Favicon throughout the Providence Geeks website. 
+* **Backend Service Dependencies:** None
+* **Capabilities:**
+  **Favicon**
+    1.  Shows the Providence Geeks logo in the browser's tab.
+    1.  Shows the Providence Geeks logo in the when the site is bookmarked.
+
 ### Home Page
 * **Description:** The home page will present the user with a series of latest blog posts as well as the events calendar.
 * **Backend Service Dependencies:** None
@@ -42,18 +50,18 @@ As of now, a single page, "Home", will be available to present the above feature
     1. Share/Social Icons:
         1. Icons are located at the left-top by the blog content, vertically oriented.
         1. Facebook, Twitter, and LinkedIn icons
-          1. User clicks on the Facebook, Twitter, and LinkedIn icon in order to share the blog link.
-          1. Clicking on either icons will open a new window.
-          1. Navigates to a user’s Facebook or Twitter accounts; or
-          1. Login page if not logged in.
+            1. User clicks on the Facebook, Twitter, and LinkedIn icon in order to share the blog link.
+            1. Clicking on either icons will open a new window.
+            1. Navigates to a user’s Facebook or Twitter accounts; or
+            1. Login page if not logged in.
         1. Clicking on the mail icon will open a new window to open user’s email.
         1. Clicking on Print will open the Printing console to print the blog in PDF format.
         1. Icon sizes are responsive to the length  of the content.
     1. Leave a comment
-       1. Leave comment directly on the details page:
-       1. Leave comment form is located under the Blog, followed by “Post” button.
-           1. "Post" button is center-aligned within the component.
-       1. comments will be displayed under the Blog contents.
+        1. Leave comment directly on the details page:
+        1. Leave comment form is located under the Blog, followed by “Post” button.
+            1. "Post" button is center-aligned within the component.
+        1. comments will be displayed under the Blog contents.
     1. There will be no hover-over function on the blog details page.
     1. Blog details page design complies with the Styleguide (url) standards.
 ![blog-details.png](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/blog-details.png)
@@ -192,7 +200,6 @@ Navigation bar and above Footer.
         1. Collectively right-aligned
 ![header.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/header.jpg)
 
-
 ### Hero Banner
 * **Description:** The Hero banner includes gallery image, logo type, logo element, and description 
 * **Backend Service Dependencies:** None
@@ -224,17 +231,35 @@ Navigation bar and above Footer.
     1. Navigation bar is featured directly under the Hero Banner component.
     1. The component is responsive to the browser window and there will be no whitespace when user resize the browser window.
     1. Navigation assets:
-      1. Assets are collectively left-aligned.
-      1. Events: main component will display list of upcoming events via Events API.
-      1. Blog: main component will display list of blog posts via Posts API.
-      1. Selected asset will be:
-        1. In Bold Texts.
-        1. Underlined with a bar.
-        1. Hover over behavior is not active on Navigation Bar assets.
+        1. Assets are collectively left-aligned.
+        1. Events: main component will display list of upcoming events via Events API.
+        1. Blog: main component will display list of blog posts via Posts API.
+        1. Selected asset will be:
+            1. In Bold Texts.
+            1. Underlined with a bar.
+            1. Hover over behavior is not active on Navigation Bar assets.
     1. The Navigation bar design complies with the Styleguide (url) standards.
 ![navigation-bar.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/navigation-bar.jpg )
 
 ## Mobile Design //TODO
+### Header
+* **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
+* **Backend Service Dependencies:** None
+* **Capabilities:**
+1. Follows the same requirements as the Desktop design requirements [here](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#header) except:
+  1. Logo - center-aligned
+  1. Social icons are center-aligned 
+     1. Clicking the social icons will open native app or in mobile //TODO
+
+### Footer//TODO
+
+### Hero Banner//TODO
+
+### Navigation Bar//TODO
+
+### Events List//TODO
+
+### Blog Posts//TODO
 
 ## Services
 Backend services will be available to the application to consume from and to display data on the page.  Technical implementation details can be found [here](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification).
