@@ -34,7 +34,7 @@ As of now, a single page, "Home", will be available to present the above feature
     * Show [Navigation](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#navigation)
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
     * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list)
-![homepage.jpg](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/homepage.jpg)
+![homepage.jpg]<img src="https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/homepage.jpg" width="25%" height="25%">
 
 ### Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods. 
