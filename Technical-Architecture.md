@@ -30,7 +30,7 @@ CircleCI will also be used to deploy code into S3 and EC2 for continuous deliver
 
 ### Production Environment
 Referencing the above network diagram, this is the general flow of data starting from the top
-1.  User loads the website domain URL (http://www.providencegeeks.com)
+1.  User loads the website domain URL (http://www.pvdgeeks.com)
 1.  DNS will route the request to Route 53
 1.  Route 53 will forward the request to CloudFront
 1.  CloudFront will route requests one of two ways:
