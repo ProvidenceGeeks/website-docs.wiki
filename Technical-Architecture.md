@@ -51,6 +51,7 @@ Referencing the above network diagram, this is the general flow of data starting
 
 #### Lambda will be responsible for:
 1. Executing on a [cron](https://en.wikipedia.org/wiki/Cron) to fetch latest data from a particular external service's API, e.g. Meetup.com REST API
+1. The data will be saved in an S3 bucket, for one of the API services to use as a data store
 1. There will be one Lambda per external service
 
 ## Frontend Webapp
