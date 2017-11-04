@@ -111,7 +111,7 @@ These are the various component level, feature specific "building blocks" used t
     1. Tagging and labeling //TODO
     1. Blog page design complies with the Styleguide (url) standards.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-posts.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-posts.png" width="25%" height="25%">
 
 
 ### Events List
@@ -153,7 +153,7 @@ Navigation bar and above Footer.
     1. Upcoming events with closer dates will be on the top. //TODO
     1. Events page design complies with the Styleguide (url) standards.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/events-list.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/events-list.png" width="25%" height="25%">
 
 ### Footer
 * **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
@@ -265,7 +265,7 @@ Navigation bar and above Footer.
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
     * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list)
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobible-homepage-events-list.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-events-list.jpg" width="25%" height="25%">
 
 ### Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods.
@@ -336,7 +336,7 @@ These are the various component level, feature specific "building blocks" used t
     1. Tagging and labeling //TODO
     1. Blog page design complies with the Styleguide (url) standards.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-blog-posts.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-blog-posts.jpg" width="25%" height="25%">
 
 #### Events List
 * **Description:** Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
@@ -377,7 +377,7 @@ Navigation bar and above Footer.
     1. Upcoming events with closer dates will be on the top. //TODO
     1. Events page design complies with the Styleguide (url) standards.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-events-list.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-events-list.jpg" width="25%" height="25%">
 
 #### Footer
 * **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
