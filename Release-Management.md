@@ -44,7 +44,8 @@ This section covers the release procedure for API projects.
 1. Copy the changes up the instance `scp -vi ~/path/to/geeks.pem ./target/website-api-events-x.y.z.jar ec2-user@xx.xxx.xxx.xx:/home/ec2-user`
 1. Log into the box `ssh -i ~/path/to/geeks.pem ec2-user@xx.xxx.xxx.xx`
 1. Stop the current process by finding the PID and killing it `ps aux | grep java` then `kill -9 PID`
-1. Start the server `-java -jar website-api-events-x.y.z.jar`
+1. Start a screen session (to persist the server) `screen -S events-api`
+1. Start the server `java -jar website-api-events-x.y.z.jar`
 1. Test the healthcheck endpoint `curl http://xx.xxx.xxx.xx/healthcheck` TODO!
 
 ### Lambda
@@ -61,3 +62,4 @@ This section covers the release procedure for Lambda projects.
 1. Log into the AWS Console and open the S3 dashboard
 1. Find the correct `.zip` file for the Lambda in the `lambda.pvdgeeks.org` bucket and get the URL
 1. Got to the Lambda dashboard and update the correct Lambda by uploading from zip
+1. Click "Save and Test" and make sure everything works (data is saved to the correct bucket in `data.pvdgeeks.org`
