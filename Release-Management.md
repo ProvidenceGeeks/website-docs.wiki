@@ -5,12 +5,10 @@ This page will document the overall release strategy for the Providence Geeks we
 - DONT commit sensitive information to GitHub!!!  Use [environment variables](https://12factor.net/config)
 - Use [semver](http://semver.org/) as the versioning strategy
 
-
 ### Helpful Links:
 - http://www.pvdgeeks.org (production)
 - http://stage.pvdgeeks.org (staging)
 - https://circleci.com/gh/ProvidenceGeeks (CI / CD)
-
 
 **Notes:**
 - While there is staging environment, at present this only affords a preliminary staging area for UI code (website-frontend).  As far as Lambda and API services,
