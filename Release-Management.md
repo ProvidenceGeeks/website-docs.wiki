@@ -1,6 +1,53 @@
-// TODO
-- workflows (transitioning issues)
-- frontend / backend
-- tagging / release notes
-- environment variables in CircleCI
-- IAM role for CD
+# Release Management
+This page will document the overall release strategy for the Providence Geeks website as well as the various release procedures for each service.
+
+### General Practices
+- DONT commit sensitive information to GitHub!!!  Use [environment variables](https://12factor.net/config)
+- Use [semver](http://semver.org/) as the versioning strategy
+
+
+### Helpful Links:
+- http://www.pvdgeeks.org (production)
+- http://stage.pvdgeeks.org (staging)
+- https://circleci.com/gh/ProvidenceGeeks (CI / CD)
+
+
+**Notes:**
+- While there is staging environment, at present this only affords a preliminary staging area for UI code (website-frontend).  As far as Lambda and API services,
+there is only one environment, production.
+- Currently, only **website-frontend** has a develop branch, which continuously deploys to staging
+
+## Procedure
+Although each workflow will vary slightly, in general they will share a lot of common steps.  However, it made sense to give each service its own section
+just to make things as straightforward as possible.
+
+### Frontend
+This section covers the release procedure for [website-frontend](https://github.com/ProvidenceGeeks/website-frontend/releases), the client-side UI service.
+
+1. Merge all changes into `master` branch (ideally as a PR from `develop`)
+1. Bump the version in _package.json_ to the release version
+1. Tag the release - `git tag -a x.y.z -m "tagging x.y.z release of website-frontend"`
+1. Commit changes and push the tag to GitHub `git commit package.json -m "bumping to next release version" && git push origin --tags`
+1. CircleCI will automatically deploy a new version of the changes to production
+1. Create [Release Notes](https://github.com/ProvidenceGeeks/website-frontend/releases) and share with internal team for testing
+1. Announce release of the new UI to the **#general** channel of the PVD Geeks Slack channel
+
+### API
+This section covers the release procedure for the following API projects.
+- [website-api-events](https://github.com/ProvidenceGeeks/website-api-events)
+- [website-api-posts](https://github.com/ProvidenceGeeks/website-api-posts)
+
+1. From the **master** branch, pull all change `git pull origin master`
+1. Test everything is working `./mvn clean install package`
+1. Run the release task // TODO
+1. Tag the release - `git tag -a x.y.z -m "tagging x.y.z release of website-api-events"`
+1. Commit changes and push the tag to GitHub `git commit package.json -m "bumping to next release version" && git push origin --tags`
+1. Create [Release Notes](https://github.com/ProvidenceGeeks/website-frontend/releases)
+1. Copy the changes up the instance `scp -vi ~/path/to/geeks.pem ./target/website-api-events-x.y.z.jar ec2-user@xx.xxx.xxx.xx:/home/ec2-user`
+1. Log into the box `ssh -i ~/path/to/geeks.pem ec2-user@xx.xxx.xxx.xx`
+1. Stop the current process by finding the PID and killing it `ps aux | grep java` then `kill -9 PID`
+1. Start the server `-java -jar website-api-events-x.y.z.jar`
+1. Test the healthcheck endpoint `curl http://xx.xxx.xxx.xx/healthcheck` TODO!
+
+### Lambda
+1. Merge all changes into
