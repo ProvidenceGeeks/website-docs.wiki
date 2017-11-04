@@ -33,16 +33,16 @@ This section covers the release procedure for [website-frontend](https://github.
 1. Announce release of the new UI to the **#general** channel of the PVD Geeks Slack channel
 
 ### API
-This section covers the release procedure for the following API projects.
+This section covers the release procedure for API projects.
 - [website-api-events](https://github.com/ProvidenceGeeks/website-api-events)
 - [website-api-posts](https://github.com/ProvidenceGeeks/website-api-posts)
 
 1. From the **master** branch, pull all change `git pull origin master`
 1. Test everything is working `./mvn clean install package`
-1. Run the release task // TODO
-1. Tag the release - `git tag -a x.y.z -m "tagging x.y.z release of website-api-events"`
-1. Commit changes and push the tag to GitHub `git commit package.json -m "bumping to next release version" && git push origin --tags`
-1. Create [Release Notes](https://github.com/ProvidenceGeeks/website-frontend/releases)
+1. Run the release task // TODO document
+1. Tag the release - `git tag -a x.y.z -m "tagging x.y.z release of website-api-<name>"`
+1. Commit changes and push the tag to GitHub `git commit pom.xml -m "bumping to next release version" && git push origin --tags`
+1. Create Release Notes in the project's GitHub repo
 1. Copy the changes up the instance `scp -vi ~/path/to/geeks.pem ./target/website-api-events-x.y.z.jar ec2-user@xx.xxx.xxx.xx:/home/ec2-user`
 1. Log into the box `ssh -i ~/path/to/geeks.pem ec2-user@xx.xxx.xxx.xx`
 1. Stop the current process by finding the PID and killing it `ps aux | grep java` then `kill -9 PID`
@@ -50,4 +50,16 @@ This section covers the release procedure for the following API projects.
 1. Test the healthcheck endpoint `curl http://xx.xxx.xxx.xx/healthcheck` TODO!
 
 ### Lambda
-1. Merge all changes into
+This section covers the release procedure for Lambda projects.
+- [website-lambda-events](https://github.com/ProvidenceGeeks/website-lambda-meetup)
+- [website-lambda-posts](https://github.com/ProvidenceGeeks/website-lambda-wordpress)
+
+1. From the **master** branch, pull all change `git pull origin master`
+1. Test everything is working `yarn run lint && yarn run fetch`
+1. Bump the version in _package.json_ to the release version
+1. Tag the release - `git tag -a x.y.z -m "tagging x.y.z release of website-lambda-<name>"`
+1. Commit changes and push the tag to GitHub `git commit package.json -m "bumping to next release version" && git push origin --tags`
+1. Create Release Notes in the project's GitHub repo
+1. Log into the AWS Console and open the S3 dashboard
+1. Find the correct `.zip` file for the Lambda in the `lambda.pvdgeeks.org` bucket and get the URL
+1. Got to the Lambda dashboard and update the correct Lambda by uploading from zip
