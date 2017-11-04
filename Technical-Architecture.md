@@ -13,7 +13,7 @@ The Providence Geeks website will be hosted in [Amazon Web Services](https://aws
 * [Lambda](https://aws.amazon.com/lambda/) - "Functions" as a service, providing the capability to execute specific code only when needed, without having to provision a server
 
 ### Network Diagram
-![Network Diagram](https://s3.amazonaws.com/providencegeeks.com/hosted/wiki/pvdgeeks-technical-architecture.png)
+![Network Diagram](https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/pvdgeeks-technical-architecture.png)
 
 ### Development Environment
 The development environment will comprise of two principal services, [GitHub](https://github.com/) and [CircleCI](https://circleci.com/).
