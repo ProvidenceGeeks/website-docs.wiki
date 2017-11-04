@@ -38,7 +38,7 @@ Currently, Favicon is the only common feature to be listed.
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
     * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list)
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/wiki/homepage.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/homepage.jpg" width="25%" height="25%">
 
 ### Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods.
@@ -184,7 +184,7 @@ Navigation bar and above Footer.
     1. There will be no visual changes to the SNS logos when each asset is hovered over.
     1. The footer design comply with the Styleguide (url) standards.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/wiki/footer.jpg" width="50%" height="50%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/footer.jpg" width="50%" height="50%">
 
 ### Header
 * **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
@@ -207,7 +207,7 @@ Navigation bar and above Footer.
         1. From left to right, Facebook, Slack, and Twitter.
         1. Collectively right-aligned
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/wiki/header.jpg" width="50%" height="50%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/header.jpg" width="50%" height="50%">
 
 ### Hero Banner
 * **Description:** The Hero banner includes gallery image, logo type, logo element, and description
@@ -232,7 +232,7 @@ Navigation bar and above Footer.
     1. The image should be responsive to the height/width of the browser window.
     1. There will be no white space in the component when browser window is resized.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/wiki/hero-banner.jpg" width="50%" height="50%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/hero-banner.jpg" width="50%" height="50%">
 
 #### Navigation-bar
 * **Description:** Navigation bar will contain events and blog assets which the users can toggle between.
@@ -250,7 +250,7 @@ Navigation bar and above Footer.
             1. Hover over behavior is not active on Navigation Bar assets.
     1. The Navigation bar design complies with the Styleguide (url) standards.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/wiki/navigation-bar.jpg" width="50%" height="50%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/navigation-bar.jpg" width="50%" height="50%">
 
 ## Mobile Application Design //TODO, WIP
 
