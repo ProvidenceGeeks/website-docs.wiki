@@ -236,7 +236,7 @@ Navigation bar and above Footer.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/hero-banner.jpg" width="50%" height="50%">
 
-#### Navigation-bar
+### Navigation-bar
 * **Description:** Navigation bar will contain events and blog assets which the users can toggle between.
 * **Backend Service Dependencies:** None
 * **Capabilities:**
@@ -325,10 +325,10 @@ Currently, Favicon is the only common feature to be listed.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-blog-details.jpg" width="25%" height="25%">
 
-### Components
+## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Mobile Application Design.
 
-#### Mobile Blog Posts
+### Mobile Blog Posts
 * **Description:** Blog list will be displayed when user select the “Blog” on the Navigation Bar. It is located under the Navigation bar and above Footer.
 * **Backend Service Dependencies:** Posts API
 * **Capabilities:**
@@ -363,7 +363,7 @@ One column, three rows of blog posts are displayed initially.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-blog-posts.jpg" width="25%" height="25%">
 
-#### Events List
+### Events List
 * **Description:** Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
 Navigation bar and above Footer.
 * **Backend Service Dependencies:** Events API
@@ -401,7 +401,7 @@ Navigation bar and above Footer.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-events-list.jpg" width="25%" height="25%">
 
-#### Footer
+### Footer
 * **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
 * **Backend Service Dependencies:** None
 * **Capabilities:**
@@ -435,7 +435,7 @@ Navigation bar and above Footer.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-footer.jpg" width="50%" height="50%">
 
-#### Header
+### Header
 * **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
 * **Backend Service Dependencies:** None
 * **Capabilities:**
@@ -485,7 +485,7 @@ Navigation bar and above Footer.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-hero-banner.jpg" width="50%" height="50%">
 
-#### Navigation-bar
+### Navigation-bar
 * **Description:** Navigation bar will contain events and blog assets which the users can toggle between.
 * **Backend Service Dependencies:** None
 * **Capabilities:**
