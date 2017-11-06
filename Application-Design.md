@@ -11,7 +11,8 @@ Continuing in the spirit laid out above, the current development plan for the MV
 1. Provide an [events list](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list), sourced from a curated list of Meetup.com groups
 
 ## Styleguide
-https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/pvd-geeks-styleguide-2017.png
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/pvd-geeks-styleguide-2017.png" width="50%" height="50%">
+
 
 ## Pages
 As of now, a single page, "Home", will be available to present the above features and capabilities outlined above
