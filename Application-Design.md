@@ -280,7 +280,7 @@ Currently, Favicon is the only common feature to be listed.
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#mobile-blog-posts)
     * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#mobile-events-list)
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobible-homepage-events-list.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-events-list.jpg" width="25%" height="25%">
 
 ### Mobile Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods.
