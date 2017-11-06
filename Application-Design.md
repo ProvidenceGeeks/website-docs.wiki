@@ -11,7 +11,7 @@ Continuing in the spirit laid out above, the current development plan for the MV
 1. Provide an [events list](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list), sourced from a curated list of Meetup.com groups
 
 ## Styleguide
-TODO / TBD
+https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/pvd-geeks-styleguide-2017.png
 
 ## Pages
 As of now, a single page, "Home", will be available to present the above features and capabilities outlined above
@@ -254,89 +254,113 @@ Navigation bar and above Footer.
 
 ## Mobile Application Design //TODO, WIP
 
+## Pages
+As of now, a single page, "Home", will be available to present the above features and capabilities outlined above
+
+### Common Features
+Currently, Favicon is the only common feature to be listed.
+#### Favicon
+* **Description:** Favicon will be displayed throughout the Providence Geeks website.
+* **Backend Service Dependencies:** None
+* **Capabilities:**
+    1.  Shows the Providence Geeks logo in the browser's tab in both pinned and unpinned modes.
+    1.  Shows the Providence Geeks logo in the when the site is bookmarked.
+    1.  Providence Geeks logo with Denim theme is used for the favicon
+
 ### Home Page
 * **Description:** The home page will present the user with a series of latest blog posts as well as the events list.
 * **Backend Service Dependencies:** None
 * **Capabilities:**
-    * Show the [Header](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#header)
-    * Show the [Footer](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#footer)
-    * Show [Hero Banner](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#hero-banner)
-    * Show [Navigation](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#navigation)
-    * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
-    * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list)
+    * Show the [Header](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#mobile-header)
+    * Show the [Footer](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#mobile-footer)
+    * Show [Hero Banner](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#mobile-hero-banner)
+    * Show [Navigation](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#mobile-navigation)
+    * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#mobile-blog-posts)
+    * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#mobile-events-list)
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-events-list.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobible-homepage-events-list.jpg" width="25%" height="25%">
 
-### Blog Details Page
+### Mobile Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods.
 * **Backend Service Dependencies:** Posts API
 * **Capabilities:**
-    1. Hero banner: featured image on the Blog Posts becomes the hero banner image.
-        1. Image sizing *TODO*
-        1. Includes Blog title, author, and date.
-    1. Blog contents are featured below the banner.
+1. Hero banner: featured image on the Blog Posts will be the hero banner image.
+   	1. Includes Blog post title; author and date featured under the title.
+	1. Center-aligned
+1. Share/Social Icons:
+        1. Icons are featured directly under the Hero-Banner.
+        1. Icons are horizontally oriented.
+        1. They are vertically left-aligned within the field.
+        1. Icons order: Facebook, Twitter, LinkedIn, Email from left to right.
+        1. Facebook, Twitter, and LinkedIn icons:
+            1. User clicks on the Facebook, Twitter, and LinkedIn icon in order to share the blog link.
+            1. Clicking on either icons will open  user’s mobile app to share the blog link; or otherwise,
+            1. Navigates to a user’s Facebook, Twitter, or LinkedIn accounts to share the blog link on new browser window: 
+            1. Login page if no app is available on the device.
+        1. Clicking on the mail icon will open a new window to open user’s email.
+        1. Icon sizes are responsive to the length  of the content.
+1. Blog contents are featured below the Social icons:
+        1. Content is displayed in one column.
+        1. Image(s) and caption(s) is center-aligned within the field.
         1. Image - fed via Posts API; location is determined by Content Manager.
         1. Caption fed via Posts API.
         1. Sub-Headline is fed via Posts API.
-    1. Share/Social Icons:
-        1. Icons are located at the left-top by the blog content, vertically oriented.
-        1. Facebook, Twitter, and LinkedIn icons
-            1. User clicks on the Facebook, Twitter, and LinkedIn icon in order to share the blog link.
-            1. Clicking on either icons will open a new window.
-            1. Navigates to a user’s Facebook or Twitter accounts; or
-            1. Login page if not logged in.
-        1. Clicking on the mail icon will open a new window to open user’s email.
-        1. Clicking on Print will open the Printing console to print the blog in PDF format.
-        1. Icon sizes are responsive to the length  of the content.
-    1. Leave a comment
-        1. Leave comment directly on the details page:
-        1. Leave comment form is located under the Blog, followed by “Post” button.
-            1. "Post" button is center-aligned within the component.
+1. Leave a comment
+        1. Leave comment directly on the details page.
+        1. Leave comment form is located under the blog contents after the horizontal line, followed by “Post” button.
+        1. “Leave a comment” is initially displayed in the comment box.
+        1. 500 characters for a comment.
+        1. "Post" button is left-aligned within the component.
         1. comments will be displayed under the Blog contents.
-    1. There will be no hover-over function on the blog details page.
-    1. Blog details page design complies with the Styleguide (url) standards.
+1. Infinite Scrolling (mobile exclusive feature):
+        1. When user scrolls at the end of the page, the page will load more blog contents.
+        1. If there is no more content to display, it will display the comments.
+        1. If no more contents to load, yields no action.
+        1. Loader will be displayed when loading the content 
+1. There will be no hover-over function on the blog details page.
+1. Blog details page design complies with the Styleguide (url) standards.
+1. Component and assets are responsive to the screen size.
+
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-details.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-blog-details.jpg" width="25%" height="25%">
 
 ### Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Mobile Application Design.
 
-#### Blog Posts
+#### Mobile Blog Posts
 * **Description:** Blog list will be displayed when user select the “Blog” on the Navigation Bar. It is located under the Navigation bar and above Footer.
 * **Backend Service Dependencies:** Posts API
 * **Capabilities:**
-    1. There is no header for Blog Posts component.
-    1. Posts are displayed in Three rows and One column until reaching the user scrolls down to load more.
-       1. Column will remain one row.
-    1. Blog images are static, fed via Posts API.
-    1. Each blog field contains an image, title, author, and date.
-    1. Blog title is featured at the bottom of the image, horizontally-center and vertically left-aligned.
-    1. Blog autor and date are featured immediately  under the Blog Post Title; aligned to the title.
-    1. Social icons (Facebook/Twitter) displayed on the title section; horizontally-centered and vertically right-aligned.
-        1. Ordered from left and right, Facebook and Twitter.
-        1. User clicks on the Facebook or Twitter icon in order to share blog link.
-        1. Touching on either icons will open a native app (Facebook or Twitter app on the phone)
-              1. If there is no native app on the device, it will open a new browser window which navigates users to Facebook.com or Twitter.com
-                    1. Navigates to a user’s Facebook or Twitter accounts; or
-                    1. Login page if not logged in.
+One column, three rows of blog posts are displayed initially.
+      1. Column will remain as 1 row.
+      1. Blog images are static, fed via Posts API.
+      1. Each blog field contains an image, title, author, and date.
+      1. Blog title is featured below the image, vertically left-aligned.
+      1. Author and date are displayed below and vertically aligned to the title.
+      1. Social icons (Facebook/Twitter) displayed on the top-right of each blog image.
+        1. User clicks on the Facebook or Twitter icons in order to share blog link.
+        1. Clicking on either icons will open a new pop up window.
+        1. Navigates to a user’s Facebook or Twitter accounts; or
+        1. Login page if not logged in.
     1. Blog summary is located below each blog image.
-        1. word limit //TODO
-        1. Blog summaries are fed via Posts API
-    1. Images are vertically center-aligned within each blog field.
-    1. Description texts are left-aligned within each blog field.
-    1. Two rows and three columns of events until reaching “Load More” button.
-        1. Column will remain three rows.
-    1. Load More button
-        1. Is center-aligned within the component.
-        1. On click, two more rows of blogs will load.
-        1. If there are three or less blogs left to load, only one more row will be loaded.
+        1. Summary contents are left-aligned within the field.
+        1. word limit: 160 characters.
+        1. Blog summaries are fed via Posts API.
+    1. Images are center aligned within each blog field.
+         1. Clicking on either assets will take to the blog details page.
+         1. It will navigate on the same window/tab. //TODO
     1. Hover-over function is not active on any of the assets on the blog page.
     1. Blogs are listed and ordered chronologically
         1 . The most recent post at the top, oldest at the bottom.
-    1. Tagging and labeling //TODO
-    1. Blog page design complies with the Styleguide (url) standards.
+    1. Infinite Scrolling (mobile exclusive feature):
+        1. When user scrolls at the end of the page, the page will load more blog contents.
+        1. If there is no more content to display, it will display the comments.
+        1. If no more contents to load, yields no action.
+        1. Loader will be displayed when loading the content 
+    1. Blog page design complies with the [Styleguide](https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/pvd-geeks-styleguide-2017.png) standards.
+    1. Component and assets are all responsive to screen size.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-blog-posts.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-blog-posts.jpg" width="25%" height="25%">
 
 #### Events List
 * **Description:** Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
@@ -346,38 +370,35 @@ Navigation bar and above Footer.
     1. Header:
         1. Is named “Upcoming Events”
         1. Is left-aligned
-    1. Two rows and three columns of events until reaching “Load More” button.
-        1. Column will remain three rows.
-    1. Event images are static fed via Meetup API. //TODO
+    1. Three rows, two columns of events will be listed initially
+        1. Column will remain two rows.
+    1. Event images are static fed via events API. 
     1. Event name is featured directly on the image, horizontally-bottom and vertically center-aligned.
     Clicking on Event Name navigates user to the Event website (Meetup.com).
     1. Event Description
-        1. Featured below the Event image
-        1. Word Limit //TODO
-        1. Aligned to the image width
-        1. The contents are fed through Meetup.com
-    1. Date/Time is also fed via Events API
+        1. Featured below the Event image. 
+        1. Word Limit: 160 characters.
+        1. Fits to the image width.
+        1. Left-aligned within the field.
+        1. The contents are fed through events API.
+    1. Date/Time is also fed via events API. 
         1. Featured at the bottom-left of each event.
-    1. Share Call-to-Action Arrow
+    1. Share Call-to-Action Social icons
         1. Featured at the bottom-right of each event.
-        1. On hover over, dialog opens to suggest sharing the event link via Facebook or Twitter.
-        1. User clicks on the Facebook or Twitter icons in order to share.
-        1. Clicking on either icons will open a new pop up window.
-        1. Navigates to a user’s Facebook or Twitter accounts; or
-        1. Login page if not logged in.
-    1. Images are center-aligned within each event field.
-    1. Description texts are left-aligned within each event field.
-        1. Initially, only two rows of events per page should be displayed until user clicks on “Load More” button.
-    1. Load More button
-        1. Is center-aligned within the component.
-        1. On click, two more rows of events will load.
-        1. If there are Three or less events left to load, only one more row will be loaded.
-        1. Hover over function is not active on the button.
+        1. Clicking on either icons will open  user’s mobile app to share the event link; or otherwise,
+        1. Navigates to a user’s Facebook, Twitter, or LinkedIn accounts to share the event link on new browser window: 
+        1. Login page if no app is available on the device.
     1. Events are ordered chronologically (determined by Date/Time).
-    1. Upcoming events with closer dates will be on the top. //TODO
+    1. Infinite Scrolling (mobile exclusive feature):
+        1. When user scrolls at the end of the page, the page will load more blog contents.
+        1. If there is no more content to display, it will display the comments.
+        1. If no more contents to load, yields no action.
+        1. Loader will be displayed when loading the content 
+    1. Upcoming events with closer dates (to the current date) will be displayed on top.
     1. Events page design complies with the Styleguide (url) standards.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-events-list.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-events-list.jpg" width="25%" height="25%">
+
 
 #### Footer
 * **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
@@ -387,11 +408,13 @@ Navigation bar and above Footer.
         1. `copyright 2017 Providence Geeks`
         1. Placed at the bottom of the footer, left-aligned.
     1. Providence Geeks Logo is placed at the left side of the footer.
+    1. Clicking on the Providence Geeks logo will navigate back to the landing page with Events List displayed.
     1. Show three Social Networking Services' icons in the footer component:
         1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
         1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
         1. Twitter logo icon with link to Twitter profile - navigates to https://twitter.com/providencegeeks on click.
-        1. Link will open in a new browser tab
+        1. Link will open in user's native app; or
+           1. will open in a new tab 
     1. Contact Info:
         1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
         1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
@@ -415,6 +438,7 @@ Navigation bar and above Footer.
 * **Backend Service Dependencies:** None
 * **Capabilities:**
     1. Providence Geeks Logo is placed at the left side of the header.
+    1. Clicking on the Providence Geeks logo will navigate back to the landing page with Events List displayed.
     1. Navigation: Show three Social Networking Services' icons on the top right of the header component:
         1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
         1. Slack log icon with links to the Slack page - navigates to https://providenceGeeks.slack.com on click.
