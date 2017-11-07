@@ -125,7 +125,7 @@ These are the various component level, feature specific "building blocks" used t
 Navigation bar and above Footer.
 * **Backend Service Dependencies:** Events API
 * **Capabilities:**
-    1. Header:
+    1. Sub-header:
         1. Is named “Upcoming Events”
         1. Is left-aligned
     1. Two rows and three columns of events until reaching “Load More” button.
@@ -369,7 +369,7 @@ One column, three rows of blog posts are displayed initially.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-blog-posts.jpg" width="25%" height="25%">
 
-### Events List
+### Mobile Events List
 * **Description:** Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
 Navigation bar and above Footer.
 * **Backend Service Dependencies:** Events API
@@ -409,7 +409,7 @@ Navigation bar and above Footer.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-events-list.jpg" width="25%" height="25%">
 
-### Footer
+### Mobile Footer
 * **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
 * **Backend Service Dependencies:** None
 * **Capabilities:**
@@ -443,7 +443,7 @@ Navigation bar and above Footer.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-footer.jpg" width="50%" height="50%">
 
-### Header
+### Mobile Header
 * **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
 * **Backend Service Dependencies:** None
 * **Capabilities:**
@@ -468,7 +468,7 @@ Navigation bar and above Footer.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-header.jpg" width="50%" height="50%">
 
-### Hero Banner
+### Mobile Hero Banner
 * **Description:** The Hero banner includes gallery image, logo type, logo element, and description
 * **Backend Service Dependencies:** None
 * **Capabilities:**
@@ -493,7 +493,7 @@ Navigation bar and above Footer.
 * **Image:**
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-hero-banner.jpg" width="50%" height="50%">
 
-### Navigation-bar
+### Mobile Navigation-bar
 * **Description:** Navigation bar will contain events and blog assets which the users can toggle between.
 * **Backend Service Dependencies:** None
 * **Capabilities:**
