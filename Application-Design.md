@@ -52,6 +52,7 @@ Currently, Favicon is the only common feature to be listed.
 * **Capabilities:**
     1. Hero banner: featured image on the Blog Posts becomes the hero banner image.
         1. Includes Blog title, author, and date.
+        1. Date format: MM/DD/YY 
     1. Blog contents are featured below the banner.
         1. Image - fed via Posts API; location is determined by Content Manager.
         1. Caption fed via Posts API.
@@ -89,6 +90,7 @@ These are the various component level, feature specific "building blocks" used t
        1. Column will remain three rows.
     1. Blog images are static, fed via Posts API.
     1. Each blog field contains an image, title, author, and date.
+       1. Date format: MM/DD/YY
     1. Blog title is featured directly on the image, horizontally-bottom and vertically center-aligned.
     1. Social icons (Facebook/Twitter) displayed on the top-right of each blog image.
         1. User clicks on the Facebook or Twitter icons in order to share blog link.
@@ -139,6 +141,8 @@ Navigation bar and above Footer.
         1. The contents are fed via events API.
     1. Date/Time is also fed via Events API.
         1. Featured at the bottom-left of each event.
+        1. Date format: MM/DD/YY
+        1. Time format: HH:mm AM/PM
     1. Share Call-to-Action Social icons:
         1. Featured at the bottom-right of each event.
         1. User clicks on the Facebook or Twitter icons in order to share.
@@ -288,7 +292,8 @@ Currently, Favicon is the only common feature to be listed.
 * **Capabilities:**
     1. Hero banner: featured image on the Blog Posts will be the hero banner image.
    	1. Includes Blog post title; author and date featured under the title.
-	1. Center-aligned
+              1. Date format: MM/DD/YY
+        1. Center-aligned
     1. Share/Social Icons:
         1. Icons are featured directly under the Hero-Banner.
         1. Icons are horizontally oriented.
@@ -336,6 +341,7 @@ One column, three rows of blog posts are displayed initially.
       1. Column will remain as 1 row.
       1. Blog images are static, fed via Posts API.
       1. Each blog field contains an image, title, author, and date.
+             1. Date format: MM/DD/YY
       1. Blog title is featured below the image, vertically left-aligned.
       1. Author and date are displayed below and vertically aligned to the title.
       1. Social icons (Facebook/Twitter) displayed on the top-right of each blog image.
@@ -384,6 +390,8 @@ Navigation bar and above Footer.
         1. The contents are fed through events API.
     1. Date/Time is also fed via events API. 
         1. Featured at the bottom-left of each event.
+        1. Date format: MM/DD/YY
+        1. Time format: HH:mm AM/PM
     1. Share Call-to-Action Social icons
         1. Featured at the bottom-right of each event.
         1. Clicking on either icons will open  user’s mobile app to share the event link; or otherwise,
