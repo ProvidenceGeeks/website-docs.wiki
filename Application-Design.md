@@ -16,15 +16,15 @@ Continuing in the spirit laid out above, the current development plan for the MV
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/pvd-geeks-styleguide-2017.png" width="50%" height="50%">
 
 
-### Common Features
+## Common Features
 Currently, Favicon is the only common feature to be listed.
-#### Favicon
+### Favicon
 * **Description:** Favicon will be displayed throughout the Providence Geeks website.
 * **Backend Service Dependencies:** None
 * **Capabilities:**
-    1.  Shows the Providence Geeks logo in the browser's tab in both pinned and unpinned modes.
-    1.  Shows the Providence Geeks logo in the when the site is bookmarked.
-    1.  Providence Geeks anchor logo element in Denim theme is used as the favicon.
+1.  Shows the Providence Geeks logo in the browser's tab in both pinned and unpinned modes.
+1.  Shows the Providence Geeks logo in the when the site is bookmarked.
+1.  Providence Geeks anchor logo element in Denim theme is used as the favicon.
 
 ## Pages
 "Home" and "Blog Details" pages will be available to present features and capabilities outlined [above](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#features-and-capabilities). 
