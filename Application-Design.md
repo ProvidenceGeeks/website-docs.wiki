@@ -39,7 +39,8 @@ Currently, Favicon is the only common feature to be listed.
     * Show [Blog Posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts)
     * Show the [Events List](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list)
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/homepage-events-list.jpg" width="25%" height="25%">
+
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/homepage-events-list.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-events-list.jpg" width="10%" height="10%">
 
 ### Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods.
@@ -85,7 +86,8 @@ Currently, Favicon is the only common feature to be listed.
 1. Blog details page design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
 1. Component and all assets should be responsive to the screen size.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-details.jpg" width="25%" height="25%">
+
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-details.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-blog-details.jpg" width="10%" height="10%">
 
 ## Components
 These are the various component level, feature specific "building blocks" used throughout the application and referenced in the above Pages section of the Application Design.
@@ -138,7 +140,9 @@ These are the various component level, feature specific "building blocks" used t
    1 . The most recent post at the top, oldest at the bottom.
 1. Blog page design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
 1. Component and all assets should be responsive to the screen size.
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-posts.jpg" width="25%" height="25%">
+* **Image:**
+
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-posts.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-blog-posts.jpg" width="10%" height="10%">
 
 ### Events List
 * **Description:** Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
@@ -190,7 +194,8 @@ Navigation bar and above Footer.
 1. Events page design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
 1. Component and all assets should be responsive to the screen size.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/events-list.jpg" width="25%" height="25%">
+
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/events-list.jpg" width="30%" height="30%">    <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-events-list.jpg" width="10%" height="10%">
 
 ### Footer
 * **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
@@ -229,7 +234,8 @@ Navigation bar and above Footer.
 1. The footer design comply with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
 1. Component and all assets should be responsive to the screen size.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/footer.jpg" width="50%" height="50%">
+
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/footer.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-footer.jpg" width="10%" height="10%">
 
 ### Header
 * **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
@@ -257,7 +263,8 @@ Navigation bar and above Footer.
 1. The header design comply with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
 1. Component and all assets should be responsive to the screen size.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/header.jpg" width="50%" height="50%">
+
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/header.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-header.jpg" width="10%" height="10%">
 
 ### Hero Banner
 * **Description:** The Hero banner includes gallery image, logo type, logo element, and description
@@ -281,7 +288,8 @@ Navigation bar and above Footer.
 1. The banner design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
 1. Component and all assets should be responsive to the screen size.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/hero-banner.jpg" width="50%" height="50%">
+
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/hero-banner.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-hero-banner.jpg" width="10%" height="10%">
 
 ### Navigation-bar
 * **Description:** Navigation bar will contain events and blog assets which the users can toggle between.
@@ -300,10 +308,8 @@ Navigation bar and above Footer.
 1. Component and all assets should be responsive to the screen size.
 1. The Navigation bar design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
 * **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/navigation-bar.jpg" width="50%" height="50%">
 
-* **Image:**
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-events-list.jpg" width="25%" height="25%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/navigation-bar.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-navigation-bar.jpg" width="10%" height="10%">
 
 ## Services
 Backend services will be available to the application to consume from and to display data on the page.  Technical implementation details can be found [here](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification).
