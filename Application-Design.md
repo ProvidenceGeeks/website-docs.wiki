@@ -44,7 +44,7 @@ Currently, Favicon is the only common feature to be listed.
 
 ### Blog Details Page
 * **Description:** Blog details page will contain a Hero-banner, Blog contents, Social icons and other sharing methods.
-* **Backend Service Dependencies:** Posts API
+* **Backend Service Dependencies:** [Posts API](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification#posts)
 * **Capabilities:**
 1. Hero banner: featured image on the Blog Posts becomes the hero banner image.
    1. Includes Blog title, author, and date.
@@ -94,7 +94,7 @@ These are the various component level, feature specific "building blocks" used t
 
 ### Blog Posts
 * **Description:** Blog list will be displayed when user select the “Blog” on the Navigation Bar. It is located under the Navigation bar and above Footer.
-* **Backend Service Dependencies:** Posts API
+* **Backend Service Dependencies:** [Posts API](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification#posts)
 * **Capabilities:**
 1. There is no header for Blog Posts component.
 1. Blog posts are displayed in a format of two-row and three-column until reaching “Load More” button.
@@ -147,7 +147,7 @@ These are the various component level, feature specific "building blocks" used t
 ### Events List
 * **Description:** Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
 Navigation bar and above Footer.
-* **Backend Service Dependencies:** Events API
+* **Backend Service Dependencies:** [Events API](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification#events)
 * **Capabilities:**
 1. Sub-header:
    1. Is named “Upcoming Events.
