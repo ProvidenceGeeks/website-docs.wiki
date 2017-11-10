@@ -124,17 +124,13 @@ These are the various component level, feature specific "building blocks" used t
  1. Images are center aligned within each blog field.
       1. Clicking on the image will take to the blog details page.
       1. It navigates on the same browser page.
- 1. Two rows and three columns of events until reaching “Load More” button.
+ 1. Two rows and three columns of events until the user scrolls to load more contents.
       1. Column will remain three-column view.
- 1. Load More button
-      1. Is center-aligned within the component.
-      1. On click, two more rows of blogs will load.
-      1. If there are three or less blogs left to load, only one more row will be loaded.
- 1. Infinite Scrolling (mobile exclusive feature):
+ 1. Infinite Scrolling:
       1. When user scrolls at the end of the page, the page will load more blog contents.
       1. If there is no more content to display, it will display the comments.
       1. If no more contents to load, yields no action.
-      1. Loader will be displayed when loading the content
+      1. Loader will be displayed when loading the content.
  1. Hover-over function is not active on any of the assets on the blog page.
  1. Blogs are listed and ordered chronologically
     1. The most recent post at the top, oldest at the bottom.
@@ -152,7 +148,7 @@ Navigation bar and above Footer.
  1. Sub-header:
     1. Is named “Upcoming Events.
     1. Is vertically left-aligned.
-    1. List is displayed in two-row and three-column format until reaching “Load More” button.
+    1. List is displayed in two-row and three-column format until the user scrolls to load more contents.
         1. Column will remain in three-row format.
         1. On mobile screen, the list is displayed in three-row and two-column format.
             1. Colum will remain in two-column format.
@@ -179,17 +175,13 @@ Navigation bar and above Footer.
     1. Clicking on either icons will open a new pop up window.
         1. On a mobile device, it opens the user's native app if available.
     1. Navigates to a user’s Facebook or Twitter accounts to share the event's link.
- 1. Load More button:
-    1. On click, two more rows of events will load.
-    1. If there are three or less events left to load, only one more row will be loaded.
-    1. Load More button will not be displayed when accessed from a mobile device.
  1. Events are ordered chronologically (determined by Date/Time).
     1. Upcoming events with closer dates (to the current date) will be on the top.
- 1. Infinite Scrolling (mobile exclusive feature):
+ 1. Infinite Scrolling:
     1. When user scrolls at the end of the page, the page will load more blog contents.
     1. If there is no more content to display, it will display the comments.
     1. If no more contents to load, yields no action.
-    1. Loader will be displayed when loading the content
+    1. Loader will be displayed when loading the content.
  1. Hover over function is not active on Events List page.
  1. Events page design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
  1. Component and all assets should be responsive to the screen size.
