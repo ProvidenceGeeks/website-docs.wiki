@@ -1,9 +1,12 @@
-# Release Management
+# Overview
 This page will document the overall release strategy for the Providence Geeks website as well as the various release procedures for each service.
 
 ### General Practices
 - DONT commit sensitive information to GitHub!!!  Use [environment variables](https://12factor.net/config)
 - Use [semver](http://semver.org/) as the versioning strategy
+- In a micro-services architecture, the idea is to allow all services to deploy independently of each other and so release schedules may differ
+ based on the velocity of a given piece of work.  A good rule of thumb is to code to a contract, and don't break that without clearly communitcating to impacted consumers.
+ e.g. an API service changing its response body in a way the frontend may not anticipate.
 
 ### Helpful Links:
 - http://www.pvdgeeks.org (production)
@@ -14,14 +17,24 @@ This page will document the overall release strategy for the Providence Geeks we
 - While there is staging environment, at present this only affords a preliminary staging area for UI code (website-frontend).  As far as Lambda and API services,
 there is only one environment, production.
 - Currently, only **website-frontend** has a develop branch, which continuously deploys to staging
+- API Gateway has two deployments, stage and production.  Use staging when introduce new API endpoints for stage, before making them public in production
+- Don't dilly dally when restarting an API project, as the service will be unavailable it is started up again
 
 ## Procedure
 Although each workflow will vary slightly, in general they will share a lot of common steps.  However, it made sense to give each service its own section
 just to make things as straightforward as possible.
 
+### General Overview
+In general,
+If multiple services need to go out, and having made sure everything checks out on stage, proceed in this order:
+1.  Release Lambda
+1.  Release API
+1.  Release Frontend
+
 ### Frontend
 This section covers the release procedure for [website-frontend](https://github.com/ProvidenceGeeks/website-frontend/releases), the client-side UI service.
 
+#### Steps
 1. Merge all changes into `master` branch (ideally as a PR from `develop`)
 1. Bump the version in _package.json_ to the release version
 1. Tag the release - `git tag -a x.y.z -m "tagging x.y.z release of website-frontend"`
@@ -31,10 +44,11 @@ This section covers the release procedure for [website-frontend](https://github.
 1. Announce release of the new UI to the **#general** channel of the PVD Geeks Slack channel
 
 ### API
-This section covers the release procedure for API projects.
+This section covers the release procedure for API projects, such as:
 - [website-api-events](https://github.com/ProvidenceGeeks/website-api-events)
 - [website-api-posts](https://github.com/ProvidenceGeeks/website-api-posts)
 
+#### Steps
 1. From the **master** branch, pull all change `git pull origin master`
 1. Test everything is working `./mvn clean install package`
 1. Run the release task // TODO document
@@ -53,6 +67,7 @@ This section covers the release procedure for Lambda projects.
 - [website-lambda-events](https://github.com/ProvidenceGeeks/website-lambda-meetup)
 - [website-lambda-posts](https://github.com/ProvidenceGeeks/website-lambda-wordpress)
 
+#### Steps
 1. From the **master** branch, pull all change `git pull origin master`
 1. Test everything is working `yarn run lint && yarn run fetch`
 1. Bump the version in _package.json_ to the release version
