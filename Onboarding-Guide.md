@@ -63,11 +63,12 @@ Below Issue transition flow will be followed in a project board:
 | TODO             | N/A                            | Contributor |Task within the sprint; development did not start|
 | IN PROGRESS  | Contributor                        | Contributor |dev work is initiated and in progress|
 | IN REVIEW      | Contributor                      | Team Lead   |dev work is completed and PR is submitted|
-| TEST           | Team Lead | Tester/Product Owner |PR is merged by the maintainer and ready for Testing|
+| TEST           | Team Lead | Tester/Product Owner |PR is merged (and issue is closed) by the maintainer and ready for Testing|
 | DONE| Tester/Product Owner | Tester/Product Owner|Test passed in both Development and Production environments.| 
 
 * Note 1. "TEST" step may not be applicable for certain tasks, such as platform setups and discovery work, etc.
 * Note 2. "TEST" at this state refers to Integration/E2E testing while unit test should be done prior to this.
+* Note 3. GitHub should automatically close an issue when a linked PR is merged, but double check in the event it doesn't
 
 ## Local Development
 As a good overview of all the technology used in the project is captured in the [Technical Architecture](https://github.com/ProvidenceGeeks/website-docs/wiki/Onboarding-Guide) wiki page, this section will focus just on how to setup a local development environment for developing either on the frontend or backend.
