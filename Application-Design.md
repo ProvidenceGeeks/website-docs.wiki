@@ -151,36 +151,36 @@ Navigation bar and above Footer.
 * **Backend Service Dependencies:** [Events API](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification#events)
 * **Capabilities:**
     1. Sub-header:
-        1. Is named “Upcoming Events.
+        1. Is named “Upcoming Events".
         1. Is vertically left-aligned.
         1. List is displayed in two-row and three-column format until the user scrolls to load more contents.
             1. Column will remain in three-row format.
             1. On mobile screen, the list is displayed in three-row and two-column format.
                 1. Colum will remain in two-column format.
-                1. "Load More" button will not be displayed on mobile screens.
     1. Event images are static fed via events API.
          1. Vertically center-aligned within its field.
     1. Event name is featured at the bottom of the event image; vertically center-aligned.
     1. Clicking on Event Name navigates user to the corresponding event's page in meetup.com.
-    1. Event Description:
-         1. Featured below the Event image
-         1. Word Limit: 160 characters.
-         1. Fits to the image width.
-         1. Text contents are left-aligned within the field.
-         1. The contents are fed via events API.
-    1. Date/Time is also fed via Events API.
-         1. Featured at the bottom-left of each event.
+    1. Date/Time and location:
+         1. Fed via Events API.
+         1. Featured under the event images.
          1. Vertically left-aligned within its field.
          1. Date format: MM/DD/YY
          1. Time format: HH:mm AM/PM
     1. Share Call-to-Action Social icons:
-        1. Featured next to the Date/Time.
-        1. Vertically right-aligned.
-        1. User clicks on the Facebook or Twitter icons in order to share.
-        1. Clicking on either icons will open a new pop up window.
-            1. On a mobile device, it opens the user's native app if available.
-        1. Navigates to a user’s Facebook or Twitter accounts to share the event's link.
-            1. Twitter share prepopulates default message:`"I'm going to <event-title> - <event-link> ! @ProvidenceGeeks"`
+         1. Featured next to the Date/Time and location.
+         1. Vertically right-aligned.
+         1. User clicks on the Facebook or Twitter icons in order to share.
+         1. Clicking on either icons will open a new pop up window.
+             1. On a mobile device, it opens the user's native app if available.
+         1. Navigates to a user’s Facebook or Twitter accounts to share the event's link.
+             1. Twitter share prepopulates default message:`"I'm going to <event-title> - <event-link> ! @ProvidenceGeeks"`
+    1. Event Description:
+              1. Featured under the Date/Time and location.
+              1. Word Limit: 160 characters.
+              1. Fits to the image width.
+              1. Text contents are left-aligned within the field.
+              1. The contents are fed via events API.
     1. Events are ordered chronologically (determined by Date/Time).
         1. Upcoming events with closer dates (to the current date) will be on the top.
     1. Infinite Scrolling:
