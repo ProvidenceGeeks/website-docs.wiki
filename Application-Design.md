@@ -158,36 +158,36 @@ Navigation bar and above Footer.
             1. On mobile screen, the list is displayed in three-row and two-column format.
                 1. Colum will remain in two-column format.
     1. Event images are static fed via events API.
-         1. Vertically center-aligned within its field.
+        1. Vertically center-aligned within its field.
     1. Event name is featured at the bottom of the event image; vertically center-aligned.
     1. Clicking on Event Name navigates user to the corresponding event's page in meetup.com.
     1. Date/Time and location:
-         1. Fed via Events API.
-         1. Featured under the event images.
-         1. Vertically left-aligned within its field.
-         1. Date format: MM/DD/YY
-         1. Time format: HH:mm AM/PM
+        1. Fed via Events API.
+        1. Featured under the event images.
+        1. Vertically left-aligned within its field.
+        1. Date format: MM/DD/YY
+        1. Time format: HH:mm AM/PM
     1. Share Call-to-Action Social icons:
-         1. Featured next to the Date/Time and location.
-         1. Vertically right-aligned.
-         1. User clicks on the Facebook or Twitter icons in order to share.
-         1. Clicking on either icons will open a new tab.
+        1. Featured next to the Date/Time and location.
+        1. Vertically right-aligned.
+        1. User clicks on the Facebook or Twitter icons in order to share.
+        1. Clicking on either icons will open a new tab.
              1. On a mobile device, it opens the user's native app if available.
-         1. Navigates to a user’s Facebook or Twitter accounts to share the event's link.
+        1. Navigates to a user’s Facebook or Twitter accounts to share the event's link.
              1. Twitter share prepopulates default message:`"I'm going to <event-title> - <event-link> ! @ProvidenceGeeks"`
     1. Event Description:
-              1. Featured under the Date/Time and location.
-              1. Word Limit: 160 characters.
-              1. Fits to the image width.
-              1. Text contents are left-aligned within the field.
-              1. The contents are fed via events API.
+         1. Featured under the Date/Time and location.
+         1. Word Limit: 160 characters.
+         1. Fits to the image width.
+         1. Text contents are left-aligned within the field.
+         1. The contents are fed via events API.
     1. Events are ordered chronologically (determined by Date/Time).
-        1. Upcoming events with closer dates (to the current date) will be on the top.
+         1. Upcoming events with closer dates (to the current date) will be on the top.
     1. Infinite Scrolling:
-        1. When user scrolls at the end of the page, the page will load more blog contents.
-        1. If there is no more content to display, it will display the comments.
-        1. If no more contents to load, yields no action.
-        1. Loader will be displayed when loading the content.
+         1. When user scrolls at the end of the page, the page will load more blog contents.
+         1. If there is no more content to display, it will display the comments.
+         1. If no more contents to load, yields no action.
+         1. Loader will be displayed when loading the content.
     1. Hover over function is not active on Events List page.
     1. Events page design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
     1. Component and all assets should be responsive to the screen size.
