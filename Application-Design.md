@@ -70,7 +70,7 @@ Currently, Favicon is the only common feature to be listed.
         1. On mobile screens, horizontally oriented.
     1. Facebook, Twitter, and LinkedIn icons
         1. User clicks on the Facebook, Twitter, and LinkedIn icon in order to share the blog link.
-        1. Clicking on either icons will open a new window.
+        1. Clicking on either icons will open a new tab.
             1. On a mobile device, it opens the user’s native app if available.
         1. Navigates to a user’s Facebook or Twitter accounts to share the blog link.
             1. Twitter share prepopulates default message:`<"Title of Blog"> from @ProvidenceGeeks <Blog link>`
@@ -114,7 +114,7 @@ These are the various component level, feature specific "building blocks" used t
     1. Social icons (Facebook/Twitter) displayed next to the title, author, and date.
         1. Will be vertically right-aligned.
         1. User clicks on the Facebook or Twitter icons in order to share blog link.
-        1. Clicking on either icons will open a new pop up window.
+        1. Clicking on either icons will open a new tab.
             1. On a mobile device, it opens the user's native app if available.
     1. Navigates to a user’s Facebook or Twitter accounts.
         1. Twitter share prepopulates default message:`<"Title of Blog"> from @ProvidenceGeeks <Blog link>`
@@ -171,7 +171,7 @@ Navigation bar and above Footer.
          1. Featured next to the Date/Time and location.
          1. Vertically right-aligned.
          1. User clicks on the Facebook or Twitter icons in order to share.
-         1. Clicking on either icons will open a new pop up window.
+         1. Clicking on either icons will open a new tab.
              1. On a mobile device, it opens the user's native app if available.
          1. Navigates to a user’s Facebook or Twitter accounts to share the event's link.
              1. Twitter share prepopulates default message:`"I'm going to <event-title> - <event-link> ! @ProvidenceGeeks"`
