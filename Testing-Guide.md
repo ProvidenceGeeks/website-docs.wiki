@@ -9,15 +9,20 @@ This wiki page will cover Testing information and strategies for the Providence 
 | Smoke set   | Business priority only |Nightwatch/Headless Chrome| Automated Smoke Test |
 | Feature set | All features           |None/Manual               | Cover all other testable features |
 
-* Unit Test: 
-1. Expectation: 
+#### Unit Test
+* **Philosophy:** Typically, Unit testing is used to test the smallest 'unit' of a developed feature in order to confirm code's validity. 
+* **Expectation:** Unit test covers 80% of all of the code for both Front-end and Back-end development; expects 0% failure rate of the entire test coverage. 
+* **Tool:** [Jest](https://github.com/facebook/jest) 
+ 
+#### Integration Test 
+* **Philosophy:** Once your unit tests pass, we then combine individual units to conduct integration test in order to confirm validity of each feature's functionality as a group.
+* **Expectation:** Integration test covers the basic load check of a feature; expects 0% failure rate of the entire test coverage. 
+* **Tool:** TBA
 
-* Integration Test: //TODO
-1. Expectation
-
-* End-to-End Test: //TODO
-1. Expectation 
-2. Test cases
+#### Smoke Test: 
+* **Philosophy:** //TODO
+* **Expectation:** Smoke test covers and confirms the validity of functionality in the website's key features.
+* **Tool:** [Nightwatch](https://github.com/nightwatchjs/nightwatch) via [headless Chrome](https://developers.google.com/web/updates/2017/04/headless-chrome)
 
 ### Resources
 
