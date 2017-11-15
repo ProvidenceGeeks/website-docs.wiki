@@ -1,15 +1,16 @@
 ## Overview
-This wiki page will cover information related to Unit Testing, Integration Testing, End-to-End testing for Providence Geeks website project. 
+This wiki page will cover Testing information and strategies for the Providence Geeks website project. 
 
 ### Test Plan Overview
-| Type        | Coverage          | Tool(s)                  | Purpose |
-| ---------   | ----------------- | ------------------------ | ---- |
-| Unit        | 80%               | Jest                     | Test the smallest piece of function for all the features  |
-| Integration | Basic load check  | N/A                      | Basic load check for components and views  |
-| End-to-End  | Key features      |Nightwatch/Headless Chrome| Automated Smoke Test |
+| Type        | Coverage               | Tool(s)                  | Purpose |
+| ---------   | -----------------      | ------------------------ | ---- |
+| Unit        | 80% of the entire code | Jest                     | Test the smallest piece of function for all the features  |
+| Integration | Basic load check       | N/A                      | Basic load check for components and views  |
+| Smoke set   | Business priority only |Nightwatch/Headless Chrome| Automated Smoke Test |
+| Feature set | All features           |None/Manual               | Cover all other testable features |
 
-* Unit Test: //TODO 
-1. Expectation
+* Unit Test: 
+1. Expectation: 
 
 * Integration Test: //TODO
 1. Expectation
@@ -20,6 +21,6 @@ This wiki page will cover information related to Unit Testing, Integration Testi
 
 ### Resources
 
-* Acceptance Criteria TBD //TODO
+* Acceptance Criteria based on requirements in [Application Design](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design). 
+* Defect guidelines are noted in the Front-end [Issue Template](https://github.com/ProvidenceGeeks/website-frontend/blob/develop/.github/ISSUE_TEMPLATE.md).
 * Test cases //TODO
-* Defect guidelines //TODO
