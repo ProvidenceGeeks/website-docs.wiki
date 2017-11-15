@@ -20,7 +20,7 @@ This wiki page will cover Testing information and strategies for the Providence 
 * **Tool:** TBA
 
 #### Smoke Test: 
-* **Philosophy:** //TODO
+* **Philosophy:** The idea behind smoke test is to run a non-exhaustive set of test in order to ensure that the most important features work as expected; this helps decide that the build is stable enough to conduct more thorough testing. 
 * **Expectation:** Smoke test covers and confirms the validity of functionality in the website's key features.
 * **Tool:** [Nightwatch](https://github.com/nightwatchjs/nightwatch) via [headless Chrome](https://developers.google.com/web/updates/2017/04/headless-chrome)
 
