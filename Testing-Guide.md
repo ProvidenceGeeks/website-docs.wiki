@@ -12,7 +12,7 @@ This wiki page will cover Testing information and strategies for the Providence 
 #### Unit Test
 * **Philosophy:** Typically, Unit testing is used to test the smallest 'unit' of a developed feature in order to confirm code's validity. 
 * **Expectation:** Unit test covers 80% of all of the code for both Front-end and Back-end development; expects 0% failure rate of the entire test coverage. 
-* **Tool:** [Jest](https://github.com/facebook/jest) 
+* **Tool:** [Jest](https://facebook.github.io/jest/) 
  
 #### Integration Test 
 * **Philosophy:** Once your unit tests pass, we then combine individual units to conduct integration test in order to confirm validity of each feature's functionality as a group.
