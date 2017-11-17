@@ -39,7 +39,7 @@ The above endpoint will return a collection of all the post entities.
 TODO
 
 ### Integration with PVD Geeks
-For integration with Providence Geeks, an instance hosted on [Lightsail](https://amazonlightsail.com/) WordPress site will be stood up and so for for the sake of our architecture, we are treating it as an external service.
+For integration with Providence Geeks, an instance hosted on Amazon's [Lightsail](https://amazonlightsail.com/) will be stood up. For for the sake of our architecture, we are treating it as an external service.
 
 #### Environment Info 
 - WordPress Instance: http://52.1.40.238/
