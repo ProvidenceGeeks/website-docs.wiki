@@ -71,8 +71,9 @@ This section covers the release procedure for Lambda projects.
 1. From the **master** branch, pull all change `git pull origin master`
 1. Test everything is working `yarn run lint && yarn run fetch`
 1. Bump the version in _package.json_ to the release version
+1. Commit changes `git commit package.json -m "bumping to next release version"
 1. Tag the release - `git tag -a x.y.z -m "tagging x.y.z release of website-lambda-<name>"`
-1. Commit changes and push the tag to GitHub `git commit package.json -m "bumping to next release version" && git push origin --tags`
+ and push the tag to GitHub  && git push origin --tags`
 1. Create Release Notes in the project's GitHub repo
 1. Log into the AWS Console and open the S3 dashboard
 1. Find the correct `.zip` file for the Lambda in the `lambda.pvdgeeks.org` bucket and get the URL
