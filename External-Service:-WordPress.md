@@ -43,6 +43,6 @@ For integration with Providence Geeks, the WordPress site will be built and expo
 
 #### Environment Info
 - WordPress Instance: http://52.1.40.238/
-- WordPress DNS: TODO
-- Wordpress Admin: http://52.1.40.238/wp-admin/ (reach out for credentials)
-- WordPress API: http://52.1.40.238/wp-json/
+- WordPress DNS: http://blog.pvdgeeks.org/
+- Wordpress Admin: http://blog.pvdgeeks.org/wp-admin/ (reach out for credentials)
+- WordPress API: http://blog.pvdgeeks.org/wp-json/
