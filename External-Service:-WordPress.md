@@ -39,9 +39,9 @@ The above endpoint will return a collection of all the post entities.
 TODO
 
 ### Integration with PVD Geeks
-For integration with Providence Geeks, the WordPress site will be built and expose endpoints for consuming Providence Geeks posts.
+For integration with Providence Geeks, an instance hosted on [Lightsail](https://amazonlightsail.com/) WordPress site will be stood up and so for for the sake of our architecture, we are treating it as an external service.
 
-#### Environment Info
+#### Environment Info 
 - WordPress Instance: http://52.1.40.238/
 - WordPress DNS: http://blog.pvdgeeks.org/
 - Wordpress Admin: http://blog.pvdgeeks.org/wp-admin/ (reach out for credentials)
