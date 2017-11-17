@@ -39,4 +39,10 @@ The above endpoint will return a collection of all the post entities.
 TODO
 
 ### Integration with PVD Geeks
-For integration with Providence Geeks, and WordPress site will be built and expose endpoints for consuming Providence Geeks posts.  The details of this will came in Sprint 2 of the project.
+For integration with Providence Geeks, the WordPress site will be built and expose endpoints for consuming Providence Geeks posts.
+
+#### Environment Info
+- WordPress Instance: http://52.1.40.238/
+- WordPress DNS: TODO
+- Wordpress Admin: http://52.1.40.238/wp-admin/ (reach out for credentials)
+- WordPress API: http://52.1.40.238/wp-json/
