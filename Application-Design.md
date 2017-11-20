@@ -220,10 +220,9 @@ Navigation bar and above Footer.
             1. On a mobile device it opens the user's native app if available.
     1. SNS logos/text orientation:
         1. From left to right, Facebook, Slack, and Twitter.
-        1. Collectively and vertically center-aligned on desktop view.
+        1. Collectively and vertically right-aligned on desktop view.
         1. Horizontally oriented.
         1. On mobile screen:
-            1. vertically right-aligned.
             1. Vertically oriented.
     1. Hover over each SNS icons displays a pop-up dialogue:
         1. "Like Us" for Facebook icon
