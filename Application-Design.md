@@ -73,6 +73,7 @@ Currently, Favicon is the only common feature to be listed.
         1. Clicking on either icons will open a new tab.
             1. On a mobile device, it opens the user’s native app if available.
         1. Navigates to a user’s Facebook or Twitter accounts to share the blog link.
+            1. Facebook share prepopulates the blog link to be shared. 
             1. Twitter share prepopulates default message:`<"Title of Blog"> from @ProvidenceGeeks <Blog link>`
     1. Clicking on the mail icon will open a new window to open user’s email.
         1. On a mobile device, it opens a the user's default email in the native app if available.
@@ -117,6 +118,7 @@ These are the various component level, feature specific "building blocks" used t
         1. Clicking on either icons will open a new tab.
             1. On a mobile device, it opens the user's native app if available.
     1. Navigates to a user’s Facebook or Twitter accounts.
+        1. Facebook share prepopulates the blog link to be shared.
         1. Twitter share prepopulates default message:`<"Title of Blog"> from @ProvidenceGeeks <Blog link>`
     1. Blog summary is located under each blog image.
         1. word limit: 160 characters.
@@ -174,7 +176,8 @@ Navigation bar and above Footer.
         1. Clicking on either icons will open a new tab.
              1. On a mobile device, it opens the user's native app if available.
         1. Navigates to a user’s Facebook or Twitter accounts to share the event's link.
-             1. Twitter share prepopulates default message:`"I'm going to <event-title> - <event-link> ! @ProvidenceGeeks"`
+             1. Facebook share prepopulates the event link to be shared.
+             1. Twitter share prepopulates default message:`"<event-title> - <event-link> ! @ProvidenceGeeks"`
     1. Event Description:
          1. Featured under the Date/Time and location.
          1. Word Limit: 160 characters.
@@ -184,7 +187,7 @@ Navigation bar and above Footer.
     1. Events are ordered chronologically (determined by Date/Time).
          1. Upcoming events with closer dates (to the current date) will be on the top.
     1. Infinite Scrolling:
-         1. When user scrolls at the end of the page, the page will load more blog contents.
+         1. When user scrolls at the end of the page, the page will load more event contents.
          1. If there is no more content to display, it will display the comments.
          1. If no more contents to load, yields no action.
          1. Loader will be displayed when loading the content.
@@ -320,4 +323,4 @@ Backend services will be available to the application to consume from and to dis
 At present, will return blog posts made for the website at the endpoint` GET _/api/blog/_` .
 
 ### Events
-At present, will return a curated list of Meetup.com events at the endpoint `GET _/api/events/_`.
+At present, will return a curated list of Meetup.com events at the endpoint `GET _/api/
