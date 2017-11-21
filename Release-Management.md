@@ -51,9 +51,10 @@ This section covers the release procedure for API projects, such as:
 #### Steps
 1. From the **master** branch, pull all change `git pull origin master`
 1. Test everything is working `./mvn clean install package`
-1. Run the release task // TODO document
+1. Bump _pom.xml_ to the version desired
+1. Commit changes and push the tag to GitHub `git commit pom.xml -m "bumping to next release version"
 1. Tag the release - `git tag -a x.y.z -m "tagging x.y.z release of website-api-<name>"`
-1. Commit changes and push the tag to GitHub `git commit pom.xml -m "bumping to next release version" && git push origin --tags`
+1. Push the version bump and tag `git push origin master --tags`
 1. Create Release Notes in the project's GitHub repo
 1. Copy the changes up the instance `scp -vi ~/path/to/geeks.pem ./target/website-api-events-x.y.z.jar ec2-user@xx.xxx.xxx.xx:/home/ec2-user/uploads`
 1. Log into the box `ssh -i ~/path/to/geeks.pem ec2-user@xx.xxx.xxx.xx`
