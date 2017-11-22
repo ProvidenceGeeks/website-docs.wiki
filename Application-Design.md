@@ -81,9 +81,12 @@ Currently, Favicon is the only common feature to be listed.
             1. Print icon will not be displayed when accessed by a mobile device.
     1. Leave a comment
         1. A user can comment directly on the blog details page.
+            1. Two-part comment form is displayed for the user's name and comment.
+            1. limits up to 500 characters per comment.
+                1. Will not let user type in any further if exeeded the word limit.
         1. “Leave a comment” is initially displayed in the comment box.
-        1. limits up to 500 characters per comment.
         1. After a user clicks on the "Post" button, comment will be displayed under the Blog contents.
+            1. Posts will be displayed in chronological order; the most recent post on top.
         1. Leave comment form is located at the end of the Blog, followed by “Post” button.
             1. "Post" button is vertically left-aligned within its field.
             1. Comment form will not be visible until the user reaches to the end of the blog.
