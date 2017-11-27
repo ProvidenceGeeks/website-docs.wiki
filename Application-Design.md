@@ -84,9 +84,16 @@ Currently, Favicon is the only common feature to be listed.
             1. Two-part comment form is displayed for the user's name and comment.
             1. limits up to 500 characters per comment.
                 1. Will not let user type in any further if exeeded the word limit.
-        1. “Leave a comment” is initially displayed in the comment box.
+        1. “Leave a comment” is displayed at the top of the comment box.
+        1. Under the comment box, there is another box
         1. After a user clicks on the "Post" button, comment will be displayed under the Blog contents.
             1. Posts will be displayed in chronological order; the most recent post on top.
+            1. Each Comment is followed by "Reply" option
+                1. "Reply" is left-aligned.
+                1. Clicking on "Reply" will show comment form which is in the same format as the original. 
+                1. Reply to a comment is displayed under its original comment 
+                    1. Able to reply to a reply
+                    1. No limit implemented to how many reply can be made to a comment.
         1. Leave comment form is located at the end of the Blog, followed by “Post” button.
             1. "Post" button is vertically left-aligned within its field.
             1. Comment form will not be visible until the user reaches to the end of the blog.
