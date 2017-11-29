@@ -7,7 +7,7 @@ This wiki page will cover Testing information and strategies for the Providence 
 | Unit        | 80% of the entire code | Jest/Junit               | Test the smallest piece of function for all the features  |
 | Integration | Basic load check       | Jest/Junit               | Basic load check for components and views  |
 | Smoke set   | Business priority only |Nightwatch/Headless Chrome| Automated Smoke Test |
-| Feature set | All features           |None/Manual               | Cover all other testable features |
+| Feature set | All features           |Nightwatch/Manual               | Cover all other testable features |
 
 #### Unit Test
 * **Philosophy:** Typically, Unit testing is used to test the smallest 'unit' of a developed feature in order to confirm code's validity. 
@@ -24,6 +24,12 @@ This wiki page will cover Testing information and strategies for the Providence 
 * **Expectation:** Smoke test covers and confirms the validity of functionality in the website's key features.
 * **Tool:** [Nightwatch](https://github.com/nightwatchjs/nightwatch) via [headless Chrome](https://developers.google.com/web/updates/2017/04/headless-chrome)
 
+#### Feature Test:
+##### End-to-End Test
+* **Philosophy:** Generally, End-to-End Test ensures that all dependencies and data integrity is maintained between respective systems.
+* **Expectation:** This test covers and confirms the validity of flow of the website's features with end-user's experience in mind. 
+* **Tool:** [Nightwatch](https://github.com/nightwatchjs/nightwatch) and Manual 
+ 
 ### Resources
 
 * Acceptance Criteria based on requirements in [Application Design](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design). 
