@@ -59,9 +59,10 @@ This section covers the release procedure for API projects, such as:
 1. Copy the changes up the instance `scp -vi ~/path/to/geeks.pem ./target/website-api-events-x.y.z.jar ec2-user@xx.xxx.xxx.xx:/home/ec2-user/uploads`
 1. Log into the box `ssh -i ~/path/to/geeks.pem ec2-user@xx.xxx.xxx.xx`
 1. Stop the current process by finding the PID and killing it `ps aux | grep java` then `kill -9 PID`
-1. Start a screen session (to persist the server) `screen -S events-api`
-1. Start the server `java -jar website-api-events-x.y.z.jar`
+1. Start a screen session (to persist the server) `screen -S website-api-{name}`
+1. Start the server `java -jar website-api-{name}-x.y.z.jar`
 1. Test the healthcheck endpoint `curl http://xx.xxx.xxx.xx:8080/healthcheck`
+1. Test API endpoints `curl http://xx.xxx.xxx.xx:8080/api/{name}`
 
 ### Lambda
 This section covers the release procedure for Lambda projects.
