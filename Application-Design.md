@@ -155,7 +155,7 @@ These are the various component level, feature specific "building blocks" used t
     1. Component and all assets should be responsive to the screen size.
 * **Image:**
 
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-posts.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-blog-posts.jpg" width="10%" height="10%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-posts.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-blog-posts.jpg" width="10%" height="10%">
 
 ### Events List
 * **Description:** Events will be displayed when user navigates to the Homepage; or when user toggle the Blog List to Events List by selecting “Events” on Navigation Bar. It is located under the
@@ -206,7 +206,7 @@ Navigation bar and above Footer.
     1. Component and all assets should be responsive to the screen size.
 * **Image:**
 
-<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/events-list.jpg" width="30%" height="30%">    <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-events-list.jpg" width="10%" height="10%">
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/homepage-events-list.jpg" width="30%" height="30%">    <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-events-list.jpg" width="10%" height="10%">
 
 ### Footer
 * **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
