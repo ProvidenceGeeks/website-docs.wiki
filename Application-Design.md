@@ -167,8 +167,8 @@ Navigation bar and above Footer.
         1. Is vertically left-aligned.
         1. List is displayed in two-row and three-column format until the user scrolls to load more contents.
             1. Column will remain in three-row format.
-            1. On mobile screen, the list is displayed in three-row and two-column format.
-                1. Colum will remain in two-column format.
+            1. On mobile screen, the list is displayed in three-row and one-column format.
+                1. Colum will remain in one-column format.
     1. Event images are static fed via events API.
         1. Vertically center-aligned within its field.
     1. Event name is featured at the bottom of the event image; vertically center-aligned.
