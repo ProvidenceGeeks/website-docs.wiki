@@ -172,6 +172,7 @@ Navigation bar and above Footer.
     1. Event images are static fed via events API.
         1. Vertically center-aligned within its field.
     1. Event name is featured at the bottom of the event image; vertically center-aligned.
+    1. Event's Group Name is featured below the the Event name
     1. Clicking on Event Name navigates user to the corresponding event's page in meetup.com.
     1. Date/Time and location:
         1. Fed via Events API.
