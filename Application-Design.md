@@ -14,9 +14,14 @@ Continuing in the spirit laid out above, the current development plan for the MV
 ## Styleguide
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/pvd-geeks-styleguide-2017.png" width="50%" height="50%">
 
-### Breakpoints:
-* Tablet / Desktop: > 320px
-* Mobile: < = 320px
+## Responsive Design //need revision 
+### Break Point Strategy:
+* Desktop: 992px and up 
+* Tablet: between 768px and 991px
+* Mobile: smaller than equal to 320px
+
+### Philosophy of Responsive Design //TODO
+### Incorporation of Responsive Design //TODO
 
 ## Common Features
 Currently, Favicon is the only common feature to be listed.
