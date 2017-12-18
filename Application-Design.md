@@ -15,13 +15,16 @@ Continuing in the spirit laid out above, the current development plan for the MV
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/pvd-geeks-styleguide-2017.png" width="50%" height="50%">
 
 ## Responsive Design  
-(need revision) 
 ### Break Point Strategy:
 * Desktop: Break Points 992px and up 
 * Tablet: Break points between 768px and 991px
 * Mobile: Break points smaller than equal to 767px
-### Philosophy of Responsive Design //TODO
-### Incorporation of Responsive Design //TODO
+### Philosophy of Responsive Design 
+The idea behind Responsive Web Design is to resize, move, hide, or replace the content by using HTML and CSS. This will allow seamless experience for users who visit the website on devices with different screen sizes.
+### Incorporation of Responsive Design 
+//Need tablet size image
+
+<img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-events-list.jpg" width="10%" height="10%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/homepage-events-list.jpg" width="30%" height="30%">
 
 ## Common Features
 Currently, Favicon is the only common feature to be listed.
