@@ -55,6 +55,7 @@ Currently, Favicon is the only common feature to be listed.
 * **Backend Service Dependencies:** [Posts API](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification#posts)
 * **Capabilities:**
     1. Hero banner: featured image on the Blog Posts becomes the hero banner image.
+        1. Place holder image is displayed if no image is available. (**image**//TODO)
         1. Includes Blog title, author, and date.
         1. Collectively center-aligned.
         1. Title is featured at the top.
@@ -124,9 +125,10 @@ These are the various component level, feature specific "building blocks" used t
         1. On mobile screen, posts will be displayed in three-row and one-column format.
             1. Column will remain in one-column format.
     1. Blog images are static, fed via Posts API.
+        1. Place holder image is displayed if no image is available. (**image**//TODO)
     1. Each blog field contains an image, title, author, and date.
         1. Title is featured under the images.
-            1. Followed by "..." to prevent abrupt text truncation. 
+            1. Followed by "..." to avoid abrupt text truncation. 
         1. Author and date are featured under the tile.
         1. Collectively center-aligned.
         1. Date format: MM/DD/YY
@@ -183,8 +185,11 @@ Navigation bar and above Footer.
             1. On mobile screen, lists will be displayed in three-row and one-column format.
                 1. Column will remain in one-column format.
     1. Event images are static fed via events API.
+        1. Respective Meetup group photo is displayed.
+            1. Place holder image is displayed if no image is available. (**image**//TODO)
         1. Vertically center-aligned within its field.
     1. Event name is featured at the bottom of the event image; vertically center-aligned.
+        1. Followed by "..." to avoid abrupt text truncation. 
     1. Event's Group Name is featured below the the Event name
     1. Clicking on Event Name navigates user to the corresponding event's page in meetup.com.
     1. Date/Time and location:
@@ -210,6 +215,7 @@ Navigation bar and above Footer.
          1. The contents are fed via events API.
     1. Events are ordered chronologically (determined by Date/Time).
          1. Upcoming events with closer dates (to the current date) will be on the top.
+         1. Events older than the current date is not displayed.
     1. Load More button:
          1. When user scrolls at the end of the page, Load More button is visible.
             1. The button is center-aligned.
