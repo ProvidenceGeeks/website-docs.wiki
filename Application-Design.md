@@ -14,12 +14,12 @@ Continuing in the spirit laid out above, the current development plan for the MV
 ## Styleguide
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/pvd-geeks-styleguide-2017.png" width="50%" height="50%">
 
-## Responsive Design //need revision 
+## Responsive Design  
+(need revision) 
 ### Break Point Strategy:
-* Desktop: 992px and up 
-* Tablet: between 768px and 991px
-* Mobile: smaller than equal to 320px
-
+* Desktop: Break Points 992px and up 
+* Tablet: Break points between 768px and 991px
+* Mobile: Break points smaller than equal to 767px
 ### Philosophy of Responsive Design //TODO
 ### Incorporation of Responsive Design //TODO
 
@@ -104,7 +104,7 @@ Currently, Favicon is the only common feature to be listed.
             1. Comment form will not be visible until the user reaches to the end of the blog.
     1. There will be no hover-over function on the blog details page.
     1. Blog details page design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
-    1. Component and all assets should be responsive to the screen size.
+    1. Component and all assets should be [responsive](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#responsive-design) to the screen size.
 * **Image:**
 
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-details.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-blog-details.jpg" width="10%" height="10%">
@@ -117,13 +117,16 @@ These are the various component level, feature specific "building blocks" used t
 * **Backend Service Dependencies:** [Posts API](https://github.com/ProvidenceGeeks/website-docs/wiki/API-Specification#posts)
 * **Capabilities:**
     1. There is no header for Blog Posts component.
-    1. Blog posts are displayed in a format of two-row and three-column until reaching “Load More” button.
+    1. Blog posts are displayed in a format of three-row and two-column until reaching “Load More” button.
         1. Columns will remain in three-column format.
+        1. On tablet screen, posts will be displayed in three-row and two-column format.
+            1. Column will remain in two-column format.
         1. On mobile screen, posts will be displayed in three-row and one-column format.
             1. Column will remain in one-column format.
     1. Blog images are static, fed via Posts API.
     1. Each blog field contains an image, title, author, and date.
         1. Title is featured under the images.
+            1. Followed by "..." to prevent abrupt text truncation. 
         1. Author and date are featured under the tile.
         1. Collectively center-aligned.
         1. Date format: MM/DD/YY
@@ -148,16 +151,19 @@ These are the various component level, feature specific "building blocks" used t
         1. It navigates on the same browser page.
     1. Two rows and three columns of events until the user scrolls to load more contents.
         1. Column will remain three-column view.
-    1. Infinite Scrolling:
-        1. When user scrolls at the end of the page, the page will load more blog contents.
-        1. If there is no more content to display, it will display the comments.
+    1. Load More button:
+        1. When user scrolls at the end of the page, Load More button is visible.
+            1. The button is center-aligned.
+        1. If there is no more content to display, it will display the comment form and comments.
         1. If no more contents to load, yields no action.
-        1. Loader will be displayed when loading the content.
+            1. Load More button is not visible.
+        1. Clicking on Load More button loads three more rows of contents.
+            1. It loads needed number of rows up to three rows to show available contents.         
     1. Hover-over function is not active on any of the assets on the blog page.
     1. Blogs are listed and ordered chronologically
          1. The most recent post at the top, oldest at the bottom.
     1. Blog page design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
-    1. Component and all assets should be responsive to the screen size.
+    1. Component and all assets should be [responsive](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#responsive-design) to the screen size.
 * **Image:**
 
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/blog-posts.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-blog-posts.jpg" width="10%" height="10%">
@@ -171,9 +177,11 @@ Navigation bar and above Footer.
         1. Is named “Upcoming Events".
         1. Is vertically left-aligned.
         1. List is displayed in two-row and three-column format until the user scrolls to load more contents.
-            1. Column will remain in three-row format.
-            1. On mobile screen, the list is displayed in three-row and one-column format.
-                1. Colum will remain in one-column format.
+            1. Columns will remain in three-column format.
+            1. On tablet screen, lists will be displayed in three-row and two-column format.
+                1. Column will remain in two-column format.
+            1. On mobile screen, lists will be displayed in three-row and one-column format.
+                1. Column will remain in one-column format.
     1. Event images are static fed via events API.
         1. Vertically center-aligned within its field.
     1. Event name is featured at the bottom of the event image; vertically center-aligned.
@@ -202,14 +210,18 @@ Navigation bar and above Footer.
          1. The contents are fed via events API.
     1. Events are ordered chronologically (determined by Date/Time).
          1. Upcoming events with closer dates (to the current date) will be on the top.
-    1. Infinite Scrolling:
-         1. When user scrolls at the end of the page, the page will load more event contents.
-         1. If there is no more content to display, it will display the comments.
+    1. Load More button:
+         1. When user scrolls at the end of the page, Load More button is visible.
+            1. The button is center-aligned.
+         1. If there is no more content to display, it will display the comment form and comments.
          1. If no more contents to load, yields no action.
-         1. Loader will be displayed when loading the content.
+            1. Load More button is not visible.
+        1. Clicking on Load More button loads three more rows of contents.
+            1. It loads needed number of rows up to three rows to show available contents.         
+    1. Hover-over function is not active on any of the assets on the blog page.
     1. Hover over function is not active on Events List page.
     1. Events page design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
-    1. Component and all assets should be responsive to the screen size.
+    1. Component and all assets should be [responsive](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#responsive-design) to the screen size.
 * **Image:**
 
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/homepage-events-list.jpg" width="30%" height="30%">    <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-homepage-events-list.jpg" width="10%" height="10%">
@@ -248,7 +260,7 @@ Navigation bar and above Footer.
         1. Hover over feature is not available on a mobile device.
     1. There will be no visual changes to the SNS logos when each asset is hovered over.
     1. The footer design comply with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
-    1. Component and all assets should be responsive to the screen size.
+    1. Component and all assets should be [responsive](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#responsive-design) to the screen size.
 * **Image:**
 
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/footer.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-footer.jpg" width="10%" height="10%">
@@ -279,7 +291,7 @@ Navigation bar and above Footer.
         1.  Hover over feature is not available on a mobile device.
     1. There will be no visual changes to the SNS logos when each asset is hovered over.
     1. The header design comply with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
-    1. Component and all assets should be responsive to the screen size.
+    1. Component and all assets should be [responsive](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#responsive-design) to the screen size.
 * **Image:**
 
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/header.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-header.jpg" width="10%" height="10%">
@@ -325,7 +337,7 @@ Navigation bar and above Footer.
         1. In Bold.
         1. Underlined with a bar.
     1. Hover over behavior is not active on Navigation tabs.
-    1. Component and all assets should be responsive to the screen size.
+    1. Component and all assets should be [responsive](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#responsive-design) to the screen size.
     1. The Navigation bar design complies with the [Styleguide](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#styleguide) standards.
 * **Image:**
 
