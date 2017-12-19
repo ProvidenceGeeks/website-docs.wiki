@@ -8,7 +8,7 @@ Continuing in the spirit laid out above, the current development plan for the MV
  1. Provide contact information about Providence Geeks (e.g. an about / contact section)
  1. Communicate branding and marketing efforts
  1. Provide [blog posts](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-posts) from the founders to discuss events, plans, etc.
- 1. Provide a [blog details](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-details) page to display full blog content
+ 1. Provide a [blog details](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#blog-details-page) page to display full blog content
  1. Provide an [events list](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design#events-list), sourced from a curated list of Meetup.com groups
 
 ## Styleguide
