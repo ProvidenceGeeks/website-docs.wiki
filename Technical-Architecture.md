@@ -30,12 +30,12 @@ CircleCI will also be used to deploy code into S3 and EC2 for continuous deliver
 
 ### Production Environment
 Referencing the above network diagram, this is the general flow of data starting from the top
-1.  User loads the website domain URL (http://www.pvdgeeks.com)
+1.  User loads the website domain URL (https://www.pvdgeeks.com)
 1.  DNS will route the request to Route 53
-1.  Route 53 will forward the request to CloudFront
+1.  Route 53 will forward the request to CloudFront (prod distribution)
 1.  CloudFront will route requests one of two ways:
-** Requests for static assets will route to a bucket in S3 hosting the static assets deployed from CircleCI
-** Requests to _api/*_ will be routed to API Gateway
+** Requests for static assets will route to a bucket (_www.pvdgeeks.org_) in S3 hosting the static assets deployed from CircleCI
+** Requests to _api/*_ will be routed to API Gateway _production_ staging.
 
 #### S3 will be responsible for:
 1.  Hosting the frontend web application's built / bundled static assets (HTML, CSS, JS, etc), acting as the origin server for CloudFront
@@ -44,6 +44,7 @@ Referencing the above network diagram, this is the general flow of data starting
 #### API Gateway will be responsible for:
 1.  Routing specific API Requests to the appropriate micro service (hosted on EC2) based on a route, e.g. _/api/events_
 
+API Gateway is setup with two stages, one for stage environment, and one for production environment.  In this way, new endpoints can be tested in stage before they are made public in production.
 #### EC2 will be responsible for:
 1.  Serving requests for a given endpoint / domain from API Gateway, e.g. _/api/events_
 1.  Fetching the appropriate `.json` file for that domain in S3 and returning it to API Gateway
@@ -53,6 +54,15 @@ Referencing the above network diagram, this is the general flow of data starting
 1. Executing on a [cron](https://en.wikipedia.org/wiki/Cron) to fetch latest data from a particular external service's API, e.g. Meetup.com REST API
 1. The data will be saved in an S3 bucket, for one of the API services to use as a data store
 1. There will be one Lambda per external service
+
+### Staging Environment
+Staging will essentially be a second UI / frontend environment running on top of the same production infrastucture and services.  Referencing the network diagram:
+1.  User loads the website domain URL (https://stage.pvdgeeks.com)
+1.  DNS will route the request to Route 53
+1.  Route 53 will forward the request to CloudFront (stage distribution)
+1.  CloudFront will route requests one of two ways:
+** Requests for static assets will route to a bucket (_stage.pvdgeeks.org_) in S3 hosting the static assets deployed from CircleCI
+** Requests to _api/*_ will be routed to API Gateway _stage_ staging.
 
 ## Frontend Webapp
 The frontend webapp will be a simple static site intended to interact with backend APIs to get data to populate components with data for things like events and blog posts.  For more information of the actual features of the frontend webapp, please see the [Application Design](https://github.com/ProvidenceGeeks/website-docs/wiki/Application-Design)
