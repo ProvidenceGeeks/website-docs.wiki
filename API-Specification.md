@@ -28,7 +28,7 @@ The Posts API manages data around the WordPress external service.  WordPress wil
 For more information on integration with WordPress please [this doc](https://github.com/ProvidenceGeeks/website-docs/wiki/External-Service:-WordPress).
 
 #### GET
-- Endpoint: `/api/posts`
+- Endpoint: [`/api/posts`](https://www.pvdgeeks.org/api/posts)
 - Authentication: None
 - Request
 ```
@@ -100,7 +100,7 @@ Meetup.com Group Affiliations
 - [The Wordpress RI Meetup Group](https://www.meetup.com/WordPressRI/)
 
 #### GET
-- Endpoint: `/api/events`
+- Endpoint: [`/api/events`](https://www.pvdgeeks.org/api/events)
 - Authentication: None
 - Request:
 ```
