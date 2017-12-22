@@ -37,19 +37,49 @@ curl http://<domain>/api/posts
 - Response: An array of "blog post" objects, ordered by the latest first, and oldest last
 ```javascript
 [{
-  "id": 1,
-  "title": "First blog post!"
-  "body": "This is where all the content goes!"
-  "image": "http://www.path.com/to/an/image"
-  "posted": 1506526717
-} , {
-  "id": 2,
-  "title": "Second blog post!"
-  "body": "This is where all the content goes!"
-  "image": "http://www.path.com/to/an/image"
-  "posted": 1603527717
+  "id":"1",
+  "date":"2017-08-04T12:08:30",
+  "date_gmt":"2017-08-04T12:08:30",
+  "guid":{
+    "rendered":"http:/?p=1"
+  },
+  "modified":"2017-08-04T12:08:30",
+  "modified_gmt":"2017-08-04T12:08:30",
+  "slug":"hello-world",
+  "status":"publish",
+  "type":"post",
+  "link":"http://blog.pvdgeeks.org/2017/08/04/hello-world/",
+  "title":{
+    "rendered":"Hello world!"
+  },
+  "content":{
+    "rendered":"<p>Welcome to WordPress. This is your first post. Edit or delete it, then start writing!</p>\n",
+    "protected":false
+  },
+  "excerpt":{
+    "rendered":"<p>Welcome to WordPress. This is your first post. Edit or delete it, then start writing!</p>\n",
+    "protected":false
+  },
+  "author":1,
+  "featured_media":0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "sticky":false,
+  "template":"",
+  "format":"standard",
+  "author_name":
+  "user",
+  "media_details":{
+    "thumbnail":null,
+    "medium":null,
+    "medium_large":null,
+    "large":null,
+    "full":null
+  }
 }, {
+
   //...
+
 }]
 ```
 ### Events
@@ -79,24 +109,47 @@ curl http://<domain>/api/events
 - Response: An array of "event" objects, ordered in chronological order based on event date / time
 ```javascript
 [{
-  "id": 1,
-  "name": "A cool meetup event"
-  "description": "This is where the description goes!"
-  "group": "Prov.JS",
-  "startTime": 1506526717,
-  "endTime": 1506526717,
-  "link": "https://www.meetup.com/Prov-JS/events/242770905/"
-  "type": "meetup"
-} , {
-  "id": 2,
-  "name": "Our cool tech event"
-  "description": "This is where the description goes!"
-  "group": "Kenzan Hack Night",
-  "startTime": 1606526717,
-  "endTime": 1606526717,
-  "link": "https://www.meetup.com/Kenzan-Providence-Hack-Nights/events/243300904/"
-  "type": "meetup"
+  "id": "dpvcnkyxcbhb",
+  "created": 1409946411000,
+  "name": "Talk, Share, Learn",
+  "status": "upcoming",
+  "time": 1515196800000,
+  "updated": 1409946565000,
+  "utc_offset": -18000000,
+  "waitlist_count": 0,
+  "yes_rsvp_count": 1,
+  "link": "https://www.meetup.com/Rhode-Island-Makers-Microcontrollers-Robotics-Meetup/events/dpvcnkyxcbhb/",
+  "description": "<p>We have been working on some awesome quad copter and robotic platforms. Come check it out. Also share anything about electronics/robotics/arduino/projects.</p> ",
+  "visibility": "public",
+  "group": {
+    "created": 1372017060000,
+    "name": "Rhode Island Makers, Microcontrollers & Robotics  Meetup",
+    "id": 9054732,
+    "join_mode": "open",
+    "lat": 41,
+    "lon": -71,
+    "urlname": "Rhode-Island-Makers-Microcontrollers-Robotics-Meetup",
+    "who": "Hackers",
+    "localized_location": "Warwick, RI",
+    "region": "en_US",
+    "group_photo": "https://secure.meetupstatic.com/photos/event/6/4/0/c/600_414085612.jpeg"
+  },
+  "venue": {
+    "id": "4406582",
+    "name": "Panera Bread",
+    "lat": 41,
+    "lon": -71,
+    "repinned": "false",
+    "address_1": "1000 Bald Hill Rd",
+    "city": "Warwick",
+    "country": "us",
+    "localized_country_name": "USA",
+    "zip": "02886",
+    "state": "RI"
+  }
 }, {
+
   //...
+
 }]
 ```
