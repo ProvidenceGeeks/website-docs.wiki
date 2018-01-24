@@ -271,7 +271,7 @@ Navigation bar and above Footer.
 
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/footer.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-footer.jpg" width="10%" height="10%">
 
-Note: Per [website-frontend#132](https://github.com/ProvidenceGeeks/website-frontend/issues/132), there is no longer the expectation that a copyright should show in the footer / website.
+**Note: Per [website-frontend#132](https://github.com/ProvidenceGeeks/website-frontend/issues/132), there is no longer the expectation that a copyright should show in the footer / website.**
 
 ### Header
 * **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
