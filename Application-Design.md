@@ -239,9 +239,6 @@ Navigation bar and above Footer.
 * **Description:** The footer will contain the Providence Geeks logo/branding, copyright, and contact information
 * **Backend Service Dependencies:** None
 * **Capabilities:**
-    1. Show a copyright:
-        1. `copyright 2017 Providence Geeks`
-        1. Placed at the bottom of the footer, left-aligned.
     1. Providence Geeks Logo is vertically left-aligned in the footer.
     1. Show three Social Networking Services' icons in the footer component:
         1. Facebook logo icon with link to the Facebook page - navigates to https://www.facebook.com/providencegeeks/ on click.
@@ -273,6 +270,8 @@ Navigation bar and above Footer.
 * **Image:**
 
 <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/footer.jpg" width="30%" height="30%">   <img src="https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/mobile-footer.jpg" width="10%" height="10%">
+
+Note: Per [website-frontend#132](https://github.com/ProvidenceGeeks/website-frontend/issues/132), there is no longer the expectation that a copyright should show in the footer / website.
 
 ### Header
 * **Description:** The header will contain the Providence Geeks logo/branding and navigations to three Providence Geeks Social Network pages.
