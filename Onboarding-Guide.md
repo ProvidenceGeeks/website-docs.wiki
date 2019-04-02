@@ -75,8 +75,8 @@ As a good overview of all the technology used in the project is captured in the 
 
 ### Frontend
 For frontend projects, the common setup will be based around [NodeJS](https://nodejs.org/) and leveraging it exclusively as the runtime environment for local development.  Although this should be covered in the project's README, general setup steps will include
-1.  [Install](https://nodejs.org/en/download/) NodeJS / npm
-1.  Install yarn `npm install -g yarn@^1.0.0`  // might require `sudo`
+1.  Install [NodeJS](https://nodejs.org/en/download/) v10.x LTS
+1.  Install [Yarn](https://yarnpkg.com/) 1.x
 1.  Install project dependencies with `yarn install`
 
 Frontend projects will leverage:
